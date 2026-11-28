@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T14:09:17.324597Z",
+  "generated_at": "2026-11-28T21:42:55.972119Z",
   "window_hours": 24,
-  "total_items": 8,
+  "total_items": 6,
   "items": [
     {
       "story_id": "story_b4315fb505b4",
@@ -106,15 +106,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5474,
-      "importance": 0.5474,
-      "importance_score": 0.5474,
+      "score": 0.5312,
+      "importance": 0.5312,
+      "importance_score": 0.5312,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8702,
+        "recency": 0.7802,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -139,7 +139,227 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-28T14:13:05.963604Z"
+        "scored_at": "2026-11-28T21:51:52.760693Z"
+      }
+    },
+    {
+      "story_id": "story_d58c738816c5",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "primary_url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
+          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "title_zh": null,
+          "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "title_original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T14:09:39Z"
+        },
+        {
+          "id": "63ff4087173727bcff49782810012661b066e4d7",
+          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "title_zh": null,
+          "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "title_original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50677861",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T14:09:39Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
+          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "title_zh": null,
+          "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "title_original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T14:09:39Z"
+        },
+        {
+          "id": "63ff4087173727bcff49782810012661b066e4d7",
+          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "title_zh": null,
+          "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "title_original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50677861",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T14:09:39Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5272,
+      "importance": 0.5272,
+      "importance_score": 0.5272,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8966,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-28T14:09:39Z",
+      "latest_at": "2026-11-28T14:09:39Z",
+      "primary_item": {
+        "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
+        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "title_zh": null,
+        "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "title_original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/RiccardoSottini/AffrescoUI",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-28T21:51:52.760693Z"
+      }
+    },
+    {
+      "story_id": "story_1953fdcf9e96",
+      "title": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://news.ycombinator.com/item?id=50675831",
+      "primary_url": "https://news.ycombinator.com/item?id=50675831",
+      "source": "hackernews",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "7c48770bfe4de1b81e1e2efaae846f14f0517079",
+          "title": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "title_zh": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架",
+          "title_en": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "title_original": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50675831",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T08:37:09Z"
+        },
+        {
+          "id": "503a11e6ea2dc99e04c2c6b2ef4fd25533b8d099",
+          "title": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "title_zh": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架",
+          "title_en": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "title_original": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://fleetlayer.ai",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T08:37:09Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "7c48770bfe4de1b81e1e2efaae846f14f0517079",
+          "title": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "title_zh": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架",
+          "title_en": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "title_original": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50675831",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T08:37:09Z"
+        },
+        {
+          "id": "503a11e6ea2dc99e04c2c6b2ef4fd25533b8d099",
+          "title": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "title_zh": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架",
+          "title_en": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "title_original": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://fleetlayer.ai",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T08:37:09Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5148,
+      "importance": 0.5148,
+      "importance_score": 0.5148,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8277,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-28T08:37:09Z",
+      "latest_at": "2026-11-28T08:37:09Z",
+      "primary_item": {
+        "id": "7c48770bfe4de1b81e1e2efaae846f14f0517079",
+        "title": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "title_zh": "Show HN：Fleetlayer – 在多台机器上运行多个 AI 代理的框架",
+        "title_en": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "title_original": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=50675831",
+        "source": "hackernews",
+        "source_name": "NewsNow"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-28T21:51:52.760693Z"
       }
     },
     {
@@ -216,15 +436,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5402,
-      "importance": 0.5402,
-      "importance_score": 0.5402,
+      "score": 0.5221,
+      "importance": 0.5221,
+      "importance_score": 0.5221,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9687,
+        "recency": 0.8685,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -249,146 +469,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-28T14:13:05.963604Z"
-      }
-    },
-    {
-      "story_id": "story_3ff9fe7f4315",
-      "title": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "primary_url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "source": "www.oag.state.va.us",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "2219d524e84d38eec12eb118f6fcd8ae333e5ad2",
-          "title": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-          "title_zh": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-          "title_en": null,
-          "title_original": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-          "source": "www.oag.state.va.us",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-27T21:51:48.844000Z"
-        },
-        {
-          "id": "df35899451d66535d584052491b2989a5e9cb36a",
-          "title": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容 / States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "title_zh": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-          "title_en": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "title_original": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T19:42:25Z"
-        },
-        {
-          "id": "b5904bf2bd1f1e77a09fd86ad909bd1197ee424b",
-          "title": "各州起诉 SpaceX，阻止 Grok 制作儿童色情图片和报复色情内容 / States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "title_zh": "各州起诉 SpaceX，阻止 Grok 制作儿童色情图片和报复色情内容",
-          "title_en": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "title_original": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50670855",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-27T19:42:25Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.oag.state.va.us"
-      ],
-      "items": [
-        {
-          "id": "2219d524e84d38eec12eb118f6fcd8ae333e5ad2",
-          "title": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-          "title_zh": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-          "title_en": null,
-          "title_original": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-          "source": "www.oag.state.va.us",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-27T21:51:48.844000Z"
-        },
-        {
-          "id": "df35899451d66535d584052491b2989a5e9cb36a",
-          "title": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容 / States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "title_zh": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-          "title_en": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "title_original": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T19:42:25Z"
-        },
-        {
-          "id": "b5904bf2bd1f1e77a09fd86ad909bd1197ee424b",
-          "title": "各州起诉 SpaceX，阻止 Grok 制作儿童色情图片和报复色情内容 / States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "title_zh": "各州起诉 SpaceX，阻止 Grok 制作儿童色情图片和报复色情内容",
-          "title_en": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "title_original": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50670855",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-27T19:42:25Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5331,
-      "importance": 0.5331,
-      "importance_score": 0.5331,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7904,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-27T19:42:25Z",
-      "latest_at": "2026-11-27T21:51:48.844000Z",
-      "primary_item": {
-        "id": "2219d524e84d38eec12eb118f6fcd8ae333e5ad2",
-        "title": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-        "title_zh": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-        "title_en": null,
-        "title_original": "各州起诉SpaceX，以阻止Grok生成儿童色情图像和报复性色情内容",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-        "source": "www.oag.state.va.us",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-28T14:13:05.963604Z"
+        "scored_at": "2026-11-28T21:51:52.760693Z"
       }
     },
     {
@@ -465,15 +546,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5369,
-      "importance": 0.5369,
-      "importance_score": 0.5369,
+      "score": 0.5192,
+      "importance": 0.5192,
+      "importance_score": 0.5192,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9503,
+        "recency": 0.852,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -498,329 +579,109 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-28T14:13:05.963604Z"
+        "scored_at": "2026-11-28T21:51:52.760693Z"
       }
     },
     {
-      "story_id": "story_f4ebfc0e7002",
-      "title": "我害怕人工智能",
-      "url": "https://thesoapbox.email/archive/3",
-      "primary_url": "https://thesoapbox.email/archive/3",
-      "source": "thesoapbox.email",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9dcca2d45dd1cfac8460fe746cf240000fb02e22",
-          "title": "我害怕人工智能",
-          "title_zh": "我害怕人工智能",
-          "title_en": null,
-          "title_original": "我害怕人工智能",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thesoapbox.email/archive/3",
-          "source": "thesoapbox.email",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-27T18:39:34.459000Z"
-        },
-        {
-          "id": "e5ba0781667491f36d846b9e8267c8269aaae1a1",
-          "title": "我害怕人工智能 / I'm Scared of AI",
-          "title_zh": "我害怕人工智能",
-          "title_en": "I'm Scared of AI",
-          "title_original": "I'm Scared of AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thesoapbox.email/archive/3",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T17:45:31Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "thesoapbox.email"
-      ],
-      "items": [
-        {
-          "id": "9dcca2d45dd1cfac8460fe746cf240000fb02e22",
-          "title": "我害怕人工智能",
-          "title_zh": "我害怕人工智能",
-          "title_en": null,
-          "title_original": "我害怕人工智能",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thesoapbox.email/archive/3",
-          "source": "thesoapbox.email",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-27T18:39:34.459000Z"
-        },
-        {
-          "id": "e5ba0781667491f36d846b9e8267c8269aaae1a1",
-          "title": "我害怕人工智能 / I'm Scared of AI",
-          "title_zh": "我害怕人工智能",
-          "title_en": "I'm Scared of AI",
-          "title_original": "I'm Scared of AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thesoapbox.email/archive/3",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T17:45:31Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5016,
-      "importance": 0.5016,
-      "importance_score": 0.5016,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7546,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-27T17:45:31Z",
-      "latest_at": "2026-11-27T18:39:34.459000Z",
-      "primary_item": {
-        "id": "9dcca2d45dd1cfac8460fe746cf240000fb02e22",
-        "title": "我害怕人工智能",
-        "title_zh": "我害怕人工智能",
-        "title_en": null,
-        "title_original": "我害怕人工智能",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://thesoapbox.email/archive/3",
-        "source": "thesoapbox.email",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-28T14:13:05.963604Z"
-      }
-    },
-    {
-      "story_id": "story_d80ddcf74b13",
-      "title": "GPT 6.2 Astra 解开了历史之谜",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "primary_url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "source": "generativehistory.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ba87d87eccdc98b51cb10c23a5c28f77ae4dd095",
-          "title": "GPT 6.2 Astra 解开了历史之谜",
-          "title_zh": "GPT 6.2 Astra 解开了历史之谜",
-          "title_en": null,
-          "title_original": "GPT 6.2 Astra 解开了历史之谜",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-          "source": "generativehistory.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-27T17:52:00.183000Z"
-        },
-        {
-          "id": "4d3900f8579e540430a74bf9ae736b64c14a098c",
-          "title": "GPT 6.2 Astra 解开了历史之谜 / GPT 6.2 Astra solves a historical mystery",
-          "title_zh": "GPT 6.2 Astra 解开了历史之谜",
-          "title_en": "GPT 6.2 Astra solves a historical mystery",
-          "title_original": "GPT 6.2 Astra solves a historical mystery",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T15:03:17Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "generativehistory.substack.com"
-      ],
-      "items": [
-        {
-          "id": "ba87d87eccdc98b51cb10c23a5c28f77ae4dd095",
-          "title": "GPT 6.2 Astra 解开了历史之谜",
-          "title_zh": "GPT 6.2 Astra 解开了历史之谜",
-          "title_en": null,
-          "title_original": "GPT 6.2 Astra 解开了历史之谜",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-          "source": "generativehistory.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-27T17:52:00.183000Z"
-        },
-        {
-          "id": "4d3900f8579e540430a74bf9ae736b64c14a098c",
-          "title": "GPT 6.2 Astra 解开了历史之谜 / GPT 6.2 Astra solves a historical mystery",
-          "title_zh": "GPT 6.2 Astra 解开了历史之谜",
-          "title_en": "GPT 6.2 Astra solves a historical mystery",
-          "title_original": "GPT 6.2 Astra solves a historical mystery",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T15:03:17Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5001,
-      "importance": 0.5001,
-      "importance_score": 0.5001,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.746,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-27T15:03:17Z",
-      "latest_at": "2026-11-27T17:52:00.183000Z",
-      "primary_item": {
-        "id": "ba87d87eccdc98b51cb10c23a5c28f77ae4dd095",
-        "title": "GPT 6.2 Astra 解开了历史之谜",
-        "title_zh": "GPT 6.2 Astra 解开了历史之谜",
-        "title_en": null,
-        "title_original": "GPT 6.2 Astra 解开了历史之谜",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-        "source": "generativehistory.substack.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-28T14:13:05.963604Z"
-      }
-    },
-    {
-      "story_id": "story_b0a55c398948",
-      "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "primary_url": "https://github.com/skeeto/prospero",
+      "story_id": "story_8541c100ee22",
+      "title": "GTA 6: The AI race to clone the biggest video game for PC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "primary_url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "63ec982a6a936d92cf04993b50aec68ad7036d56",
-          "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-          "title_zh": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具",
-          "title_en": "Prospero: Bloat-free, native AI coding harness with ImGui",
-          "title_original": "Prospero: Bloat-free, native AI coding harness with ImGui",
+          "id": "2daf3e8b572370365e3345dacc021d01623ebee1",
+          "title": "GTA 6: The AI race to clone the biggest video game for PC",
+          "title_zh": null,
+          "title_en": "GTA 6: The AI race to clone the biggest video game for PC",
+          "title_original": "GTA 6: The AI race to clone the biggest video game for PC",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/skeeto/prospero",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-27T20:23:14Z"
+          "published_at": "2026-11-28T09:59:57Z"
         },
         {
-          "id": "2c1bf4c5a071731b7606bd30365c395c7a0913f8",
-          "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-          "title_zh": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具",
-          "title_en": "Prospero: Bloat-free, native AI coding harness with ImGui",
-          "title_original": "Prospero: Bloat-free, native AI coding harness with ImGui",
+          "id": "32b36ed513a6a0737fdcd3e77ae68f1e466960ad",
+          "title": "游戏玩家如何利用 AI 和泄露的文件来克隆《侠盗猎车手 6》 / How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+          "title_zh": "游戏玩家如何利用 AI 和泄露的文件来克隆《侠盗猎车手 6》",
+          "title_en": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+          "title_original": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50671275",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-27T20:23:14Z"
+          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-11-28T01:30:50Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
+        "BBC News",
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "63ec982a6a936d92cf04993b50aec68ad7036d56",
-          "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-          "title_zh": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具",
-          "title_en": "Prospero: Bloat-free, native AI coding harness with ImGui",
-          "title_original": "Prospero: Bloat-free, native AI coding harness with ImGui",
+          "id": "2daf3e8b572370365e3345dacc021d01623ebee1",
+          "title": "GTA 6: The AI race to clone the biggest video game for PC",
+          "title_zh": null,
+          "title_en": "GTA 6: The AI race to clone the biggest video game for PC",
+          "title_original": "GTA 6: The AI race to clone the biggest video game for PC",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/skeeto/prospero",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-27T20:23:14Z"
+          "published_at": "2026-11-28T09:59:57Z"
         },
         {
-          "id": "2c1bf4c5a071731b7606bd30365c395c7a0913f8",
-          "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-          "title_zh": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具",
-          "title_en": "Prospero: Bloat-free, native AI coding harness with ImGui",
-          "title_original": "Prospero: Bloat-free, native AI coding harness with ImGui",
+          "id": "32b36ed513a6a0737fdcd3e77ae68f1e466960ad",
+          "title": "游戏玩家如何利用 AI 和泄露的文件来克隆《侠盗猎车手 6》 / How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+          "title_zh": "游戏玩家如何利用 AI 和泄露的文件来克隆《侠盗猎车手 6》",
+          "title_en": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+          "title_original": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50671275",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-27T20:23:14Z"
+          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-11-28T01:30:50Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5051,
-      "importance": 0.5051,
-      "importance_score": 0.5051,
+      "score": 0.5178,
+      "importance": 0.5178,
+      "importance_score": 0.5178,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7737,
+        "recency": 0.8443,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-27T20:23:14Z",
-      "latest_at": "2026-11-27T20:23:14Z",
+      "earliest_at": "2026-11-28T01:30:50Z",
+      "latest_at": "2026-11-28T09:59:57Z",
       "primary_item": {
-        "id": "63ec982a6a936d92cf04993b50aec68ad7036d56",
-        "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-        "title_zh": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具",
-        "title_en": "Prospero: Bloat-free, native AI coding harness with ImGui",
-        "title_original": "Prospero: Bloat-free, native AI coding harness with ImGui",
+        "id": "2daf3e8b572370365e3345dacc021d01623ebee1",
+        "title": "GTA 6: The AI race to clone the biggest video game for PC",
+        "title_zh": null,
+        "title_en": "GTA 6: The AI race to clone the biggest video game for PC",
+        "title_original": "GTA 6: The AI race to clone the biggest video game for PC",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://github.com/skeeto/prospero",
+        "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       },
@@ -828,117 +689,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-28T14:13:05.963604Z"
-      }
-    },
-    {
-      "story_id": "story_f9a1d0c00400",
-      "title": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s / Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-      "primary_url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "b5db33a8a39e77087df4a724711c0a7e16b165ec",
-          "title": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s / Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "title_zh": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s",
-          "title_en": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "title_original": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T18:59:55Z"
-        },
-        {
-          "id": "5ff304159646cb622000589a53a5abbcbd32d4e9",
-          "title": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s / Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "title_zh": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s",
-          "title_en": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "title_original": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50670443",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-27T18:59:55Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "b5db33a8a39e77087df4a724711c0a7e16b165ec",
-          "title": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s / Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "title_zh": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s",
-          "title_en": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "title_original": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T18:59:55Z"
-        },
-        {
-          "id": "5ff304159646cb622000589a53a5abbcbd32d4e9",
-          "title": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s / Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "title_zh": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s",
-          "title_en": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "title_original": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50670443",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-27T18:59:55Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5023,
-      "importance": 0.5023,
-      "importance_score": 0.5023,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7583,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-27T18:59:55Z",
-      "latest_at": "2026-11-27T18:59:55Z",
-      "primary_item": {
-        "id": "b5db33a8a39e77087df4a724711c0a7e16b165ec",
-        "title": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s / Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-        "title_zh": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s",
-        "title_en": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-        "title_original": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-28T14:13:05.963604Z"
+        "scored_at": "2026-11-28T21:51:52.760693Z"
       }
     }
   ]
