@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T21:43:56.960390Z",
+  "generated_at": "2026-11-29T23:09:46.502316Z",
   "window_hours": 24,
-  "total_items": 2,
+  "total_items": 3,
   "items": [
     {
       "story_id": "story_6447ab226b86",
@@ -48,15 +48,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7402,
-      "importance": 0.7402,
-      "importance_score": 0.7402,
+      "score": 0.7371,
+      "importance": 0.7371,
+      "importance_score": 0.7371,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8477,
+        "recency": 0.8304,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -81,7 +81,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T21:48:06.963192Z"
+        "scored_at": "2026-11-29T23:18:52.153765Z"
       }
     },
     {
@@ -129,15 +129,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7402,
-      "importance": 0.7402,
-      "importance_score": 0.7402,
+      "score": 0.7371,
+      "importance": 0.7371,
+      "importance_score": 0.7371,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8479,
+        "recency": 0.8306,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -162,7 +162,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T21:48:06.963192Z"
+        "scored_at": "2026-11-29T23:18:52.153765Z"
+      }
+    },
+    {
+      "story_id": "story_51a6b0e3a12f",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "primary_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "2be6047cddfc03ccc152a3d4aaaa126699a67588",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-29T21:46:02Z"
+        },
+        {
+          "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50692564",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T21:46:02Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "2be6047cddfc03ccc152a3d4aaaa126699a67588",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-29T21:46:02Z"
+        },
+        {
+          "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50692564",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T21:46:02Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5422,
+      "importance": 0.5422,
+      "importance_score": 0.5422,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.98,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-29T21:46:02Z",
+      "latest_at": "2026-11-29T21:46:02Z",
+      "primary_item": {
+        "id": "2be6047cddfc03ccc152a3d4aaaa126699a67588",
+        "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "title_zh": null,
+        "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-29T23:18:52.153765Z"
       }
     }
   ]
