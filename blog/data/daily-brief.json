@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T10:35:29.747809Z",
+  "generated_at": "2026-11-29T14:11:37.914879Z",
   "window_hours": 24,
-  "total_items": 5,
+  "total_items": 2,
   "items": [
     {
       "story_id": "story_9ccf4ba10543",
@@ -48,15 +48,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7669,
-      "importance": 0.7669,
-      "importance_score": 0.7669,
+      "score": 0.7578,
+      "importance": 0.7578,
+      "importance_score": 0.7578,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9959,
+        "recency": 0.9455,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -82,7 +82,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:39:15.482465Z"
+        "scored_at": "2026-11-29T14:15:29.026389Z"
       }
     },
     {
@@ -130,15 +130,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7668,
-      "importance": 0.7668,
-      "importance_score": 0.7668,
+      "score": 0.7577,
+      "importance": 0.7577,
+      "importance_score": 0.7577,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9957,
+        "recency": 0.9452,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -164,365 +164,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:39:15.482465Z"
-      }
-    },
-    {
-      "story_id": "story_63a7d954eb54",
-      "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-      "url": "https://news.ycombinator.com/item?id=50676390",
-      "primary_url": "https://news.ycombinator.com/item?id=50676390",
-      "source": "hackernews",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-          "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "title_zh": "Claude代码破坏：初步基准测试",
-          "title_en": "Claude Code sabotage: preliminary benchmarking",
-          "title_original": "Claude Code sabotage: preliminary benchmarking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-          "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "title_zh": "Claude代码破坏：初步基准测试",
-          "title_en": "Claude Code sabotage: preliminary benchmarking",
-          "title_original": "Claude Code sabotage: preliminary benchmarking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "2d9e263865b3b758a10fa24efe70532b7d51421e",
-          "title": "任务框架会改变Claude代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "title_zh": "任务框架会改变Claude代码的工作方式吗？初步研究",
-          "title_en": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "title_original": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-          "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "title_zh": "Claude代码破坏：初步基准测试",
-          "title_en": "Claude Code sabotage: preliminary benchmarking",
-          "title_original": "Claude Code sabotage: preliminary benchmarking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-          "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "title_zh": "Claude代码破坏：初步基准测试",
-          "title_en": "Claude Code sabotage: preliminary benchmarking",
-          "title_original": "Claude Code sabotage: preliminary benchmarking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "2d9e263865b3b758a10fa24efe70532b7d51421e",
-          "title": "任务框架会改变Claude代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "title_zh": "任务框架会改变Claude代码的工作方式吗？初步研究",
-          "title_en": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "title_original": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5181,
-      "importance": 0.5181,
-      "importance_score": 0.5181,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7075,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T10:37:40Z",
-      "latest_at": "2026-11-28T10:37:40Z",
-      "primary_item": {
-        "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-        "title": "Claude代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-        "title_zh": "Claude代码破坏：初步基准测试",
-        "title_en": "Claude Code sabotage: preliminary benchmarking",
-        "title_original": "Claude Code sabotage: preliminary benchmarking",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=50676390",
-        "source": "hackernews",
-        "source_name": "NewsNow"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:39:15.482465Z"
-      }
-    },
-    {
-      "story_id": "story_d58c738816c5",
-      "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "primary_url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
-          "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "title_zh": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序",
-          "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "title_original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/RiccardoSottini/AffrescoUI",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T14:09:39Z"
-        },
-        {
-          "id": "63ff4087173727bcff49782810012661b066e4d7",
-          "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "title_zh": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序",
-          "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "title_original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50677861",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T14:09:39Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
-          "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "title_zh": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序",
-          "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "title_original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/RiccardoSottini/AffrescoUI",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T14:09:39Z"
-        },
-        {
-          "id": "63ff4087173727bcff49782810012661b066e4d7",
-          "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "title_zh": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序",
-          "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "title_original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50677861",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T14:09:39Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4998,
-      "importance": 0.4998,
-      "importance_score": 0.4998,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7445,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T14:09:39Z",
-      "latest_at": "2026-11-28T14:09:39Z",
-      "primary_item": {
-        "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
-        "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-        "title_zh": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序",
-        "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-        "title_original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.com/RiccardoSottini/AffrescoUI",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 0,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:39:15.482465Z"
-      }
-    },
-    {
-      "story_id": "story_2fe9b77dee4d",
-      "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-      "primary_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "f95907298469721541f72b14a848f684b1649395",
-          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "title_zh": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者",
-          "title_en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "title_original": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T11:57:04Z"
-        },
-        {
-          "id": "7f1d8ec8fabba4848138f1a532ab3062b56ddafe",
-          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "title_zh": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者",
-          "title_en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "title_original": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50676752",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T11:57:04Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f95907298469721541f72b14a848f684b1649395",
-          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "title_zh": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者",
-          "title_en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "title_original": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T11:57:04Z"
-        },
-        {
-          "id": "7f1d8ec8fabba4848138f1a532ab3062b56ddafe",
-          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "title_zh": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者",
-          "title_en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "title_original": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50676752",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T11:57:04Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4956,
-      "importance": 0.4956,
-      "importance_score": 0.4956,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7211,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T11:57:04Z",
-      "latest_at": "2026-11-28T11:57:04Z",
-      "primary_item": {
-        "id": "f95907298469721541f72b14a848f684b1649395",
-        "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "title_zh": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者",
-        "title_en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "title_original": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 0,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-29T10:39:15.482465Z"
+        "scored_at": "2026-11-29T14:15:29.026389Z"
       }
     }
   ]
