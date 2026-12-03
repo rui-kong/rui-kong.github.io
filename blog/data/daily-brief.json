@@ -1,112 +1,29 @@
 {
-  "generated_at": "2026-12-02T22:45:01.739290Z",
+  "generated_at": "2026-12-03T16:32:19.320175Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_d45fc061eee4",
-      "title": "对前沿情报的需求 / The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "primary_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
-          "title": "对前沿情报的需求 / The demand for frontier intelligence",
-          "title_zh": "对前沿情报的需求",
-          "title_en": "The demand for frontier intelligence",
-          "title_original": "The demand for frontier intelligence",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T20:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
-          "title": "对前沿情报的需求 / The demand for frontier intelligence",
-          "title_zh": "对前沿情报的需求",
-          "title_en": "The demand for frontier intelligence",
-          "title_original": "The demand for frontier intelligence",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T20:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.845,
-      "importance": 0.845,
-      "importance_score": 0.845,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9611,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T20:00:00Z",
-      "latest_at": "2026-12-02T20:00:00Z",
-      "primary_item": {
-        "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
-        "title": "对前沿情报的需求 / The demand for frontier intelligence",
-        "title_zh": "对前沿情报的需求",
-        "title_en": "The demand for frontier intelligence",
-        "title_original": "The demand for frontier intelligence",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
-      }
-    },
-    {
-      "story_id": "story_1bbe7e88d4d8",
-      "title": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "primary_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "story_id": "story_a280d69b77a0",
+      "title": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "primary_url": "https://huggingface.co/blog/allenai/molmo3",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ea088f668acf13a9d69952371212c0cb216e607d",
-          "title": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "title_zh": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理",
-          "title_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "title_original": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "id": "d59e03c8b24fc5f3eb3b999218d5ca14024b7169",
+          "title": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "title_zh": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型",
+          "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "title_original": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-02T15:59:23Z"
+          "published_at": "2026-12-03T15:55:32Z"
         }
       ],
       "source_count": 1,
@@ -115,31 +32,31 @@
       ],
       "items": [
         {
-          "id": "ea088f668acf13a9d69952371212c0cb216e607d",
-          "title": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "title_zh": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理",
-          "title_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "title_original": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "id": "d59e03c8b24fc5f3eb3b999218d5ca14024b7169",
+          "title": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "title_zh": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型",
+          "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "title_original": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-02T15:59:23Z"
+          "published_at": "2026-12-03T15:55:32Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8433,
-      "importance": 0.8433,
-      "importance_score": 0.8433,
+      "score": 0.8644,
+      "importance": 0.8644,
+      "importance_score": 0.8644,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.907,
+        "ai_relevance": 0.98,
+        "recency": 0.9912,
         "story_heat": 0.0
       },
       "category": "official",
@@ -148,17 +65,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-02T15:59:23Z",
-      "latest_at": "2026-12-02T15:59:23Z",
+      "earliest_at": "2026-12-03T15:55:32Z",
+      "latest_at": "2026-12-03T15:55:32Z",
       "primary_item": {
-        "id": "ea088f668acf13a9d69952371212c0cb216e607d",
-        "title": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-        "title_zh": "MolmoWeb 2 简介：通过强化学习推进开放式视觉网络代理",
-        "title_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-        "title_original": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "id": "d59e03c8b24fc5f3eb3b999218d5ca14024b7169",
+        "title": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "title_zh": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型",
+        "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "title_original": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/allenai/molmoweb2",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
@@ -166,7 +83,173 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
+      }
+    },
+    {
+      "story_id": "story_07c078206f1c",
+      "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程 / Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "primary_url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ae698e0f6429fa7c57e30fdd1d2dd8b48762d486",
+          "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程 / Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "title_zh": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程",
+          "title_en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "title_original": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T14:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "ae698e0f6429fa7c57e30fdd1d2dd8b48762d486",
+          "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程 / Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "title_zh": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程",
+          "title_en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "title_original": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T14:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8455,
+      "importance": 0.8455,
+      "importance_score": 0.8455,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.964,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T14:00:00Z",
+      "latest_at": "2026-12-03T14:00:00Z",
+      "primary_item": {
+        "id": "ae698e0f6429fa7c57e30fdd1d2dd8b48762d486",
+        "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程 / Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "title_zh": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程",
+        "title_en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "title_original": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-03T16:36:12.147136Z"
+      }
+    },
+    {
+      "story_id": "story_f4feb45302ef",
+      "title": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "primary_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "02ab0b181f1c60340b9c1f4f0887f37e410fac0d",
+          "title": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "title_zh": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿",
+          "title_en": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "title_original": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T05:01:31Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "02ab0b181f1c60340b9c1f4f0887f37e410fac0d",
+          "title": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "title_zh": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿",
+          "title_en": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "title_original": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T05:01:31Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8384,
+      "importance": 0.8384,
+      "importance_score": 0.8384,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.8468,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T05:01:31Z",
+      "latest_at": "2026-12-03T05:01:31Z",
+      "primary_item": {
+        "id": "02ab0b181f1c60340b9c1f4f0887f37e410fac0d",
+        "title": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "title_zh": "VisionPsy2：推动设备上 VLM 的 Sub-1B 前沿",
+        "title_en": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "title_original": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
@@ -214,15 +297,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8333,
-      "importance": 0.8333,
-      "importance_score": 0.8333,
+      "score": 0.795,
+      "importance": 0.795,
+      "importance_score": 0.795,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9406,
+        "recency": 0.7275,
         "story_heat": 0.0
       },
       "category": "official",
@@ -249,7 +332,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
@@ -297,15 +380,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.833,
-      "importance": 0.833,
-      "importance_score": 0.833,
+      "score": 0.7947,
+      "importance": 0.7947,
+      "importance_score": 0.7947,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9387,
+        "recency": 0.726,
         "story_heat": 0.0
       },
       "category": "official",
@@ -332,279 +415,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
-      "story_id": "story_cf3fa0b5f905",
-      "title": "Codex CLI 0.173.0",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "94222985b4df79f6670c4f50d65bbca60c5d9921",
-          "title": "Codex CLI 0.173.0",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.173.0",
-          "title_original": "Codex CLI 0.173.0",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
-        {
-          "id": "94222985b4df79f6670c4f50d65bbca60c5d9921",
-          "title": "Codex CLI 0.173.0",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.173.0",
-          "title_original": "Codex CLI 0.173.0",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8156,
-      "importance": 0.8156,
-      "importance_score": 0.8156,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.72,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T00:00:00Z",
-      "latest_at": "2026-12-02T00:00:00Z",
-      "primary_item": {
-        "id": "94222985b4df79f6670c4f50d65bbca60c5d9921",
-        "title": "Codex CLI 0.173.0",
-        "title_zh": null,
-        "title_en": "Codex CLI 0.173.0",
-        "title_original": "Codex CLI 0.173.0",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
-      }
-    },
-    {
-      "story_id": "story_1f1a9e7fe5f0",
-      "title": "EVA-Bench 实现多语言化：英语分数无法告诉您什么 / EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "primary_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "44ec1342e080687a22907a0eb42bcbc50fe17304",
-          "title": "EVA-Bench 实现多语言化：英语分数无法告诉您什么 / EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "title_zh": "EVA-Bench 实现多语言化：英语分数无法告诉您什么",
-          "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "title_original": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T15:06:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "44ec1342e080687a22907a0eb42bcbc50fe17304",
-          "title": "EVA-Bench 实现多语言化：英语分数无法告诉您什么 / EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "title_zh": "EVA-Bench 实现多语言化：英语分数无法告诉您什么",
-          "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "title_original": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T15:06:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8412,
-      "importance": 0.8412,
-      "importance_score": 0.8412,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8956,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T15:06:47Z",
-      "latest_at": "2026-12-02T15:06:47Z",
-      "primary_item": {
-        "id": "44ec1342e080687a22907a0eb42bcbc50fe17304",
-        "title": "EVA-Bench 实现多语言化：英语分数无法告诉您什么 / EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-        "title_zh": "EVA-Bench 实现多语言化：英语分数无法告诉您什么",
-        "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-        "title_original": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
-      }
-    },
-    {
-      "story_id": "story_c37760110784",
-      "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
-      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-      "primary_url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
-          "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
-          "title_zh": "计费使用报告 API 仅限于过去 24 个月",
-          "title_en": "Billing usage report API limited to the past 24 months",
-          "title_original": "Billing usage report API limited to the past 24 months",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T16:31:54Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
-          "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
-          "title_zh": "计费使用报告 API 仅限于过去 24 个月",
-          "title_en": "Billing usage report API limited to the past 24 months",
-          "title_original": "Billing usage report API limited to the past 24 months",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T16:31:54Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8285,
-      "importance": 0.8285,
-      "importance_score": 0.8285,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9141,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T16:31:54Z",
-      "latest_at": "2026-12-02T16:31:54Z",
-      "primary_item": {
-        "id": "666db1edffdcdfc7bffa6f84bb484ce20881b3f2",
-        "title": "计费使用报告 API 仅限于过去 24 个月 / Billing usage report API limited to the past 24 months",
-        "title_zh": "计费使用报告 API 仅限于过去 24 个月",
-        "title_en": "Billing usage report API limited to the past 24 months",
-        "title_original": "Billing usage report API limited to the past 24 months",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
-      }
-    },
-    {
-      "story_id": "story_f60e295a77b8",
-      "title": "OpenAI 和 Salesforce 扩大合作伙伴关系，将 Salesforce 工作流程引入 ChatGPT 和 dots / OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "primary_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "story_id": "story_4d50c03f646a",
+      "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "primary_url": "https://openai.com/business/customer-stories/leave-a-nest",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "b01151b94ba7e6ff338fcabad521cb939ad8cdc8",
-          "title": "OpenAI 和 Salesforce 扩大合作伙伴关系，将 Salesforce 工作流程引入 ChatGPT 和 dots / OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "title_zh": "OpenAI 和 Salesforce 扩大合作伙伴关系，将 Salesforce 工作流程引入 ChatGPT 和 dots",
-          "title_en": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "title_original": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+          "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "title_zh": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
+          "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-02T01:05:00Z"
+          "published_at": "2026-12-02T20:00:00Z"
         }
       ],
       "source_count": 1,
@@ -613,31 +447,31 @@
       ],
       "items": [
         {
-          "id": "b01151b94ba7e6ff338fcabad521cb939ad8cdc8",
-          "title": "OpenAI 和 Salesforce 扩大合作伙伴关系，将 Salesforce 工作流程引入 ChatGPT 和 dots / OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "title_zh": "OpenAI 和 Salesforce 扩大合作伙伴关系，将 Salesforce 工作流程引入 ChatGPT 和 dots",
-          "title_en": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "title_original": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+          "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "title_zh": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
+          "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-02T01:05:00Z"
+          "published_at": "2026-12-02T20:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8116,
-      "importance": 0.8116,
-      "importance_score": 0.8116,
+      "score": 0.8058,
+      "importance": 0.8058,
+      "importance_score": 0.8058,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7313,
+        "ai_relevance": 0.91,
+        "recency": 0.7433,
         "story_heat": 0.0
       },
       "category": "official",
@@ -646,17 +480,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-02T01:05:00Z",
-      "latest_at": "2026-12-02T01:05:00Z",
+      "earliest_at": "2026-12-02T20:00:00Z",
+      "latest_at": "2026-12-02T20:00:00Z",
       "primary_item": {
-        "id": "b01151b94ba7e6ff338fcabad521cb939ad8cdc8",
-        "title": "OpenAI 和 Salesforce 扩大合作伙伴关系，将 Salesforce 工作流程引入 ChatGPT 和 dots / OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-        "title_zh": "OpenAI 和 Salesforce 扩大合作伙伴关系，将 Salesforce 工作流程引入 ChatGPT 和 dots",
-        "title_en": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-        "title_original": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+        "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "title_zh": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
+        "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -664,196 +498,112 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
-      "story_id": "story_5a20a6b78124",
-      "title": "使用情况报告现在包含用户 ID 列 / Usage reports now include a user ID column",
-      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-      "primary_url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_388ce240ae3b",
+      "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+      "url": "https://www.aibase.com/news/32695",
+      "primary_url": "https://www.aibase.com/news/32695",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
-          "title": "使用情况报告现在包含用户 ID 列 / Usage reports now include a user ID column",
-          "title_zh": "使用情况报告现在包含用户 ID 列",
-          "title_en": "Usage reports now include a user ID column",
-          "title_original": "Usage reports now include a user ID column",
+          "id": "24ffcae55aff8118407190173f7ec421614c8072",
+          "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+          "title_zh": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+          "title_en": null,
+          "title_original": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T16:07:21Z"
+          "url": "https://www.aibase.com/news/32695",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T16:32:19.320175Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub Changelog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
-          "title": "使用情况报告现在包含用户 ID 列 / Usage reports now include a user ID column",
-          "title_zh": "使用情况报告现在包含用户 ID 列",
-          "title_en": "Usage reports now include a user ID column",
-          "title_original": "Usage reports now include a user ID column",
+          "id": "24ffcae55aff8118407190173f7ec421614c8072",
+          "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+          "title_zh": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+          "title_en": null,
+          "title_original": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T16:07:21Z"
+          "url": "https://www.aibase.com/news/32695",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T16:32:19.320175Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8276,
-      "importance": 0.8276,
-      "importance_score": 0.8276,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9087,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-02T16:07:21Z",
-      "latest_at": "2026-12-02T16:07:21Z",
+      "earliest_at": "2026-12-03T16:32:19.320175Z",
+      "latest_at": "2026-12-03T16:32:19.320175Z",
       "primary_item": {
-        "id": "c6f81f7e140c07fdaec6658db5931a244c37ed7e",
-        "title": "使用情况报告现在包含用户 ID 列 / Usage reports now include a user ID column",
-        "title_zh": "使用情况报告现在包含用户 ID 列",
-        "title_en": "Usage reports now include a user ID column",
-        "title_original": "Usage reports now include a user ID column",
+        "id": "24ffcae55aff8118407190173f7ec421614c8072",
+        "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+        "title_zh": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+        "title_en": null,
+        "title_original": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "url": "https://www.aibase.com/news/32695",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
-      "story_id": "story_024ff24e65ba",
-      "title": "Voice Code Bench 加入开放 ASR 排行榜 / Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "primary_url": "https://huggingface.co/blog/voice-code-bench",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3a0bb9aad94fa62614071c3422d5b916401cb089",
-          "title": "Voice Code Bench 加入开放 ASR 排行榜 / Voice Code Bench joins the Open ASR Leaderboard",
-          "title_zh": "Voice Code Bench 加入开放 ASR 排行榜",
-          "title_en": "Voice Code Bench joins the Open ASR Leaderboard",
-          "title_original": "Voice Code Bench joins the Open ASR Leaderboard",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/voice-code-bench",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "3a0bb9aad94fa62614071c3422d5b916401cb089",
-          "title": "Voice Code Bench 加入开放 ASR 排行榜 / Voice Code Bench joins the Open ASR Leaderboard",
-          "title_zh": "Voice Code Bench 加入开放 ASR 排行榜",
-          "title_en": "Voice Code Bench joins the Open ASR Leaderboard",
-          "title_original": "Voice Code Bench joins the Open ASR Leaderboard",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/voice-code-bench",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8096,
-      "importance": 0.8096,
-      "importance_score": 0.8096,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.72,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T00:00:00Z",
-      "latest_at": "2026-12-02T00:00:00Z",
-      "primary_item": {
-        "id": "3a0bb9aad94fa62614071c3422d5b916401cb089",
-        "title": "Voice Code Bench 加入开放 ASR 排行榜 / Voice Code Bench joins the Open ASR Leaderboard",
-        "title_zh": "Voice Code Bench 加入开放 ASR 排行榜",
-        "title_en": "Voice Code Bench joins the Open ASR Leaderboard",
-        "title_original": "Voice Code Bench joins the Open ASR Leaderboard",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/voice-code-bench",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
-      }
-    },
-    {
-      "story_id": "story_8647da9ac77f",
-      "title": "在 ChatGPT 中为更多人带来点 / Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "primary_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "story_id": "story_d45fc061eee4",
+      "title": "对前沿情报的需求 / The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "primary_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "0a64740b5b6f93ddf9154be2a1dd03107d58ad97",
-          "title": "在 ChatGPT 中为更多人带来点 / Bringing dots to more people in ChatGPT",
-          "title_zh": "在 ChatGPT 中为更多人带来点",
-          "title_en": "Bringing dots to more people in ChatGPT",
-          "title_original": "Bringing dots to more people in ChatGPT",
+          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+          "title": "对前沿情报的需求 / The demand for frontier intelligence",
+          "title_zh": "对前沿情报的需求",
+          "title_en": "The demand for frontier intelligence",
+          "title_original": "The demand for frontier intelligence",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-02T00:00:00Z"
+          "published_at": "2026-12-02T20:00:00Z"
         }
       ],
       "source_count": 1,
@@ -862,31 +612,31 @@
       ],
       "items": [
         {
-          "id": "0a64740b5b6f93ddf9154be2a1dd03107d58ad97",
-          "title": "在 ChatGPT 中为更多人带来点 / Bringing dots to more people in ChatGPT",
-          "title_zh": "在 ChatGPT 中为更多人带来点",
-          "title_en": "Bringing dots to more people in ChatGPT",
-          "title_original": "Bringing dots to more people in ChatGPT",
+          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+          "title": "对前沿情报的需求 / The demand for frontier intelligence",
+          "title_zh": "对前沿情报的需求",
+          "title_en": "The demand for frontier intelligence",
+          "title_original": "The demand for frontier intelligence",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-02T00:00:00Z"
+          "published_at": "2026-12-02T20:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8096,
-      "importance": 0.8096,
-      "importance_score": 0.8096,
+      "score": 0.8058,
+      "importance": 0.8058,
+      "importance_score": 0.8058,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.72,
+        "ai_relevance": 0.91,
+        "recency": 0.7433,
         "story_heat": 0.0
       },
       "category": "official",
@@ -895,17 +645,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-02T00:00:00Z",
-      "latest_at": "2026-12-02T00:00:00Z",
+      "earliest_at": "2026-12-02T20:00:00Z",
+      "latest_at": "2026-12-02T20:00:00Z",
       "primary_item": {
-        "id": "0a64740b5b6f93ddf9154be2a1dd03107d58ad97",
-        "title": "在 ChatGPT 中为更多人带来点 / Bringing dots to more people in ChatGPT",
-        "title_zh": "在 ChatGPT 中为更多人带来点",
-        "title_en": "Bringing dots to more people in ChatGPT",
-        "title_original": "Bringing dots to more people in ChatGPT",
+        "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+        "title": "对前沿情报的需求 / The demand for frontier intelligence",
+        "title_zh": "对前沿情报的需求",
+        "title_en": "The demand for frontier intelligence",
+        "title_original": "The demand for frontier intelligence",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -913,30 +663,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
-      "story_id": "story_2734858a5d05",
-      "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-      "url": "https://www.aibase.com/news/32661",
-      "primary_url": "https://www.aibase.com/news/32661",
+      "story_id": "story_947cecf4a30f",
+      "title": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+      "url": "https://www.aibase.com/news/32694",
+      "primary_url": "https://www.aibase.com/news/32694",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "f5358f5b554ec86c79c7bfe491457dde63843e26",
-          "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-          "title_zh": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "id": "cd7d97449cb56c917f4d6fd9f0b709859111715f",
+          "title": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+          "title_zh": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
           "title_en": null,
-          "title_original": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "title_original": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32661",
+          "url": "https://www.aibase.com/news/32694",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T16:32:19.320175Z"
         }
       ],
       "source_count": 1,
@@ -945,162 +695,80 @@
       ],
       "items": [
         {
-          "id": "f5358f5b554ec86c79c7bfe491457dde63843e26",
-          "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-          "title_zh": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "id": "cd7d97449cb56c917f4d6fd9f0b709859111715f",
+          "title": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+          "title_zh": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
           "title_en": null,
-          "title_original": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
+          "title_original": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32661",
+          "url": "https://www.aibase.com/news/32694",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T16:32:19.320175Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7427,
-      "importance": 0.7427,
-      "importance_score": 0.7427,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8616,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-02T12:26:11.131099Z",
-      "latest_at": "2026-12-02T12:26:11.131099Z",
-      "primary_item": {
-        "id": "f5358f5b554ec86c79c7bfe491457dde63843e26",
-        "title": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-        "title_zh": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-        "title_en": null,
-        "title_original": "PowerToys 0.102.3290.0 更新发布，高级粘贴新增 AI 合规提示",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32661",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
-      }
-    },
-    {
-      "story_id": "story_2bee3ae39c79",
-      "title": "pull_request_target 将于 12 月 2 日开始强制执行 / pull_request_target enforcement begins December 2",
-      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-      "primary_url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "def9a309cb09fe43d92a4faf34c0e5746ef3cd30",
-          "title": "pull_request_target 将于 12 月 2 日开始强制执行 / pull_request_target enforcement begins December 2",
-          "title_zh": "pull_request_target 将于 12 月 2 日开始强制执行",
-          "title_en": "pull_request_target enforcement begins December 2",
-          "title_original": "pull_request_target enforcement begins December 2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T13:44:10Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "def9a309cb09fe43d92a4faf34c0e5746ef3cd30",
-          "title": "pull_request_target 将于 12 月 2 日开始强制执行 / pull_request_target enforcement begins December 2",
-          "title_zh": "pull_request_target 将于 12 月 2 日开始强制执行",
-          "title_en": "pull_request_target enforcement begins December 2",
-          "title_original": "pull_request_target enforcement begins December 2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T13:44:10Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.822,
-      "importance": 0.822,
-      "importance_score": 0.822,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8779,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-02T13:44:10Z",
-      "latest_at": "2026-12-02T13:44:10Z",
+      "earliest_at": "2026-12-03T16:32:19.320175Z",
+      "latest_at": "2026-12-03T16:32:19.320175Z",
       "primary_item": {
-        "id": "def9a309cb09fe43d92a4faf34c0e5746ef3cd30",
-        "title": "pull_request_target 将于 12 月 2 日开始强制执行 / pull_request_target enforcement begins December 2",
-        "title_zh": "pull_request_target 将于 12 月 2 日开始强制执行",
-        "title_en": "pull_request_target enforcement begins December 2",
-        "title_original": "pull_request_target enforcement begins December 2",
+        "id": "cd7d97449cb56c917f4d6fd9f0b709859111715f",
+        "title": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+        "title_zh": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+        "title_en": null,
+        "title_original": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "url": "https://www.aibase.com/news/32694",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
-      "story_id": "story_e4e92e2b2a81",
-      "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
-      "url": "https://www.aibase.com/news/32663",
-      "primary_url": "https://www.aibase.com/news/32663",
+      "story_id": "story_20d718993a90",
+      "title": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+      "url": "https://www.aibase.com/news/32693",
+      "primary_url": "https://www.aibase.com/news/32693",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "079d9d6f2b9fd124bd920f92861885739b22b530",
-          "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
-          "title_zh": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+          "id": "463bd38f9cfb5a6970f8610c0bf38502e2b95740",
+          "title": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+          "title_zh": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
           "title_en": null,
-          "title_original": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+          "title_original": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32663",
+          "url": "https://www.aibase.com/news/32693",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T16:32:19.320175Z"
         }
       ],
       "source_count": 1,
@@ -1109,48 +777,49 @@
       ],
       "items": [
         {
-          "id": "079d9d6f2b9fd124bd920f92861885739b22b530",
-          "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
-          "title_zh": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+          "id": "463bd38f9cfb5a6970f8610c0bf38502e2b95740",
+          "title": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+          "title_zh": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
           "title_en": null,
-          "title_original": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+          "title_original": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32663",
+          "url": "https://www.aibase.com/news/32693",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T16:32:19.320175Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7427,
-      "importance": 0.7427,
-      "importance_score": 0.7427,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8616,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-02T12:26:11.131099Z",
-      "latest_at": "2026-12-02T12:26:11.131099Z",
+      "earliest_at": "2026-12-03T16:32:19.320175Z",
+      "latest_at": "2026-12-03T16:32:19.320175Z",
       "primary_item": {
-        "id": "079d9d6f2b9fd124bd920f92861885739b22b530",
-        "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
-        "title_zh": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+        "id": "463bd38f9cfb5a6970f8610c0bf38502e2b95740",
+        "title": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+        "title_zh": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
         "title_en": null,
-        "title_original": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+        "title_original": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32663",
+        "url": "https://www.aibase.com/news/32693",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1158,30 +827,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
-      "story_id": "story_80b8e595a070",
-      "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
-      "url": "https://www.aibase.com/news/32662",
-      "primary_url": "https://www.aibase.com/news/32662",
+      "story_id": "story_6ad5b939d2fb",
+      "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+      "url": "https://www.aibase.com/news/32691",
+      "primary_url": "https://www.aibase.com/news/32691",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c69fa303f42163935954d595f4989e6a468506db",
-          "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
-          "title_zh": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+          "id": "acad540475ef19792dab056c5f0173ea1c580dae",
+          "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+          "title_zh": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
           "title_en": null,
-          "title_original": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+          "title_original": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32662",
+          "url": "https://www.aibase.com/news/32691",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T15:43:19.320175Z"
         }
       ],
       "source_count": 1,
@@ -1190,48 +859,49 @@
       ],
       "items": [
         {
-          "id": "c69fa303f42163935954d595f4989e6a468506db",
-          "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
-          "title_zh": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+          "id": "acad540475ef19792dab056c5f0173ea1c580dae",
+          "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+          "title_zh": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
           "title_en": null,
-          "title_original": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+          "title_original": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32662",
+          "url": "https://www.aibase.com/news/32691",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T15:43:19.320175Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7427,
-      "importance": 0.7427,
-      "importance_score": 0.7427,
+      "score": 0.7655,
+      "importance": 0.7655,
+      "importance_score": 0.7655,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8616,
+        "recency": 0.9883,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-02T12:26:11.131099Z",
-      "latest_at": "2026-12-02T12:26:11.131099Z",
+      "earliest_at": "2026-12-03T15:43:19.320175Z",
+      "latest_at": "2026-12-03T15:43:19.320175Z",
       "primary_item": {
-        "id": "c69fa303f42163935954d595f4989e6a468506db",
-        "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
-        "title_zh": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+        "id": "acad540475ef19792dab056c5f0173ea1c580dae",
+        "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+        "title_zh": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
         "title_en": null,
-        "title_original": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
+        "title_original": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32662",
+        "url": "https://www.aibase.com/news/32691",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1239,30 +909,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
-      "story_id": "story_297f87d31a7c",
-      "title": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
-      "url": "https://www.aibase.com/news/32665",
-      "primary_url": "https://www.aibase.com/news/32665",
+      "story_id": "story_5cb677585cba",
+      "title": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
+      "url": "https://www.aibase.com/news/32688",
+      "primary_url": "https://www.aibase.com/news/32688",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "d6e971a49adc4b3e2fe49b7a8346828744aa1a36",
-          "title": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
-          "title_zh": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+          "id": "90da396ec1c8ae6669f9d7a050365c1a43991439",
+          "title": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
+          "title_zh": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
           "title_en": null,
-          "title_original": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+          "title_original": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32665",
+          "url": "https://www.aibase.com/news/32688",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T15:32:19.320175Z"
         }
       ],
       "source_count": 1,
@@ -1271,48 +941,49 @@
       ],
       "items": [
         {
-          "id": "d6e971a49adc4b3e2fe49b7a8346828744aa1a36",
-          "title": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
-          "title_zh": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+          "id": "90da396ec1c8ae6669f9d7a050365c1a43991439",
+          "title": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
+          "title_zh": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
           "title_en": null,
-          "title_original": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+          "title_original": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32665",
+          "url": "https://www.aibase.com/news/32688",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T15:32:19.320175Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7427,
-      "importance": 0.7427,
-      "importance_score": 0.7427,
+      "score": 0.765,
+      "importance": 0.765,
+      "importance_score": 0.765,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8616,
+        "recency": 0.9857,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-02T12:26:11.131099Z",
-      "latest_at": "2026-12-02T12:26:11.131099Z",
+      "earliest_at": "2026-12-03T15:32:19.320175Z",
+      "latest_at": "2026-12-03T15:32:19.320175Z",
       "primary_item": {
-        "id": "d6e971a49adc4b3e2fe49b7a8346828744aa1a36",
-        "title": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
-        "title_zh": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+        "id": "90da396ec1c8ae6669f9d7a050365c1a43991439",
+        "title": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
+        "title_zh": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
         "title_en": null,
-        "title_original": "纯靠公式“捏”出 3D 光影！谷歌 AI 调动 10 万单元格演极限操作",
+        "title_original": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32665",
+        "url": "https://www.aibase.com/news/32688",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1320,30 +991,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
-      "story_id": "story_f8a352b9907e",
-      "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
-      "url": "https://www.aibase.com/news/32660",
-      "primary_url": "https://www.aibase.com/news/32660",
+      "story_id": "story_fd5da9b26e65",
+      "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+      "url": "https://www.aibase.com/news/32689",
+      "primary_url": "https://www.aibase.com/news/32689",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b71aa4afef9bc818edc317adfce95aa178f76a99",
-          "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
-          "title_zh": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+          "id": "cf2510a38b77d2d92505b4c401febb555825823e",
+          "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+          "title_zh": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
           "title_en": null,
-          "title_original": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+          "title_original": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32660",
+          "url": "https://www.aibase.com/news/32689",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T15:32:19.320175Z"
         }
       ],
       "source_count": 1,
@@ -1352,48 +1023,49 @@
       ],
       "items": [
         {
-          "id": "b71aa4afef9bc818edc317adfce95aa178f76a99",
-          "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
-          "title_zh": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+          "id": "cf2510a38b77d2d92505b4c401febb555825823e",
+          "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+          "title_zh": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
           "title_en": null,
-          "title_original": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+          "title_original": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32660",
+          "url": "https://www.aibase.com/news/32689",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T15:32:19.320175Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7427,
-      "importance": 0.7427,
-      "importance_score": 0.7427,
+      "score": 0.765,
+      "importance": 0.765,
+      "importance_score": 0.765,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8616,
+        "recency": 0.9857,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-02T12:26:11.131099Z",
-      "latest_at": "2026-12-02T12:26:11.131099Z",
+      "earliest_at": "2026-12-03T15:32:19.320175Z",
+      "latest_at": "2026-12-03T15:32:19.320175Z",
       "primary_item": {
-        "id": "b71aa4afef9bc818edc317adfce95aa178f76a99",
-        "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
-        "title_zh": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+        "id": "cf2510a38b77d2d92505b4c401febb555825823e",
+        "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+        "title_zh": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
         "title_en": null,
-        "title_original": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
+        "title_original": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32660",
+        "url": "https://www.aibase.com/news/32689",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1401,30 +1073,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
-      "story_id": "story_1eabd36341d2",
-      "title": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
-      "url": "https://www.aibase.com/news/32659",
-      "primary_url": "https://www.aibase.com/news/32659",
+      "story_id": "story_e86c5cff0d19",
+      "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
+      "url": "https://www.aibase.com/news/32690",
+      "primary_url": "https://www.aibase.com/news/32690",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b1ab2fe6158b5746a2264a48b9498e4b9e6ca3f0",
-          "title": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
-          "title_zh": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+          "id": "130a9eef2c2ce6ce82deb5c8a82eb470dc346cca",
+          "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
+          "title_zh": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
           "title_en": null,
-          "title_original": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+          "title_original": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32659",
+          "url": "https://www.aibase.com/news/32690",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T15:32:19.320175Z"
         }
       ],
       "source_count": 1,
@@ -1433,48 +1105,49 @@
       ],
       "items": [
         {
-          "id": "b1ab2fe6158b5746a2264a48b9498e4b9e6ca3f0",
-          "title": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
-          "title_zh": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+          "id": "130a9eef2c2ce6ce82deb5c8a82eb470dc346cca",
+          "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
+          "title_zh": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
           "title_en": null,
-          "title_original": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+          "title_original": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32659",
+          "url": "https://www.aibase.com/news/32690",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-02T12:26:11.131099Z"
+          "published_at": "2026-12-03T15:32:19.320175Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7427,
-      "importance": 0.7427,
-      "importance_score": 0.7427,
+      "score": 0.765,
+      "importance": 0.765,
+      "importance_score": 0.765,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8616,
+        "recency": 0.9857,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-02T12:26:11.131099Z",
-      "latest_at": "2026-12-02T12:26:11.131099Z",
+      "earliest_at": "2026-12-03T15:32:19.320175Z",
+      "latest_at": "2026-12-03T15:32:19.320175Z",
       "primary_item": {
-        "id": "b1ab2fe6158b5746a2264a48b9498e4b9e6ca3f0",
-        "title": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
-        "title_zh": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+        "id": "130a9eef2c2ce6ce82deb5c8a82eb470dc346cca",
+        "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
+        "title_zh": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
         "title_en": null,
-        "title_original": "连说 100 遍“A”后突然狂笑打鸣！高拟真 AI 虚拟人互动翻车引热议",
+        "title_original": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32659",
+        "url": "https://www.aibase.com/news/32690",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1482,7 +1155,367 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
+      }
+    },
+    {
+      "story_id": "story_117ecc79c70e",
+      "title": "AI杀伤链剖析",
+      "url": "https://ai-killchain.airwars.org",
+      "primary_url": "https://ai-killchain.airwars.org",
+      "source": "ai-killchain.airwars.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "febddec26e4e7a89041cb335be21416aacac5d24",
+          "title": "AI杀伤链剖析",
+          "title_zh": "AI杀伤链剖析",
+          "title_en": null,
+          "title_original": "AI杀伤链剖析",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://ai-killchain.airwars.org",
+          "source": "ai-killchain.airwars.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-03T10:37:35.659000Z"
+        },
+        {
+          "id": "ee52de49df47ac69fc50ffd655d6c46e6d1c9bde",
+          "title": "AI杀伤链剖析 / Anatomy of an AI Kill Chain",
+          "title_zh": "AI杀伤链剖析",
+          "title_en": "Anatomy of an AI Kill Chain",
+          "title_original": "Anatomy of an AI Kill Chain",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://ai-killchain.airwars.org",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-03T08:18:38Z"
+        },
+        {
+          "id": "389b3ef0351f0a3e626fa8668dc80587ef27e5c6",
+          "title": "人工智能杀伤链剖析 / Anatomy of an AI Kill Chain",
+          "title_zh": "人工智能杀伤链剖析",
+          "title_en": "Anatomy of an AI Kill Chain",
+          "title_original": "Anatomy of an AI Kill Chain",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50742477",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-03T08:18:38Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "ai-killchain.airwars.org",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "febddec26e4e7a89041cb335be21416aacac5d24",
+          "title": "AI杀伤链剖析",
+          "title_zh": "AI杀伤链剖析",
+          "title_en": null,
+          "title_original": "AI杀伤链剖析",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://ai-killchain.airwars.org",
+          "source": "ai-killchain.airwars.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-03T10:37:35.659000Z"
+        },
+        {
+          "id": "ee52de49df47ac69fc50ffd655d6c46e6d1c9bde",
+          "title": "AI杀伤链剖析 / Anatomy of an AI Kill Chain",
+          "title_zh": "AI杀伤链剖析",
+          "title_en": "Anatomy of an AI Kill Chain",
+          "title_original": "Anatomy of an AI Kill Chain",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://ai-killchain.airwars.org",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-03T08:18:38Z"
+        },
+        {
+          "id": "389b3ef0351f0a3e626fa8668dc80587ef27e5c6",
+          "title": "人工智能杀伤链剖析 / Anatomy of an AI Kill Chain",
+          "title_zh": "人工智能杀伤链剖析",
+          "title_en": "Anatomy of an AI Kill Chain",
+          "title_original": "Anatomy of an AI Kill Chain",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50742477",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-03T08:18:38Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5561,
+      "importance": 0.5561,
+      "importance_score": 0.5561,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9182,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-03T08:18:38Z",
+      "latest_at": "2026-12-03T10:37:35.659000Z",
+      "primary_item": {
+        "id": "febddec26e4e7a89041cb335be21416aacac5d24",
+        "title": "AI杀伤链剖析",
+        "title_zh": "AI杀伤链剖析",
+        "title_en": null,
+        "title_original": "AI杀伤链剖析",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://ai-killchain.airwars.org",
+        "source": "ai-killchain.airwars.org",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-03T16:36:12.147136Z"
+      }
+    },
+    {
+      "story_id": "story_17c14ac27351",
+      "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+      "url": "https://www.aibase.com/news/32683",
+      "primary_url": "https://www.aibase.com/news/32683",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "fa2218be9ab4da005c8004d80fb2e2dae711b2e8",
+          "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+          "title_zh": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+          "title_en": null,
+          "title_original": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32683",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T14:32:19.320175Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "fa2218be9ab4da005c8004d80fb2e2dae711b2e8",
+          "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+          "title_zh": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+          "title_en": null,
+          "title_original": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32683",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T14:32:19.320175Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9715,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T14:32:19.320175Z",
+      "latest_at": "2026-12-03T14:32:19.320175Z",
+      "primary_item": {
+        "id": "fa2218be9ab4da005c8004d80fb2e2dae711b2e8",
+        "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+        "title_zh": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+        "title_en": null,
+        "title_original": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32683",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-03T16:36:12.147136Z"
+      }
+    },
+    {
+      "story_id": "story_f84417fd1b69",
+      "title": "AI 采用是一个组织设计问题",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "primary_url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "source": "cottageindustry.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e8b4b78c31fede802663307a9b76d55da675446a",
+          "title": "AI 采用是一个组织设计问题",
+          "title_zh": "AI 采用是一个组织设计问题",
+          "title_en": null,
+          "title_original": "AI 采用是一个组织设计问题",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "source": "cottageindustry.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-02T23:43:39.536000Z"
+        },
+        {
+          "id": "7c52434491c2a48db383ff55562cf2bda0daf84b",
+          "title": "AI 采用是一个组织设计问题 / AI adoption is an org design problem",
+          "title_zh": "AI 采用是一个组织设计问题",
+          "title_en": "AI adoption is an org design problem",
+          "title_original": "AI adoption is an org design problem",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-02T18:22:32Z"
+        },
+        {
+          "id": "2a35bb2a2393de1847a670e1ea1121bb694c34cf",
+          "title": "人工智能的采用是一个组织设计问题 / AI adoption is an org design problem",
+          "title_zh": "人工智能的采用是一个组织设计问题",
+          "title_en": "AI adoption is an org design problem",
+          "title_original": "AI adoption is an org design problem",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50733215",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T18:22:32Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "cottageindustry.ai",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "e8b4b78c31fede802663307a9b76d55da675446a",
+          "title": "AI 采用是一个组织设计问题",
+          "title_zh": "AI 采用是一个组织设计问题",
+          "title_en": null,
+          "title_original": "AI 采用是一个组织设计问题",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "source": "cottageindustry.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-02T23:43:39.536000Z"
+        },
+        {
+          "id": "7c52434491c2a48db383ff55562cf2bda0daf84b",
+          "title": "AI 采用是一个组织设计问题 / AI adoption is an org design problem",
+          "title_zh": "AI 采用是一个组织设计问题",
+          "title_en": "AI adoption is an org design problem",
+          "title_original": "AI adoption is an org design problem",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-02T18:22:32Z"
+        },
+        {
+          "id": "2a35bb2a2393de1847a670e1ea1121bb694c34cf",
+          "title": "人工智能的采用是一个组织设计问题 / AI adoption is an org design problem",
+          "title_zh": "人工智能的采用是一个组织设计问题",
+          "title_en": "AI adoption is an org design problem",
+          "title_original": "AI adoption is an org design problem",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50733215",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-02T18:22:32Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.532,
+      "importance": 0.532,
+      "importance_score": 0.532,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7845,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-02T18:22:32Z",
+      "latest_at": "2026-12-02T23:43:39.536000Z",
+      "primary_item": {
+        "id": "e8b4b78c31fede802663307a9b76d55da675446a",
+        "title": "AI 采用是一个组织设计问题",
+        "title_zh": "AI 采用是一个组织设计问题",
+        "title_en": null,
+        "title_original": "AI 采用是一个组织设计问题",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+        "source": "cottageindustry.ai",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
@@ -1588,15 +1621,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5699,
-      "importance": 0.5699,
-      "importance_score": 0.5699,
+      "score": 0.5293,
+      "importance": 0.5293,
+      "importance_score": 0.5293,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9948,
+        "recency": 0.7695,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1621,7 +1654,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     },
     {
@@ -1727,15 +1760,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5678,
-      "importance": 0.5678,
-      "importance_score": 0.5678,
+      "score": 0.5277,
+      "importance": 0.5277,
+      "importance_score": 0.5277,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9834,
+        "recency": 0.7607,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1760,7 +1793,89 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-02T22:48:54.699396Z"
+        "scored_at": "2026-12-03T16:36:12.147136Z"
+      }
+    },
+    {
+      "story_id": "story_c239db13844d",
+      "title": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+      "url": "https://www.aibase.com/news/32686",
+      "primary_url": "https://www.aibase.com/news/32686",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "da5dccca4a54a339efe6d9e9fcae2e3cf3d8af95",
+          "title": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+          "title_zh": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+          "title_en": null,
+          "title_original": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32686",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T14:32:19.320175Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "da5dccca4a54a339efe6d9e9fcae2e3cf3d8af95",
+          "title": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+          "title_zh": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+          "title_en": null,
+          "title_original": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32686",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-03T14:32:19.320175Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9715,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T14:32:19.320175Z",
+      "latest_at": "2026-12-03T14:32:19.320175Z",
+      "primary_item": {
+        "id": "da5dccca4a54a339efe6d9e9fcae2e3cf3d8af95",
+        "title": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+        "title_zh": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+        "title_en": null,
+        "title_original": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32686",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-03T16:36:12.147136Z"
       }
     }
   ]
