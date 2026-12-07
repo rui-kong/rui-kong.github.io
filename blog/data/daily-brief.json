@@ -1,145 +1,1022 @@
 {
-  "generated_at": "2026-12-06T23:24:46.484519Z",
+  "generated_at": "2026-12-07T04:13:52.516477Z",
   "window_hours": 24,
-  "total_items": 9,
+  "total_items": 20,
   "items": [
     {
-      "story_id": "story_9c8706e1c43f",
-      "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "primary_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "source": "hazyresearch.stanford.edu",
+      "story_id": "story_9b36bb47647c",
+      "title": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+      "url": "https://www.aibase.com/news/32732",
+      "primary_url": "https://www.aibase.com/news/32732",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c74e5ae12ca9f764a3fc2edca0b4f4768de59698",
+          "title": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+          "title_zh": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+          "title_en": null,
+          "title_original": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32732",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c74e5ae12ca9f764a3fc2edca0b4f4768de59698",
+          "title": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+          "title_zh": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+          "title_en": null,
+          "title_original": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32732",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
+      "primary_item": {
+        "id": "c74e5ae12ca9f764a3fc2edca0b4f4768de59698",
+        "title": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+        "title_zh": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+        "title_en": null,
+        "title_original": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32732",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_5ad05afee2d7",
+      "title": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-06-ai-deep-signals-weekly-2026-w49",
+      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-06-ai-deep-signals-weekly-2026-w49",
+      "source": "Daily Digest",
+      "source_name": "AI HubToday",
+      "sources": [
+        {
+          "id": "a5a435ffad9b8f4ba0f594e2f6995f5861abd336",
+          "title": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+          "title_zh": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+          "title_en": null,
+          "title_original": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-06-ai-deep-signals-weekly-2026-w49",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-07T03:28:48Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Daily Digest"
+      ],
+      "items": [
+        {
+          "id": "a5a435ffad9b8f4ba0f594e2f6995f5861abd336",
+          "title": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+          "title_zh": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+          "title_en": null,
+          "title_original": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-06-ai-deep-signals-weekly-2026-w49",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-07T03:28:48Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7657,
+      "importance": 0.7657,
+      "importance_score": 0.7657,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9892,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-07T03:28:48Z",
+      "latest_at": "2026-12-07T03:28:48Z",
+      "primary_item": {
+        "id": "a5a435ffad9b8f4ba0f594e2f6995f5861abd336",
+        "title": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+        "title_zh": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+        "title_en": null,
+        "title_original": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-06-ai-deep-signals-weekly-2026-w49",
+        "source": "Daily Digest",
+        "source_name": "AI HubToday"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_07b2b42b5ca4",
+      "title": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
+      "url": "https://www.aibase.com/news/32725",
+      "primary_url": "https://www.aibase.com/news/32725",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0c8e436db9c89b4597347ed4e041c47cb02fc636",
+          "title": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
+          "title_zh": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
+          "title_en": null,
+          "title_original": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32725",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0c8e436db9c89b4597347ed4e041c47cb02fc636",
+          "title": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
+          "title_zh": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
+          "title_en": null,
+          "title_original": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32725",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
+      "primary_item": {
+        "id": "0c8e436db9c89b4597347ed4e041c47cb02fc636",
+        "title": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
+        "title_zh": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
+        "title_en": null,
+        "title_original": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32725",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_ee2602a168aa",
+      "title": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
+      "url": "https://www.aibase.com/news/32720",
+      "primary_url": "https://www.aibase.com/news/32720",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "529bfac31a608e1e916fecf8d0a956efd623cb96",
+          "title": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
+          "title_zh": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
+          "title_en": null,
+          "title_original": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32720",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "529bfac31a608e1e916fecf8d0a956efd623cb96",
+          "title": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
+          "title_zh": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
+          "title_en": null,
+          "title_original": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32720",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
+      "primary_item": {
+        "id": "529bfac31a608e1e916fecf8d0a956efd623cb96",
+        "title": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
+        "title_zh": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
+        "title_en": null,
+        "title_original": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32720",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_1c7f30b9321a",
+      "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+      "url": "https://www.aibase.com/news/32733",
+      "primary_url": "https://www.aibase.com/news/32733",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e9496c5697ea476a51e3ab3a7f6aee6080171726",
+          "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+          "title_zh": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+          "title_en": null,
+          "title_original": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32733",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "e9496c5697ea476a51e3ab3a7f6aee6080171726",
+          "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+          "title_zh": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+          "title_en": null,
+          "title_original": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32733",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
+      "primary_item": {
+        "id": "e9496c5697ea476a51e3ab3a7f6aee6080171726",
+        "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+        "title_zh": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+        "title_en": null,
+        "title_original": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32733",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_8026cec53060",
+      "title": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+      "url": "https://www.aibase.com/news/32722",
+      "primary_url": "https://www.aibase.com/news/32722",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "8524067ea4286a47e2071a8f6fd0df31ab801546",
+          "title": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+          "title_zh": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+          "title_en": null,
+          "title_original": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32722",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "8524067ea4286a47e2071a8f6fd0df31ab801546",
+          "title": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+          "title_zh": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+          "title_en": null,
+          "title_original": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32722",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
+      "primary_item": {
+        "id": "8524067ea4286a47e2071a8f6fd0df31ab801546",
+        "title": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+        "title_zh": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+        "title_en": null,
+        "title_original": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32722",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_156a4c3e1236",
+      "title": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+      "url": "https://www.aibase.com/news/32729",
+      "primary_url": "https://www.aibase.com/news/32729",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "bd9052f9a94eb3fca61182a29794ee35be8b3dce",
+          "title": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+          "title_zh": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+          "title_en": null,
+          "title_original": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32729",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "bd9052f9a94eb3fca61182a29794ee35be8b3dce",
+          "title": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+          "title_zh": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+          "title_en": null,
+          "title_original": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32729",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
+      "primary_item": {
+        "id": "bd9052f9a94eb3fca61182a29794ee35be8b3dce",
+        "title": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+        "title_zh": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+        "title_en": null,
+        "title_original": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32729",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_ae902f443c52",
+      "title": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+      "url": "https://www.aibase.com/news/32726",
+      "primary_url": "https://www.aibase.com/news/32726",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "2607b60e5b1f0cdcda91a747b8b73caa9e0d22c2",
+          "title": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+          "title_zh": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+          "title_en": null,
+          "title_original": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32726",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "2607b60e5b1f0cdcda91a747b8b73caa9e0d22c2",
+          "title": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+          "title_zh": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+          "title_en": null,
+          "title_original": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32726",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
+      "primary_item": {
+        "id": "2607b60e5b1f0cdcda91a747b8b73caa9e0d22c2",
+        "title": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+        "title_zh": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+        "title_en": null,
+        "title_original": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32726",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_5039a7d4cdfa",
+      "title": "NSA正在考虑限制人工智能驱动的密码学研究",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "primary_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "source": "www.reuters.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "58d7315280b2edfaea000d0ad145cf137f222e3d",
-          "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
-          "title_zh": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
+          "id": "b6504af79f2116e561ffbbb65c4c332fdaa82cd2",
+          "title": "NSA正在考虑限制人工智能驱动的密码学研究",
+          "title_zh": "NSA正在考虑限制人工智能驱动的密码学研究",
           "title_en": null,
-          "title_original": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
+          "title_original": "NSA正在考虑限制人工智能驱动的密码学研究",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "source": "hazyresearch.stanford.edu",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+          "source": "www.reuters.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-06T16:29:44.072000Z"
+          "published_at": "2026-12-07T01:49:44.323000Z"
         },
         {
-          "id": "3bc8f211a7b7a676a082c573181dc451252876d4",
-          "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
-          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "id": "5e9c7a4ff00e444ed5ed222454154778b93de0aa",
+          "title": "NSA正在考虑限制人工智能驱动的密码学研究 / NSA weighing restrictions on AI-powered cryptography work",
+          "title_zh": "NSA正在考虑限制人工智能驱动的密码学研究",
+          "title_en": "NSA weighing restrictions on AI-powered cryptography work",
+          "title_original": "NSA weighing restrictions on AI-powered cryptography work",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50780294",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-06T02:30:00Z"
-        },
-        {
-          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
-          "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "title_zh": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
-          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-06T02:30:00Z"
+          "published_at": "2026-12-06T20:29:13Z"
+        },
+        {
+          "id": "3eec8a21d101510726114a09998ab14e16b93014",
+          "title": "美国国家安全局（NSA）权衡对人工智能驱动的加密工作的限制 / NSA weighing restrictions on AI-powered cryptography work",
+          "title_zh": "美国国家安全局（NSA）权衡对人工智能驱动的加密工作的限制",
+          "title_en": "NSA weighing restrictions on AI-powered cryptography work",
+          "title_original": "NSA weighing restrictions on AI-powered cryptography work",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50787397",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T20:29:13Z"
         }
       ],
       "source_count": 3,
       "source_names": [
         "Hacker News",
         "hackernews",
-        "hazyresearch.stanford.edu"
+        "www.reuters.com"
       ],
       "items": [
         {
-          "id": "58d7315280b2edfaea000d0ad145cf137f222e3d",
-          "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
-          "title_zh": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
+          "id": "b6504af79f2116e561ffbbb65c4c332fdaa82cd2",
+          "title": "NSA正在考虑限制人工智能驱动的密码学研究",
+          "title_zh": "NSA正在考虑限制人工智能驱动的密码学研究",
           "title_en": null,
-          "title_original": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
+          "title_original": "NSA正在考虑限制人工智能驱动的密码学研究",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "source": "hazyresearch.stanford.edu",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+          "source": "www.reuters.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-06T16:29:44.072000Z"
+          "published_at": "2026-12-07T01:49:44.323000Z"
         },
         {
-          "id": "3bc8f211a7b7a676a082c573181dc451252876d4",
-          "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
-          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "id": "5e9c7a4ff00e444ed5ed222454154778b93de0aa",
+          "title": "NSA正在考虑限制人工智能驱动的密码学研究 / NSA weighing restrictions on AI-powered cryptography work",
+          "title_zh": "NSA正在考虑限制人工智能驱动的密码学研究",
+          "title_en": "NSA weighing restrictions on AI-powered cryptography work",
+          "title_original": "NSA weighing restrictions on AI-powered cryptography work",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50780294",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-06T02:30:00Z"
-        },
-        {
-          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
-          "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "title_zh": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
-          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-06T02:30:00Z"
+          "published_at": "2026-12-06T20:29:13Z"
+        },
+        {
+          "id": "3eec8a21d101510726114a09998ab14e16b93014",
+          "title": "美国国家安全局（NSA）权衡对人工智能驱动的加密工作的限制 / NSA weighing restrictions on AI-powered cryptography work",
+          "title_zh": "美国国家安全局（NSA）权衡对人工智能驱动的加密工作的限制",
+          "title_en": "NSA weighing restrictions on AI-powered cryptography work",
+          "title_original": "NSA weighing restrictions on AI-powered cryptography work",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50787397",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T20:29:13Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5537,
-      "importance": 0.5537,
-      "importance_score": 0.5537,
+      "score": 0.5647,
+      "importance": 0.5647,
+      "importance_score": 0.5647,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9049,
+        "recency": 0.9659,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-06T02:30:00Z",
-      "latest_at": "2026-12-06T16:29:44.072000Z",
+      "earliest_at": "2026-12-06T20:29:13Z",
+      "latest_at": "2026-12-07T01:49:44.323000Z",
       "primary_item": {
-        "id": "58d7315280b2edfaea000d0ad145cf137f222e3d",
-        "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
-        "title_zh": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
+        "id": "b6504af79f2116e561ffbbb65c4c332fdaa82cd2",
+        "title": "NSA正在考虑限制人工智能驱动的密码学研究",
+        "title_zh": "NSA正在考虑限制人工智能驱动的密码学研究",
         "title_en": null,
-        "title_original": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
+        "title_original": "NSA正在考虑限制人工智能驱动的密码学研究",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-        "source": "hazyresearch.stanford.edu",
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+        "source": "www.reuters.com",
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T23:28:35.397452Z"
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_ad473843ade6",
+      "title": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "primary_url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "733158bc12802e2ce28da446004a6ea6f8e8d43e",
+          "title": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+          "title_zh": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+          "title_en": null,
+          "title_original": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-07T01:17:41.041000Z"
+        },
+        {
+          "id": "81cc47c4d5342d231385b663d4365633705f4f11",
+          "title": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告 / Claude now burns your own tokens preparing bug reports for Anthropic",
+          "title_zh": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+          "title_en": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "title_original": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T22:53:09Z"
+        },
+        {
+          "id": "ab3bb9dc139c57c699e05e7a379ec4ee6483aed2",
+          "title": "Claude现在燃烧你自己的代币，为 Anthropic 准备错误报告 / Claude now burns your own tokens preparing bug reports for Anthropic",
+          "title_zh": "Claude现在燃烧你自己的代币，为 Anthropic 准备错误报告",
+          "title_en": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "title_original": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50788769",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T22:53:09Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "733158bc12802e2ce28da446004a6ea6f8e8d43e",
+          "title": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+          "title_zh": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+          "title_en": null,
+          "title_original": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-07T01:17:41.041000Z"
+        },
+        {
+          "id": "81cc47c4d5342d231385b663d4365633705f4f11",
+          "title": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告 / Claude now burns your own tokens preparing bug reports for Anthropic",
+          "title_zh": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+          "title_en": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "title_original": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T22:53:09Z"
+        },
+        {
+          "id": "ab3bb9dc139c57c699e05e7a379ec4ee6483aed2",
+          "title": "Claude现在燃烧你自己的代币，为 Anthropic 准备错误报告 / Claude now burns your own tokens preparing bug reports for Anthropic",
+          "title_zh": "Claude现在燃烧你自己的代币，为 Anthropic 准备错误报告",
+          "title_en": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "title_original": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50788769",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T22:53:09Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5633,
+      "importance": 0.5633,
+      "importance_score": 0.5633,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9585,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T22:53:09Z",
+      "latest_at": "2026-12-07T01:17:41.041000Z",
+      "primary_item": {
+        "id": "733158bc12802e2ce28da446004a6ea6f8e8d43e",
+        "title": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+        "title_zh": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+        "title_en": null,
+        "title_original": "Claude 现在会消耗你自己的 tokens，为 Anthropic 准备错误报告",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://twitter.com/game00dev/status/2129709935953076495",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_b8e640e368ce",
+      "title": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
+      "url": "https://www.aibase.com/news/32731",
+      "primary_url": "https://www.aibase.com/news/32731",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "492f44657e57a8e855a0fc851de7160ab5e89e1b",
+          "title": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
+          "title_zh": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
+          "title_en": null,
+          "title_original": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32731",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "492f44657e57a8e855a0fc851de7160ab5e89e1b",
+          "title": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
+          "title_zh": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
+          "title_en": null,
+          "title_original": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32731",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
+      "primary_item": {
+        "id": "492f44657e57a8e855a0fc851de7160ab5e89e1b",
+        "title": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
+        "title_zh": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
+        "title_en": null,
+        "title_original": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32731",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
       }
     },
     {
@@ -245,15 +1122,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5506,
-      "importance": 0.5506,
-      "importance_score": 0.5506,
+      "score": 0.5398,
+      "importance": 0.5398,
+      "importance_score": 0.5398,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8877,
+        "recency": 0.828,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -278,146 +1155,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T23:28:35.397452Z"
+        "scored_at": "2026-12-07T04:17:41.577013Z"
       }
     },
     {
-      "story_id": "story_8e2b9460e3b1",
-      "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
-      "url": "https://ghollbeck.github.io/claude-coke-blog",
-      "primary_url": "https://ghollbeck.github.io/claude-coke-blog",
-      "source": "ghollbeck.github.io",
-      "source_name": "Buzzing",
+      "story_id": "story_a612951b0ecb",
+      "title": "Opus 5.5悄然改变了42.8%企业提示中的业务指令 / Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "primary_url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "c468170d6b1aafb21533ff9aa5c714efa60a026c",
-          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
-          "title_zh": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
-          "title_en": null,
-          "title_original": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "id": "df78ea0e5d5afa391812a522b06f0afefc77424e",
+          "title": "Opus 5.5悄然改变了42.8%企业提示中的业务指令 / Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "title_zh": "Opus 5.5悄然改变了42.8%企业提示中的业务指令",
+          "title_en": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "title_original": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://ghollbeck.github.io/claude-coke-blog",
-          "source": "ghollbeck.github.io",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T13:49:28.002000Z"
+          "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T22:32:45Z"
         },
         {
-          "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
-          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_zh": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
-          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "id": "c848d72f3938d043fa63a3e307ef6df7075f7ea2",
+          "title": "Opus 5.5悄然改变了42.8%企业提示中的业务指令 / Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "title_zh": "Opus 5.5悄然改变了42.8%企业提示中的业务指令",
+          "title_en": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "title_original": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://ghollbeck.github.io/claude-coke-blog",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-06T00:06:27Z"
-        },
-        {
-          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
-          "title": "Claude·可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_zh": "Claude·可乐：阿尔特工会从暗网上购买可卡因吗？",
-          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50779417",
+          "url": "https://news.ycombinator.com/item?id=50788570",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-06T00:06:27Z"
+          "published_at": "2026-12-06T22:32:45Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "ghollbeck.github.io",
+        "Hacker News",
         "hackernews"
       ],
       "items": [
         {
-          "id": "c468170d6b1aafb21533ff9aa5c714efa60a026c",
-          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
-          "title_zh": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
-          "title_en": null,
-          "title_original": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "id": "df78ea0e5d5afa391812a522b06f0afefc77424e",
+          "title": "Opus 5.5悄然改变了42.8%企业提示中的业务指令 / Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "title_zh": "Opus 5.5悄然改变了42.8%企业提示中的业务指令",
+          "title_en": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "title_original": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://ghollbeck.github.io/claude-coke-blog",
-          "source": "ghollbeck.github.io",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T13:49:28.002000Z"
+          "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T22:32:45Z"
         },
         {
-          "id": "8908bfd39d77a3ae37f3b1ee37a80de876841e44",
-          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_zh": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
-          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "id": "c848d72f3938d043fa63a3e307ef6df7075f7ea2",
+          "title": "Opus 5.5悄然改变了42.8%企业提示中的业务指令 / Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "title_zh": "Opus 5.5悄然改变了42.8%企业提示中的业务指令",
+          "title_en": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "title_original": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://ghollbeck.github.io/claude-coke-blog",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-06T00:06:27Z"
-        },
-        {
-          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
-          "title": "Claude·可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_zh": "Claude·可乐：阿尔特工会从暗网上购买可卡因吗？",
-          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50779417",
+          "url": "https://news.ycombinator.com/item?id=50788570",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-06T00:06:27Z"
+          "published_at": "2026-12-06T22:32:45Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5475,
-      "importance": 0.5475,
-      "importance_score": 0.5475,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5316,
+      "importance": 0.5316,
+      "importance_score": 0.5316,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8707,
-        "story_heat": 0.5
+        "recency": 0.9212,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-06T00:06:27Z",
-      "latest_at": "2026-12-06T13:49:28.002000Z",
+      "earliest_at": "2026-12-06T22:32:45Z",
+      "latest_at": "2026-12-06T22:32:45Z",
       "primary_item": {
-        "id": "c468170d6b1aafb21533ff9aa5c714efa60a026c",
-        "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
-        "title_zh": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
-        "title_en": null,
-        "title_original": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+        "id": "df78ea0e5d5afa391812a522b06f0afefc77424e",
+        "title": "Opus 5.5悄然改变了42.8%企业提示中的业务指令 / Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+        "title_zh": "Opus 5.5悄然改变了42.8%企业提示中的业务指令",
+        "title_en": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+        "title_original": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://ghollbeck.github.io/claude-coke-blog",
-        "source": "ghollbeck.github.io",
-        "source_name": "Buzzing"
+        "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T23:28:35.397452Z"
+        "scored_at": "2026-12-07T04:17:41.577013Z"
       }
     },
     {
@@ -494,15 +1342,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5417,
-      "importance": 0.5417,
-      "importance_score": 0.5417,
+      "score": 0.5299,
+      "importance": 0.5299,
+      "importance_score": 0.5299,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9774,
+        "recency": 0.9117,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -527,227 +1375,89 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T23:28:35.397452Z"
+        "scored_at": "2026-12-07T04:17:41.577013Z"
       }
     },
     {
-      "story_id": "story_d9db15d46091",
-      "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "primary_url": "https://vectoral.com/blog/llm-honeypot-network",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "story_id": "story_b831353ec2fb",
+      "title": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
+      "url": "https://www.aibase.com/news/32723",
+      "primary_url": "https://www.aibase.com/news/32723",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
-          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
-          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
-          "title_en": "Learnings from running an LLM honeypot network",
-          "title_original": "Learnings from running an LLM honeypot network",
+          "id": "0c2fc33855eb16c8b27b6cc1d99db6cd5edb1cfd",
+          "title": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
+          "title_zh": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
+          "title_en": null,
+          "title_original": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://vectoral.com/blog/llm-honeypot-network",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-06T20:02:17Z"
-        },
-        {
-          "id": "792b3c0510db12806df80b0b006b9a1d3abb426a",
-          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
-          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
-          "title_en": "Learnings from running an LLM honeypot network",
-          "title_original": "Learnings from running an LLM honeypot network",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50787125",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-06T20:02:17Z"
+          "url": "https://www.aibase.com/news/32723",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Hacker News",
-        "hackernews"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
-          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
-          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
-          "title_en": "Learnings from running an LLM honeypot network",
-          "title_original": "Learnings from running an LLM honeypot network",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://vectoral.com/blog/llm-honeypot-network",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-06T20:02:17Z"
-        },
-        {
-          "id": "792b3c0510db12806df80b0b006b9a1d3abb426a",
-          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
-          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
-          "title_en": "Learnings from running an LLM honeypot network",
-          "title_original": "Learnings from running an LLM honeypot network",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50787125",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-06T20:02:17Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5372,
-      "importance": 0.5372,
-      "importance_score": 0.5372,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9524,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-06T20:02:17Z",
-      "latest_at": "2026-12-06T20:02:17Z",
-      "primary_item": {
-        "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
-        "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
-        "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
-        "title_en": "Learnings from running an LLM honeypot network",
-        "title_original": "Learnings from running an LLM honeypot network",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://vectoral.com/blog/llm-honeypot-network",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T23:28:35.397452Z"
-      }
-    },
-    {
-      "story_id": "story_0c88124d548b",
-      "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "primary_url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c1fede48df2f8542eaaf6cd3e58d83f6edc7853e",
-          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
-          "title_zh": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "id": "0c2fc33855eb16c8b27b6cc1d99db6cd5edb1cfd",
+          "title": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
+          "title_zh": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
           "title_en": null,
-          "title_original": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "title_original": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T16:45:34.675000Z"
-        },
-        {
-          "id": "d493ee0a433a1e998bd988fb5acc9634d6ef67d9",
-          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-          "title_zh": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
-          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-06T14:46:23Z"
+          "url": "https://www.aibase.com/news/32723",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
         }
       ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "c1fede48df2f8542eaaf6cd3e58d83f6edc7853e",
-          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
-          "title_zh": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
-          "title_en": null,
-          "title_original": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T16:45:34.675000Z"
-        },
-        {
-          "id": "d493ee0a433a1e998bd988fb5acc9634d6ef67d9",
-          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-          "title_zh": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
-          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-06T14:46:23Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5293,
-      "importance": 0.5293,
-      "importance_score": 0.5293,
-      "importance_label": "值得关注",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9084,
-        "story_heat": 0.25
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "multi_source"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-06T14:46:23Z",
-      "latest_at": "2026-12-06T16:45:34.675000Z",
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
       "primary_item": {
-        "id": "c1fede48df2f8542eaaf6cd3e58d83f6edc7853e",
-        "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
-        "title_zh": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+        "id": "0c2fc33855eb16c8b27b6cc1d99db6cd5edb1cfd",
+        "title": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
+        "title_zh": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
         "title_en": null,
-        "title_original": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+        "title_original": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
+        "url": "https://www.aibase.com/news/32723",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T23:28:35.397452Z"
+        "scored_at": "2026-12-07T04:17:41.577013Z"
       }
     },
     {
@@ -824,15 +1534,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5293,
-      "importance": 0.5293,
-      "importance_score": 0.5293,
+      "score": 0.5183,
+      "importance": 0.5183,
+      "importance_score": 0.5183,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9084,
+        "recency": 0.8473,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -857,154 +1567,126 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T23:28:35.397452Z"
+        "scored_at": "2026-12-07T04:17:41.577013Z"
       }
     },
     {
-      "story_id": "story_bd2d1926f85b",
-      "title": "MAI Transcribe 2.5：语音识别的新前沿",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
-      "primary_url": "https://microsoft.ai/news/mai-transcribe-2-5",
-      "source": "microsoft.ai",
-      "source_name": "Buzzing",
+      "story_id": "story_565e53c28c9e",
+      "title": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
+      "url": "https://www.aibase.com/news/32727",
+      "primary_url": "https://www.aibase.com/news/32727",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "32b4a664410020525ecd4eb2e8c739d0297514b3",
-          "title": "MAI Transcribe 2.5：语音识别的新前沿",
-          "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
+          "id": "5e31d84f06aaae46df8a57016433a99893b88129",
+          "title": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
+          "title_zh": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
           "title_en": null,
-          "title_original": "MAI Transcribe 2.5：语音识别的新前沿",
+          "title_original": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
-          "source": "microsoft.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T06:21:43.764000Z"
-        },
-        {
-          "id": "061f9ed3f1914345850347d434b0dc080fdea4d9",
-          "title": "MAI Transcribe 2.5：语音识别的新前沿 / MAI Transcribe 2.5: The new frontier of speech recognition",
-          "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
-          "title_en": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "title_original": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-06T04:03:56Z"
+          "url": "https://www.aibase.com/news/32727",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Hacker News",
-        "microsoft.ai"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "32b4a664410020525ecd4eb2e8c739d0297514b3",
-          "title": "MAI Transcribe 2.5：语音识别的新前沿",
-          "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
+          "id": "5e31d84f06aaae46df8a57016433a99893b88129",
+          "title": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
+          "title_zh": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
           "title_en": null,
-          "title_original": "MAI Transcribe 2.5：语音识别的新前沿",
+          "title_original": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
-          "source": "microsoft.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T06:21:43.764000Z"
-        },
-        {
-          "id": "061f9ed3f1914345850347d434b0dc080fdea4d9",
-          "title": "MAI Transcribe 2.5：语音识别的新前沿 / MAI Transcribe 2.5: The new frontier of speech recognition",
-          "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
-          "title_en": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "title_original": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-06T04:03:56Z"
+          "url": "https://www.aibase.com/news/32727",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5065,
-      "importance": 0.5065,
-      "importance_score": 0.5065,
-      "importance_label": "值得关注",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7817,
-        "story_heat": 0.25
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "multi_source"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-06T04:03:56Z",
-      "latest_at": "2026-12-06T06:21:43.764000Z",
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
       "primary_item": {
-        "id": "32b4a664410020525ecd4eb2e8c739d0297514b3",
-        "title": "MAI Transcribe 2.5：语音识别的新前沿",
-        "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
+        "id": "5e31d84f06aaae46df8a57016433a99893b88129",
+        "title": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
+        "title_zh": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
         "title_en": null,
-        "title_original": "MAI Transcribe 2.5：语音识别的新前沿",
+        "title_original": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://microsoft.ai/news/mai-transcribe-2-5",
-        "source": "microsoft.ai",
-        "source_name": "Buzzing"
+        "url": "https://www.aibase.com/news/32727",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T23:28:35.397452Z"
+        "scored_at": "2026-12-07T04:17:41.577013Z"
       }
     },
     {
-      "story_id": "story_8d4895ad4a84",
-      "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "story_id": "story_d9db15d46091",
+      "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "primary_url": "https://vectoral.com/blog/llm-honeypot-network",
       "source": "Hacker News",
       "source_name": "TechURLs",
       "sources": [
         {
-          "id": "e8d23a576a6f86cfe56a5637c83a5c2c2d75d790",
-          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
-          "title_zh": "Gemini API 中的对话中系统指令",
-          "title_en": "Mid-conversation system instructions in the Gemini API",
-          "title_original": "Mid-conversation system instructions in the Gemini API",
+          "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
+          "title_en": "Learnings from running an LLM honeypot network",
+          "title_original": "Learnings from running an LLM honeypot network",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-06T17:08:35Z"
+          "published_at": "2026-12-06T20:02:17Z"
         },
         {
-          "id": "9e8c550a480d480c6f12d202b1e446562ddc9ecf",
-          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
-          "title_zh": "Gemini API 中的对话中系统指令",
-          "title_en": "Mid-conversation system instructions in the Gemini API",
-          "title_original": "Mid-conversation system instructions in the Gemini API",
+          "id": "792b3c0510db12806df80b0b006b9a1d3abb426a",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
+          "title_en": "Learnings from running an LLM honeypot network",
+          "title_original": "Learnings from running an LLM honeypot network",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50785466",
+          "url": "https://news.ycombinator.com/item?id=50787125",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-06T17:08:35Z"
+          "published_at": "2026-12-06T20:02:17Z"
         }
       ],
       "source_count": 2,
@@ -1014,62 +1696,62 @@
       ],
       "items": [
         {
-          "id": "e8d23a576a6f86cfe56a5637c83a5c2c2d75d790",
-          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
-          "title_zh": "Gemini API 中的对话中系统指令",
-          "title_en": "Mid-conversation system instructions in the Gemini API",
-          "title_original": "Mid-conversation system instructions in the Gemini API",
+          "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
+          "title_en": "Learnings from running an LLM honeypot network",
+          "title_original": "Learnings from running an LLM honeypot network",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-06T17:08:35Z"
+          "published_at": "2026-12-06T20:02:17Z"
         },
         {
-          "id": "9e8c550a480d480c6f12d202b1e446562ddc9ecf",
-          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
-          "title_zh": "Gemini API 中的对话中系统指令",
-          "title_en": "Mid-conversation system instructions in the Gemini API",
-          "title_original": "Mid-conversation system instructions in the Gemini API",
+          "id": "792b3c0510db12806df80b0b006b9a1d3abb426a",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
+          "title_en": "Learnings from running an LLM honeypot network",
+          "title_original": "Learnings from running an LLM honeypot network",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50785466",
+          "url": "https://news.ycombinator.com/item?id=50787125",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-06T17:08:35Z"
+          "published_at": "2026-12-06T20:02:17Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5302,
-      "importance": 0.5302,
-      "importance_score": 0.5302,
+      "score": 0.5257,
+      "importance": 0.5257,
+      "importance_score": 0.5257,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9134,
+        "recency": 0.8884,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-06T17:08:35Z",
-      "latest_at": "2026-12-06T17:08:35Z",
+      "earliest_at": "2026-12-06T20:02:17Z",
+      "latest_at": "2026-12-06T20:02:17Z",
       "primary_item": {
-        "id": "e8d23a576a6f86cfe56a5637c83a5c2c2d75d790",
-        "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
-        "title_zh": "Gemini API 中的对话中系统指令",
-        "title_en": "Mid-conversation system instructions in the Gemini API",
-        "title_original": "Mid-conversation system instructions in the Gemini API",
+        "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
+        "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+        "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
+        "title_en": "Learnings from running an LLM honeypot network",
+        "title_original": "Learnings from running an LLM honeypot network",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+        "url": "https://vectoral.com/blog/llm-honeypot-network",
         "source": "Hacker News",
         "source_name": "TechURLs"
       },
@@ -1077,7 +1759,199 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T23:28:35.397452Z"
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_0c88124d548b",
+      "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "primary_url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c1fede48df2f8542eaaf6cd3e58d83f6edc7853e",
+          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "title_zh": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "title_en": null,
+          "title_original": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T16:45:34.675000Z"
+        },
+        {
+          "id": "d493ee0a433a1e998bd988fb5acc9634d6ef67d9",
+          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "title_zh": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T14:46:23Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "c1fede48df2f8542eaaf6cd3e58d83f6edc7853e",
+          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "title_zh": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "title_en": null,
+          "title_original": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T16:45:34.675000Z"
+        },
+        {
+          "id": "d493ee0a433a1e998bd988fb5acc9634d6ef67d9",
+          "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "title_zh": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T14:46:23Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5183,
+      "importance": 0.5183,
+      "importance_score": 0.5183,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8473,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T14:46:23Z",
+      "latest_at": "2026-12-06T16:45:34.675000Z",
+      "primary_item": {
+        "id": "c1fede48df2f8542eaaf6cd3e58d83f6edc7853e",
+        "title": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+        "title_zh": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+        "title_en": null,
+        "title_original": "OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
+      }
+    },
+    {
+      "story_id": "story_916c193bc967",
+      "title": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
+      "url": "https://www.aibase.com/news/32721",
+      "primary_url": "https://www.aibase.com/news/32721",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a1a4cc4f017cb54e93429896fe1ffeb9d9457380",
+          "title": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
+          "title_zh": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
+          "title_en": null,
+          "title_original": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32721",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a1a4cc4f017cb54e93429896fe1ffeb9d9457380",
+          "title": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
+          "title_zh": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
+          "title_en": null,
+          "title_original": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32721",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-07T04:13:52.516477Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-07T04:13:52.516477Z",
+      "latest_at": "2026-12-07T04:13:52.516477Z",
+      "primary_item": {
+        "id": "a1a4cc4f017cb54e93429896fe1ffeb9d9457380",
+        "title": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
+        "title_zh": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
+        "title_en": null,
+        "title_original": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32721",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-07T04:17:41.577013Z"
       }
     }
   ]
