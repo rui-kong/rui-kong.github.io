@@ -1,8 +1,91 @@
 {
-  "generated_at": "2026-12-08T22:21:32.322433Z",
+  "generated_at": "2026-12-09T02:40:02.273826Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_4edb0195373c",
+      "title": "Codex CLI 0.175.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "primary_url": "https://developers.openai.com/codex/changelog",
+      "source": "OpenAI Codex Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "45beeb6f2e674205375ff97297682c3b0b772c54",
+          "title": "Codex CLI 0.175.0",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.175.0",
+          "title_original": "Codex CLI 0.175.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI Codex Changelog"
+      ],
+      "items": [
+        {
+          "id": "45beeb6f2e674205375ff97297682c3b0b772c54",
+          "title": "Codex CLI 0.175.0",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.175.0",
+          "title_original": "Codex CLI 0.175.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8592,
+      "importance": 0.8592,
+      "importance_score": 0.8592,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.9622,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T00:00:00Z",
+      "latest_at": "2026-12-09T00:00:00Z",
+      "primary_item": {
+        "id": "45beeb6f2e674205375ff97297682c3b0b772c54",
+        "title": "Codex CLI 0.175.0",
+        "title_zh": null,
+        "title_en": "Codex CLI 0.175.0",
+        "title_original": "Codex CLI 0.175.0",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://developers.openai.com/codex/changelog",
+        "source": "OpenAI Codex Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-09T02:43:55.053292Z"
+      }
+    },
     {
       "story_id": "story_17bb6862bf94",
       "title": "SPECTER3：用于科学检索和专利检索的嵌入 / SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -48,15 +131,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8602,
-      "importance": 0.8602,
-      "importance_score": 0.8602,
+      "score": 0.8497,
+      "importance": 0.8497,
+      "importance_score": 0.8497,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.968,
+        "recency": 0.9096,
         "story_heat": 0.0
       },
       "category": "official",
@@ -83,30 +166,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
-      "story_id": "story_e2b971fc5c43",
-      "title": "Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories",
-      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+      "story_id": "story_b333ebbad5e3",
+      "title": "Dependabot 自托管运行器将需要 Docker 23+ / Dependabot self-hosted runners will require Docker 23+",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "045315aaee85bc3f3a957c18581b3ee7c73da404",
-          "title": "Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories",
-          "title_zh": "Dependabot 警报现在在不活动的代码仓库上暂停",
-          "title_en": "Dependabot alerts now pause on inactive repositories",
-          "title_original": "Dependabot alerts now pause on inactive repositories",
+          "id": "3fe2eb54b390fc7e740d3973551caae36088a7e7",
+          "title": "Dependabot 自托管运行器将需要 Docker 23+ / Dependabot self-hosted runners will require Docker 23+",
+          "title_zh": "Dependabot 自托管运行器将需要 Docker 23+",
+          "title_en": "Dependabot self-hosted runners will require Docker 23+",
+          "title_original": "Dependabot self-hosted runners will require Docker 23+",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-08T21:56:45Z"
+          "published_at": "2026-12-08T22:21:55Z"
         }
       ],
       "source_count": 1,
@@ -115,31 +198,31 @@
       ],
       "items": [
         {
-          "id": "045315aaee85bc3f3a957c18581b3ee7c73da404",
-          "title": "Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories",
-          "title_zh": "Dependabot 警报现在在不活动的代码仓库上暂停",
-          "title_en": "Dependabot alerts now pause on inactive repositories",
-          "title_original": "Dependabot alerts now pause on inactive repositories",
+          "id": "3fe2eb54b390fc7e740d3973551caae36088a7e7",
+          "title": "Dependabot 自托管运行器将需要 Docker 23+ / Dependabot self-hosted runners will require Docker 23+",
+          "title_zh": "Dependabot 自托管运行器将需要 Docker 23+",
+          "title_en": "Dependabot self-hosted runners will require Docker 23+",
+          "title_original": "Dependabot self-hosted runners will require Docker 23+",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-08T21:56:45Z"
+          "published_at": "2026-12-08T22:21:55Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8429,
-      "importance": 0.8429,
-      "importance_score": 0.8429,
+      "score": 0.8332,
+      "importance": 0.8332,
+      "importance_score": 0.8332,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9941,
+        "recency": 0.9398,
         "story_heat": 0.0
       },
       "category": "official",
@@ -148,17 +231,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T21:56:45Z",
-      "latest_at": "2026-12-08T21:56:45Z",
+      "earliest_at": "2026-12-08T22:21:55Z",
+      "latest_at": "2026-12-08T22:21:55Z",
       "primary_item": {
-        "id": "045315aaee85bc3f3a957c18581b3ee7c73da404",
-        "title": "Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories",
-        "title_zh": "Dependabot 警报现在在不活动的代码仓库上暂停",
-        "title_en": "Dependabot alerts now pause on inactive repositories",
-        "title_original": "Dependabot alerts now pause on inactive repositories",
+        "id": "3fe2eb54b390fc7e740d3973551caae36088a7e7",
+        "title": "Dependabot 自托管运行器将需要 Docker 23+ / Dependabot self-hosted runners will require Docker 23+",
+        "title_zh": "Dependabot 自托管运行器将需要 Docker 23+",
+        "title_en": "Dependabot self-hosted runners will require Docker 23+",
+        "title_original": "Dependabot self-hosted runners will require Docker 23+",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+        "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -166,7 +249,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
@@ -214,15 +297,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.841,
-      "importance": 0.841,
-      "importance_score": 0.841,
+      "score": 0.8308,
+      "importance": 0.8308,
+      "importance_score": 0.8308,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.939,
+        "recency": 0.8824,
         "story_heat": 0.0
       },
       "category": "official",
@@ -249,7 +332,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
@@ -297,15 +380,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8382,
-      "importance": 0.8382,
-      "importance_score": 0.8382,
+      "score": 0.8277,
+      "importance": 0.8277,
+      "importance_score": 0.8277,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.968,
+        "recency": 0.9096,
         "story_heat": 0.0
       },
       "category": "official",
@@ -332,7 +415,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
@@ -380,15 +463,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8306,
-      "importance": 0.8306,
-      "importance_score": 0.8306,
+      "score": 0.8205,
+      "importance": 0.8205,
+      "importance_score": 0.8205,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9255,
+        "recency": 0.8697,
         "story_heat": 0.0
       },
       "category": "official",
@@ -415,7 +498,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
@@ -463,15 +546,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8243,
-      "importance": 0.8243,
-      "importance_score": 0.8243,
+      "score": 0.8147,
+      "importance": 0.8147,
+      "importance_score": 0.8147,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8907,
+        "recency": 0.837,
         "story_heat": 0.0
       },
       "category": "official",
@@ -498,30 +581,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
-      "story_id": "story_0ecc4417c612",
-      "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
-      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
-      "primary_url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+      "story_id": "story_e2b971fc5c43",
+      "title": "Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "16da50091acfb5a2879aff62bca71df932632b56",
-          "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
-          "title_zh": "通过 REST API 管理自定义模式试运行",
-          "title_en": "Manage custom pattern dry runs via REST API",
-          "title_original": "Manage custom pattern dry runs via REST API",
+          "id": "045315aaee85bc3f3a957c18581b3ee7c73da404",
+          "title": "Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories",
+          "title_zh": "Dependabot 警报现在在不活动的代码仓库上暂停",
+          "title_en": "Dependabot alerts now pause on inactive repositories",
+          "title_original": "Dependabot alerts now pause on inactive repositories",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-08T21:56:25Z"
+          "published_at": "2026-12-08T21:56:45Z"
         }
       ],
       "source_count": 1,
@@ -530,31 +613,31 @@
       ],
       "items": [
         {
-          "id": "16da50091acfb5a2879aff62bca71df932632b56",
-          "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
-          "title_zh": "通过 REST API 管理自定义模式试运行",
-          "title_en": "Manage custom pattern dry runs via REST API",
-          "title_original": "Manage custom pattern dry runs via REST API",
+          "id": "045315aaee85bc3f3a957c18581b3ee7c73da404",
+          "title": "Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories",
+          "title_zh": "Dependabot 警报现在在不活动的代码仓库上暂停",
+          "title_en": "Dependabot alerts now pause on inactive repositories",
+          "title_original": "Dependabot alerts now pause on inactive repositories",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-08T21:56:25Z"
+          "published_at": "2026-12-08T21:56:45Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8429,
-      "importance": 0.8429,
-      "importance_score": 0.8429,
+      "score": 0.8321,
+      "importance": 0.8321,
+      "importance_score": 0.8321,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.994,
+        "recency": 0.9341,
         "story_heat": 0.0
       },
       "category": "official",
@@ -563,17 +646,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T21:56:25Z",
-      "latest_at": "2026-12-08T21:56:25Z",
+      "earliest_at": "2026-12-08T21:56:45Z",
+      "latest_at": "2026-12-08T21:56:45Z",
       "primary_item": {
-        "id": "16da50091acfb5a2879aff62bca71df932632b56",
-        "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
-        "title_zh": "通过 REST API 管理自定义模式试运行",
-        "title_en": "Manage custom pattern dry runs via REST API",
-        "title_original": "Manage custom pattern dry runs via REST API",
+        "id": "045315aaee85bc3f3a957c18581b3ee7c73da404",
+        "title": "Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories",
+        "title_zh": "Dependabot 警报现在在不活动的代码仓库上暂停",
+        "title_en": "Dependabot alerts now pause on inactive repositories",
+        "title_original": "Dependabot alerts now pause on inactive repositories",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+        "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -581,7 +664,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
@@ -629,15 +712,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8306,
-      "importance": 0.8306,
-      "importance_score": 0.8306,
+      "score": 0.8205,
+      "importance": 0.8205,
+      "importance_score": 0.8205,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9255,
+        "recency": 0.8697,
         "story_heat": 0.0
       },
       "category": "official",
@@ -664,7 +747,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
@@ -712,15 +795,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8263,
-      "importance": 0.8263,
-      "importance_score": 0.8263,
+      "score": 0.8175,
+      "importance": 0.8175,
+      "importance_score": 0.8175,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8127,
+        "recency": 0.7637,
         "story_heat": 0.0
       },
       "category": "official",
@@ -747,30 +830,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
-      "story_id": "story_eceefef25a7a",
-      "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-      "primary_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+      "story_id": "story_0ecc4417c612",
+      "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
+      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+      "primary_url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
-          "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
-          "title_zh": "GitHub Actions 工作流程日志的秘密扫描已普遍可用",
-          "title_en": "Secret scanning for GitHub Actions workflow logs is generally available",
-          "title_original": "Secret scanning for GitHub Actions workflow logs is generally available",
+          "id": "16da50091acfb5a2879aff62bca71df932632b56",
+          "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
+          "title_zh": "通过 REST API 管理自定义模式试运行",
+          "title_en": "Manage custom pattern dry runs via REST API",
+          "title_original": "Manage custom pattern dry runs via REST API",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+          "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-08T21:48:06Z"
+          "published_at": "2026-12-08T21:56:25Z"
         }
       ],
       "source_count": 1,
@@ -779,31 +862,31 @@
       ],
       "items": [
         {
-          "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
-          "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
-          "title_zh": "GitHub Actions 工作流程日志的秘密扫描已普遍可用",
-          "title_en": "Secret scanning for GitHub Actions workflow logs is generally available",
-          "title_original": "Secret scanning for GitHub Actions workflow logs is generally available",
+          "id": "16da50091acfb5a2879aff62bca71df932632b56",
+          "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
+          "title_zh": "通过 REST API 管理自定义模式试运行",
+          "title_en": "Manage custom pattern dry runs via REST API",
+          "title_original": "Manage custom pattern dry runs via REST API",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+          "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-08T21:48:06Z"
+          "published_at": "2026-12-08T21:56:25Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8426,
-      "importance": 0.8426,
-      "importance_score": 0.8426,
+      "score": 0.8321,
+      "importance": 0.8321,
+      "importance_score": 0.8321,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.992,
+        "recency": 0.934,
         "story_heat": 0.0
       },
       "category": "official",
@@ -812,17 +895,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T21:48:06Z",
-      "latest_at": "2026-12-08T21:48:06Z",
+      "earliest_at": "2026-12-08T21:56:25Z",
+      "latest_at": "2026-12-08T21:56:25Z",
       "primary_item": {
-        "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
-        "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
-        "title_zh": "GitHub Actions 工作流程日志的秘密扫描已普遍可用",
-        "title_en": "Secret scanning for GitHub Actions workflow logs is generally available",
-        "title_original": "Secret scanning for GitHub Actions workflow logs is generally available",
+        "id": "16da50091acfb5a2879aff62bca71df932632b56",
+        "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
+        "title_zh": "通过 REST API 管理自定义模式试运行",
+        "title_en": "Manage custom pattern dry runs via REST API",
+        "title_original": "Manage custom pattern dry runs via REST API",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+        "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -830,90 +913,89 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
-      "story_id": "story_b1b2c72f78c9",
-      "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "primary_url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_7b6db2cb0d7b",
+      "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+      "url": "https://www.aibase.com/news/32782",
+      "primary_url": "https://www.aibase.com/news/32782",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-          "title_zh": "集线器上的后量子 SSH",
-          "title_en": "Post-quantum SSH on the Hub",
-          "title_original": "Post-quantum SSH on the Hub",
+          "id": "900f5e7041399c10e77300bfd3a24cb3566e176f",
+          "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+          "title_zh": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+          "title_en": null,
+          "title_original": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-08T00:00:00Z"
+          "url": "https://www.aibase.com/news/32782",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-09T02:40:02.273826Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-          "title_zh": "集线器上的后量子 SSH",
-          "title_en": "Post-quantum SSH on the Hub",
-          "title_original": "Post-quantum SSH on the Hub",
+          "id": "900f5e7041399c10e77300bfd3a24cb3566e176f",
+          "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+          "title_zh": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+          "title_en": null,
+          "title_original": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-08T00:00:00Z"
+          "url": "https://www.aibase.com/news/32782",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-09T02:40:02.273826Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8103,
-      "importance": 0.8103,
-      "importance_score": 0.8103,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7241,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T00:00:00Z",
-      "latest_at": "2026-12-08T00:00:00Z",
+      "earliest_at": "2026-12-09T02:40:02.273826Z",
+      "latest_at": "2026-12-09T02:40:02.273826Z",
       "primary_item": {
-        "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-        "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-        "title_zh": "集线器上的后量子 SSH",
-        "title_en": "Post-quantum SSH on the Hub",
-        "title_original": "Post-quantum SSH on the Hub",
+        "id": "900f5e7041399c10e77300bfd3a24cb3566e176f",
+        "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+        "title_zh": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+        "title_en": null,
+        "title_original": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ssh-post-quantum",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
+        "url": "https://www.aibase.com/news/32782",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
@@ -961,15 +1043,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8121,
-      "importance": 0.8121,
-      "importance_score": 0.8121,
+      "score": 0.8036,
+      "importance": 0.8036,
+      "importance_score": 0.8036,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7783,
+        "recency": 0.7313,
         "story_heat": 0.0
       },
       "category": "official",
@@ -996,7 +1078,254 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
+      }
+    },
+    {
+      "story_id": "story_eceefef25a7a",
+      "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+      "primary_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
+          "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
+          "title_zh": "GitHub Actions 工作流程日志的秘密扫描已普遍可用",
+          "title_en": "Secret scanning for GitHub Actions workflow logs is generally available",
+          "title_original": "Secret scanning for GitHub Actions workflow logs is generally available",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T21:48:06Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
+          "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
+          "title_zh": "GitHub Actions 工作流程日志的秘密扫描已普遍可用",
+          "title_en": "Secret scanning for GitHub Actions workflow logs is generally available",
+          "title_original": "Secret scanning for GitHub Actions workflow logs is generally available",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T21:48:06Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8318,
+      "importance": 0.8318,
+      "importance_score": 0.8318,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9321,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T21:48:06Z",
+      "latest_at": "2026-12-08T21:48:06Z",
+      "primary_item": {
+        "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
+        "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
+        "title_zh": "GitHub Actions 工作流程日志的秘密扫描已普遍可用",
+        "title_en": "Secret scanning for GitHub Actions workflow logs is generally available",
+        "title_original": "Secret scanning for GitHub Actions workflow logs is generally available",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-09T02:43:55.053292Z"
+      }
+    },
+    {
+      "story_id": "story_31801145b15a",
+      "title": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+      "url": "https://www.aibase.com/news/32780",
+      "primary_url": "https://www.aibase.com/news/32780",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "551c619a2091f8e26035ec806cb0e1b48dc9b0d7",
+          "title": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+          "title_zh": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+          "title_en": null,
+          "title_original": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32780",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-09T02:40:02.273826Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "551c619a2091f8e26035ec806cb0e1b48dc9b0d7",
+          "title": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+          "title_zh": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+          "title_en": null,
+          "title_original": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32780",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-09T02:40:02.273826Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T02:40:02.273826Z",
+      "latest_at": "2026-12-09T02:40:02.273826Z",
+      "primary_item": {
+        "id": "551c619a2091f8e26035ec806cb0e1b48dc9b0d7",
+        "title": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+        "title_zh": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+        "title_en": null,
+        "title_original": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32780",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-09T02:43:55.053292Z"
+      }
+    },
+    {
+      "story_id": "story_81ac573804cc",
+      "title": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+      "url": "https://www.aibase.com/news/32787",
+      "primary_url": "https://www.aibase.com/news/32787",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6ed625627bd1440db6c418eda92c26b92f07b728",
+          "title": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+          "title_zh": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+          "title_en": null,
+          "title_original": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32787",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-09T02:40:02.273826Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "6ed625627bd1440db6c418eda92c26b92f07b728",
+          "title": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+          "title_zh": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+          "title_en": null,
+          "title_original": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32787",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-09T02:40:02.273826Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T02:40:02.273826Z",
+      "latest_at": "2026-12-09T02:40:02.273826Z",
+      "primary_item": {
+        "id": "6ed625627bd1440db6c418eda92c26b92f07b728",
+        "title": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+        "title_zh": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+        "title_en": null,
+        "title_original": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32787",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
@@ -1044,15 +1373,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8368,
-      "importance": 0.8368,
-      "importance_score": 0.8368,
+      "score": 0.8264,
+      "importance": 0.8264,
+      "importance_score": 0.8264,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.96,
+        "recency": 0.9021,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1079,30 +1408,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
-      "story_id": "story_6385d49deb5a",
-      "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
-      "url": "https://www.aibase.com/news/32777",
-      "primary_url": "https://www.aibase.com/news/32777",
+      "story_id": "story_4c0a21535ba0",
+      "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+      "url": "https://www.aibase.com/news/32781",
+      "primary_url": "https://www.aibase.com/news/32781",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
-          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
-          "title_zh": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "id": "d762b3f543d475a212f44724ca83c93f5b54966e",
+          "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+          "title_zh": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
           "title_en": null,
-          "title_original": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "title_original": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32777",
+          "url": "https://www.aibase.com/news/32781",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T11:52:55.141631Z"
+          "published_at": "2026-12-09T02:40:02.273826Z"
         }
       ],
       "source_count": 1,
@@ -1111,48 +1440,49 @@
       ],
       "items": [
         {
-          "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
-          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
-          "title_zh": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "id": "d762b3f543d475a212f44724ca83c93f5b54966e",
+          "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+          "title_zh": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
           "title_en": null,
-          "title_original": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "title_original": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32777",
+          "url": "https://www.aibase.com/news/32781",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T11:52:55.141631Z"
+          "published_at": "2026-12-09T02:40:02.273826Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7423,
-      "importance": 0.7423,
-      "importance_score": 0.7423,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8596,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-08T11:52:55.141631Z",
-      "latest_at": "2026-12-08T11:52:55.141631Z",
+      "earliest_at": "2026-12-09T02:40:02.273826Z",
+      "latest_at": "2026-12-09T02:40:02.273826Z",
       "primary_item": {
-        "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
-        "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
-        "title_zh": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+        "id": "d762b3f543d475a212f44724ca83c93f5b54966e",
+        "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+        "title_zh": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
         "title_en": null,
-        "title_original": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+        "title_original": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32777",
+        "url": "https://www.aibase.com/news/32781",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1160,30 +1490,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
-      "story_id": "story_b104c786c3d8",
-      "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
-      "url": "https://www.aibase.com/news/32776",
-      "primary_url": "https://www.aibase.com/news/32776",
+      "story_id": "story_edcfe83b611d",
+      "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+      "url": "https://www.aibase.com/news/32784",
+      "primary_url": "https://www.aibase.com/news/32784",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
-          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
-          "title_zh": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "id": "08f4db7728170f796e2d3ea708a3d5c4b4e3fbc8",
+          "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+          "title_zh": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
           "title_en": null,
-          "title_original": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "title_original": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32776",
+          "url": "https://www.aibase.com/news/32784",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T11:52:55.141631Z"
+          "published_at": "2026-12-09T02:40:02.273826Z"
         }
       ],
       "source_count": 1,
@@ -1192,48 +1522,49 @@
       ],
       "items": [
         {
-          "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
-          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
-          "title_zh": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "id": "08f4db7728170f796e2d3ea708a3d5c4b4e3fbc8",
+          "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+          "title_zh": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
           "title_en": null,
-          "title_original": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "title_original": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32776",
+          "url": "https://www.aibase.com/news/32784",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T11:52:55.141631Z"
+          "published_at": "2026-12-09T02:40:02.273826Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7423,
-      "importance": 0.7423,
-      "importance_score": 0.7423,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8596,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-08T11:52:55.141631Z",
-      "latest_at": "2026-12-08T11:52:55.141631Z",
+      "earliest_at": "2026-12-09T02:40:02.273826Z",
+      "latest_at": "2026-12-09T02:40:02.273826Z",
       "primary_item": {
-        "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
-        "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
-        "title_zh": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+        "id": "08f4db7728170f796e2d3ea708a3d5c4b4e3fbc8",
+        "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+        "title_zh": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
         "title_en": null,
-        "title_original": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+        "title_original": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32776",
+        "url": "https://www.aibase.com/news/32784",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1241,30 +1572,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     },
     {
-      "story_id": "story_777663919a78",
-      "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
-      "url": "https://www.aibase.com/news/32775",
-      "primary_url": "https://www.aibase.com/news/32775",
+      "story_id": "story_2dd9ad1d2751",
+      "title": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
+      "url": "https://www.aibase.com/news/32779",
+      "primary_url": "https://www.aibase.com/news/32779",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
-          "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
-          "title_zh": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "id": "0e4b96a429a1bd7e5fef0f0fa1a781407a079117",
+          "title": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
+          "title_zh": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
           "title_en": null,
-          "title_original": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "title_original": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32775",
+          "url": "https://www.aibase.com/news/32779",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T11:52:55.141631Z"
+          "published_at": "2026-12-09T02:40:02.273826Z"
         }
       ],
       "source_count": 1,
@@ -1273,48 +1604,49 @@
       ],
       "items": [
         {
-          "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
-          "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
-          "title_zh": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "id": "0e4b96a429a1bd7e5fef0f0fa1a781407a079117",
+          "title": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
+          "title_zh": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
           "title_en": null,
-          "title_original": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "title_original": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32775",
+          "url": "https://www.aibase.com/news/32779",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T11:52:55.141631Z"
+          "published_at": "2026-12-09T02:40:02.273826Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7423,
-      "importance": 0.7423,
-      "importance_score": 0.7423,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8596,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-08T11:52:55.141631Z",
-      "latest_at": "2026-12-08T11:52:55.141631Z",
+      "earliest_at": "2026-12-09T02:40:02.273826Z",
+      "latest_at": "2026-12-09T02:40:02.273826Z",
       "primary_item": {
-        "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
-        "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
-        "title_zh": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+        "id": "0e4b96a429a1bd7e5fef0f0fa1a781407a079117",
+        "title": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
+        "title_zh": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
         "title_en": null,
-        "title_original": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+        "title_original": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32775",
+        "url": "https://www.aibase.com/news/32779",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1322,389 +1654,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
-      }
-    },
-    {
-      "story_id": "story_fd39c8fd3837",
-      "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-      "url": "https://www.aibase.com/news/32768",
-      "primary_url": "https://www.aibase.com/news/32768",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
-          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-          "title_zh": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-          "title_en": null,
-          "title_original": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32768",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:10:30.269182Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
-          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-          "title_zh": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-          "title_en": null,
-          "title_original": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32768",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:10:30.269182Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7343,
-      "importance": 0.7343,
-      "importance_score": 0.7343,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8148,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-08T08:10:30.269182Z",
-      "latest_at": "2026-12-08T08:10:30.269182Z",
-      "primary_item": {
-        "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
-        "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-        "title_zh": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-        "title_en": null,
-        "title_original": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32768",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
-      }
-    },
-    {
-      "story_id": "story_6a1168e67eea",
-      "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-      "url": "https://www.aibase.com/news/32766",
-      "primary_url": "https://www.aibase.com/news/32766",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
-          "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-          "title_zh": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-          "title_en": null,
-          "title_original": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32766",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:10:30.269182Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
-          "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-          "title_zh": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-          "title_en": null,
-          "title_original": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32766",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:10:30.269182Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7343,
-      "importance": 0.7343,
-      "importance_score": 0.7343,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8148,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-08T08:10:30.269182Z",
-      "latest_at": "2026-12-08T08:10:30.269182Z",
-      "primary_item": {
-        "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
-        "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-        "title_zh": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-        "title_en": null,
-        "title_original": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32766",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
-      }
-    },
-    {
-      "story_id": "story_63aacefe4e22",
-      "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-      "url": "https://www.aibase.com/news/32772",
-      "primary_url": "https://www.aibase.com/news/32772",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
-          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "title_zh": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "title_en": null,
-          "title_original": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32772",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:10:30.269182Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
-          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "title_zh": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "title_en": null,
-          "title_original": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32772",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:10:30.269182Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7343,
-      "importance": 0.7343,
-      "importance_score": 0.7343,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8148,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-08T08:10:30.269182Z",
-      "latest_at": "2026-12-08T08:10:30.269182Z",
-      "primary_item": {
-        "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
-        "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-        "title_zh": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-        "title_en": null,
-        "title_original": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32772",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
-      }
-    },
-    {
-      "story_id": "story_598cf830228d",
-      "title": "OpenRouter 发布的《2026 年 AI 现状》",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "primary_url": "https://openrouter.ai/state-of-ai/2026",
-      "source": "openrouter.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "97f05cc7ee0efe557183697ecd4fa6ccb48f232e",
-          "title": "OpenRouter 发布的《2026 年 AI 现状》",
-          "title_zh": "OpenRouter 发布的《2026 年 AI 现状》",
-          "title_en": null,
-          "title_original": "OpenRouter 发布的《2026 年 AI 现状》",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "source": "openrouter.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T19:24:56.383000Z"
-        },
-        {
-          "id": "8504ee7292951646e6a4823b7b6db93da87e4885",
-          "title": "OpenRouter 发布的《2026 年 AI 现状》 / State of AI 2026 by OpenRouter",
-          "title_zh": "OpenRouter 发布的《2026 年 AI 现状》",
-          "title_en": "State of AI 2026 by OpenRouter",
-          "title_original": "State of AI 2026 by OpenRouter",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-08T17:00:16Z"
-        },
-        {
-          "id": "1cb512451ce475b6686f859dacfcf09646b35ea1",
-          "title": "OpenRouter 发布的《2026 年 AI 现状》 / State of AI, 2026",
-          "title_zh": "OpenRouter 发布的《2026 年 AI 现状》",
-          "title_en": "State of AI, 2026",
-          "title_original": "State of AI, 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-08T17:00:16Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "openrouter.ai"
-      ],
-      "items": [
-        {
-          "id": "97f05cc7ee0efe557183697ecd4fa6ccb48f232e",
-          "title": "OpenRouter 发布的《2026 年 AI 现状》",
-          "title_zh": "OpenRouter 发布的《2026 年 AI 现状》",
-          "title_en": null,
-          "title_original": "OpenRouter 发布的《2026 年 AI 现状》",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "source": "openrouter.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T19:24:56.383000Z"
-        },
-        {
-          "id": "8504ee7292951646e6a4823b7b6db93da87e4885",
-          "title": "OpenRouter 发布的《2026 年 AI 现状》 / State of AI 2026 by OpenRouter",
-          "title_zh": "OpenRouter 发布的《2026 年 AI 现状》",
-          "title_en": "State of AI 2026 by OpenRouter",
-          "title_original": "State of AI 2026 by OpenRouter",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-08T17:00:16Z"
-        },
-        {
-          "id": "1cb512451ce475b6686f859dacfcf09646b35ea1",
-          "title": "OpenRouter 发布的《2026 年 AI 现状》 / State of AI, 2026",
-          "title_zh": "OpenRouter 发布的《2026 年 AI 现状》",
-          "title_en": "State of AI, 2026",
-          "title_original": "State of AI, 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-08T17:00:16Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5633,
-      "importance": 0.5633,
-      "importance_score": 0.5633,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9584,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-08T17:00:16Z",
-      "latest_at": "2026-12-08T19:24:56.383000Z",
-      "primary_item": {
-        "id": "97f05cc7ee0efe557183697ecd4fa6ccb48f232e",
-        "title": "OpenRouter 发布的《2026 年 AI 现状》",
-        "title_zh": "OpenRouter 发布的《2026 年 AI 现状》",
-        "title_en": null,
-        "title_original": "OpenRouter 发布的《2026 年 AI 现状》",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openrouter.ai/state-of-ai/2026",
-        "source": "openrouter.ai",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T22:25:13.982644Z"
+        "scored_at": "2026-12-09T02:43:55.053292Z"
       }
     }
   ]
