@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:33:02.319771Z",
+  "generated_at": "2026-12-11T12:00:23.951919Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -104,15 +104,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8951,
-      "importance": 0.8951,
-      "importance_score": 0.8951,
+      "score": 0.8873,
+      "importance": 0.8873,
+      "importance_score": 0.8873,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8838,
+        "recency": 0.8408,
         "story_heat": 0.5
       },
       "category": "official",
@@ -140,30 +140,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
-      "story_id": "story_b5d0b1b9d5ef",
-      "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "primary_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "story_id": "story_e17dc7edc6cd",
+      "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "primary_url": "https://huggingface.co/blog/hf-s3ream",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-          "title_zh": "Nemotron 模型背后的开放数据",
-          "title_en": "The Open Data Behind Nemotron Models",
-          "title_original": "The Open Data Behind Nemotron Models",
+          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+          "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "url": "https://huggingface.co/blog/hf-s3ream",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T19:15:09Z"
+          "published_at": "2026-12-11T00:00:00Z"
         }
       ],
       "source_count": 1,
@@ -172,31 +172,31 @@
       ],
       "items": [
         {
-          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-          "title_zh": "Nemotron 模型背后的开放数据",
-          "title_en": "The Open Data Behind Nemotron Models",
-          "title_original": "The Open Data Behind Nemotron Models",
+          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+          "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "url": "https://huggingface.co/blog/hf-s3ream",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T19:15:09Z"
+          "published_at": "2026-12-11T00:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8286,
-      "importance": 0.8286,
-      "importance_score": 0.8286,
+      "score": 0.8313,
+      "importance": 0.8313,
+      "importance_score": 0.8313,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8253,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "official",
@@ -205,17 +205,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T19:15:09Z",
-      "latest_at": "2026-12-10T19:15:09Z",
+      "earliest_at": "2026-12-11T00:00:00Z",
+      "latest_at": "2026-12-11T00:00:00Z",
       "primary_item": {
-        "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-        "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-        "title_zh": "Nemotron 模型背后的开放数据",
-        "title_en": "The Open Data Behind Nemotron Models",
-        "title_original": "The Open Data Behind Nemotron Models",
+        "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+        "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+        "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "url": "https://huggingface.co/blog/hf-s3ream",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
@@ -223,7 +223,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -271,15 +271,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8212,
-      "importance": 0.8212,
-      "importance_score": 0.8212,
+      "score": 0.814,
+      "importance": 0.814,
+      "importance_score": 0.814,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8291,
+        "recency": 0.7887,
         "story_heat": 0.0
       },
       "category": "official",
@@ -306,7 +306,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -354,15 +354,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8186,
-      "importance": 0.8186,
-      "importance_score": 0.8186,
+      "score": 0.8111,
+      "importance": 0.8111,
+      "importance_score": 0.8111,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.859,
+        "recency": 0.8172,
         "story_heat": 0.0
       },
       "category": "official",
@@ -389,7 +389,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -437,15 +437,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8117,
-      "importance": 0.8117,
-      "importance_score": 0.8117,
+      "score": 0.8049,
+      "importance": 0.8049,
+      "importance_score": 0.8049,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7761,
+        "recency": 0.7383,
         "story_heat": 0.0
       },
       "category": "official",
@@ -472,7 +472,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -520,15 +520,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.808,
-      "importance": 0.808,
-      "importance_score": 0.808,
+      "score": 0.801,
+      "importance": 0.801,
+      "importance_score": 0.801,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8002,
+        "recency": 0.7612,
         "story_heat": 0.0
       },
       "category": "official",
@@ -555,7 +555,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -603,15 +603,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8078,
-      "importance": 0.8078,
-      "importance_score": 0.8078,
+      "score": 0.8008,
+      "importance": 0.8008,
+      "importance_score": 0.8008,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7989,
+        "recency": 0.76,
         "story_heat": 0.0
       },
       "category": "official",
@@ -638,30 +638,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
-      "story_id": "story_0fdc2cecc1b6",
-      "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "primary_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "story_id": "story_b5d0b1b9d5ef",
+      "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "primary_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
-          "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
-          "title_en": "Training the next Olmo with Google Cloud TPUs",
-          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+          "title_zh": "Nemotron 模型背后的开放数据",
+          "title_en": "The Open Data Behind Nemotron Models",
+          "title_original": "The Open Data Behind Nemotron Models",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T15:05:52Z"
+          "published_at": "2026-12-10T19:15:09Z"
         }
       ],
       "source_count": 1,
@@ -670,31 +670,31 @@
       ],
       "items": [
         {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
-          "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
-          "title_en": "Training the next Olmo with Google Cloud TPUs",
-          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+          "title_zh": "Nemotron 模型背后的开放数据",
+          "title_en": "The Open Data Behind Nemotron Models",
+          "title_original": "The Open Data Behind Nemotron Models",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T15:05:52Z"
+          "published_at": "2026-12-10T19:15:09Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8259,
-      "importance": 0.8259,
-      "importance_score": 0.8259,
+      "score": 0.8213,
+      "importance": 0.8213,
+      "importance_score": 0.8213,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7772,
+        "ai_relevance": 0.95,
+        "recency": 0.7851,
         "story_heat": 0.0
       },
       "category": "official",
@@ -703,17 +703,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T15:05:52Z",
-      "latest_at": "2026-12-10T15:05:52Z",
+      "earliest_at": "2026-12-10T19:15:09Z",
+      "latest_at": "2026-12-10T19:15:09Z",
       "primary_item": {
-        "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-        "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
-        "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
-        "title_en": "Training the next Olmo with Google Cloud TPUs",
-        "title_original": "Training the next Olmo with Google Cloud TPUs",
+        "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+        "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+        "title_zh": "Nemotron 模型背后的开放数据",
+        "title_en": "The Open Data Behind Nemotron Models",
+        "title_original": "The Open Data Behind Nemotron Models",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
@@ -721,7 +721,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -769,15 +769,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8178,
-      "importance": 0.8178,
-      "importance_score": 0.8178,
+      "score": 0.8107,
+      "importance": 0.8107,
+      "importance_score": 0.8107,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8099,
+        "recency": 0.7704,
         "story_heat": 0.0
       },
       "category": "official",
@@ -804,7 +804,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -852,15 +852,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8097,
-      "importance": 0.8097,
-      "importance_score": 0.8097,
+      "score": 0.803,
+      "importance": 0.803,
+      "importance_score": 0.803,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.765,
+        "recency": 0.7278,
         "story_heat": 0.0
       },
       "category": "official",
@@ -887,7 +887,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -935,15 +935,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8078,
-      "importance": 0.8078,
-      "importance_score": 0.8078,
+      "score": 0.8008,
+      "importance": 0.8008,
+      "importance_score": 0.8008,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7989,
+        "recency": 0.76,
         "story_heat": 0.0
       },
       "category": "official",
@@ -970,7 +970,89 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
+      }
+    },
+    {
+      "story_id": "story_af4ab249baee",
+      "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+      "url": "https://www.aibase.com/news/32859",
+      "primary_url": "https://www.aibase.com/news/32859",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_en": null,
+          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32859",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T12:00:23.951919Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_en": null,
+          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32859",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T12:00:23.951919Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T12:00:23.951919Z",
+      "latest_at": "2026-12-11T12:00:23.951919Z",
+      "primary_item": {
+        "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+        "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "title_en": null,
+        "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32859",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -1018,15 +1100,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8017,
-      "importance": 0.8017,
-      "importance_score": 0.8017,
+      "score": 0.795,
+      "importance": 0.795,
+      "importance_score": 0.795,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7649,
+        "recency": 0.7277,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1053,89 +1135,90 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
-      "story_id": "story_428f80ea8fdd",
-      "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-      "url": "https://www.aibase.com/news/32847",
-      "primary_url": "https://www.aibase.com/news/32847",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_0fdc2cecc1b6",
+      "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "primary_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
-          "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "title_zh": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "title_en": null,
-          "title_original": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
+          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+          "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+          "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
+          "title_en": "Training the next Olmo with Google Cloud TPUs",
+          "title_original": "Training the next Olmo with Google Cloud TPUs",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32847",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T08:33:02.319771Z"
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T15:05:52Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
-          "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "title_zh": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "title_en": null,
-          "title_original": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
+          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+          "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+          "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
+          "title_en": "Training the next Olmo with Google Cloud TPUs",
+          "title_original": "Training the next Olmo with Google Cloud TPUs",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32847",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T08:33:02.319771Z"
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T15:05:52Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
+      "score": 0.8191,
+      "importance": 0.8191,
+      "importance_score": 0.8191,
+      "importance_label": "官方更新",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.7394,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "official",
       "reasons": [
+        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-11T08:33:02.319771Z",
-      "latest_at": "2026-12-11T08:33:02.319771Z",
+      "earliest_at": "2026-12-10T15:05:52Z",
+      "latest_at": "2026-12-10T15:05:52Z",
       "primary_item": {
-        "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
-        "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-        "title_zh": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-        "title_en": null,
-        "title_original": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
+        "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+        "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+        "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
+        "title_en": "Training the next Olmo with Google Cloud TPUs",
+        "title_original": "Training the next Olmo with Google Cloud TPUs",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32847",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -1183,15 +1266,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8173,
-      "importance": 0.8173,
-      "importance_score": 0.8173,
+      "score": 0.8102,
+      "importance": 0.8102,
+      "importance_score": 0.8102,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.807,
+        "recency": 0.7677,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1218,90 +1301,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
-      }
-    },
-    {
-      "story_id": "story_c16cef9f93e2",
-      "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "primary_url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T09:18:08Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T09:18:08Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8147,
-      "importance": 0.8147,
-      "importance_score": 0.8147,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7148,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T09:18:08Z",
-      "latest_at": "2026-12-10T09:18:08Z",
-      "primary_item": {
-        "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-        "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-        "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -1349,15 +1349,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8078,
-      "importance": 0.8078,
-      "importance_score": 0.8078,
+      "score": 0.8008,
+      "importance": 0.8008,
+      "importance_score": 0.8008,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7989,
+        "recency": 0.76,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1384,109 +1384,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
-      "story_id": "story_4ad6407013e1",
-      "title": "澳大利亚用户的其他隐私信息 / Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "primary_url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-          "title": "澳大利亚用户的其他隐私信息 / Additional privacy information for Australian users",
-          "title_zh": "澳大利亚用户的其他隐私信息",
-          "title_en": "Additional privacy information for Australian users",
-          "title_original": "Additional privacy information for Australian users",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/policies/au-privacy-information",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T12:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-          "title": "澳大利亚用户的其他隐私信息 / Additional privacy information for Australian users",
-          "title_zh": "澳大利亚用户的其他隐私信息",
-          "title_en": "Additional privacy information for Australian users",
-          "title_original": "Additional privacy information for Australian users",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/policies/au-privacy-information",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T12:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8058,
-      "importance": 0.8058,
-      "importance_score": 0.8058,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7432,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T12:00:00Z",
-      "latest_at": "2026-12-10T12:00:00Z",
-      "primary_item": {
-        "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-        "title": "澳大利亚用户的其他隐私信息 / Additional privacy information for Australian users",
-        "title_zh": "澳大利亚用户的其他隐私信息",
-        "title_en": "Additional privacy information for Australian users",
-        "title_original": "Additional privacy information for Australian users",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/policies/au-privacy-information",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
-      }
-    },
-    {
-      "story_id": "story_fe3a7bcecdeb",
-      "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
-      "url": "https://www.aibase.com/news/32849",
-      "primary_url": "https://www.aibase.com/news/32849",
+      "story_id": "story_428f80ea8fdd",
+      "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
+      "url": "https://www.aibase.com/news/32847",
+      "primary_url": "https://www.aibase.com/news/32847",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
-          "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
-          "title_zh": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
+          "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
+          "title_zh": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
           "title_en": null,
-          "title_original": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "title_original": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32849",
+          "url": "https://www.aibase.com/news/32847",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1499,14 +1416,14 @@
       ],
       "items": [
         {
-          "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
-          "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
-          "title_zh": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
+          "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
+          "title_zh": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
           "title_en": null,
-          "title_original": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "title_original": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32849",
+          "url": "https://www.aibase.com/news/32847",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1515,15 +1432,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7588,
+      "importance": 0.7588,
+      "importance_score": 0.7588,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9513,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1534,14 +1451,14 @@
       "earliest_at": "2026-12-11T08:33:02.319771Z",
       "latest_at": "2026-12-11T08:33:02.319771Z",
       "primary_item": {
-        "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
-        "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
-        "title_zh": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+        "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
+        "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
+        "title_zh": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
         "title_en": null,
-        "title_original": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+        "title_original": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32849",
+        "url": "https://www.aibase.com/news/32847",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1549,7 +1466,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -1597,15 +1514,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8136,
-      "importance": 0.8136,
-      "importance_score": 0.8136,
+      "score": 0.8063,
+      "importance": 0.8063,
+      "importance_score": 0.8063,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8308,
+        "recency": 0.7904,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1632,7 +1549,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     },
     {
@@ -1680,15 +1597,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8057,
-      "importance": 0.8057,
-      "importance_score": 0.8057,
+      "score": 0.7988,
+      "importance": 0.7988,
+      "importance_score": 0.7988,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7874,
+        "recency": 0.7491,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1715,7 +1632,89 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T08:37:01.047355Z"
+        "scored_at": "2026-12-11T12:04:09.352268Z"
+      }
+    },
+    {
+      "story_id": "story_fe3a7bcecdeb",
+      "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+      "url": "https://www.aibase.com/news/32849",
+      "primary_url": "https://www.aibase.com/news/32849",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
+          "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "title_zh": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "title_en": null,
+          "title_original": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32849",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T08:33:02.319771Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
+          "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "title_zh": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "title_en": null,
+          "title_original": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32849",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T08:33:02.319771Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7588,
+      "importance": 0.7588,
+      "importance_score": 0.7588,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9513,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T08:33:02.319771Z",
+      "latest_at": "2026-12-11T08:33:02.319771Z",
+      "primary_item": {
+        "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
+        "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+        "title_zh": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+        "title_en": null,
+        "title_original": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32849",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-11T12:04:09.352268Z"
       }
     }
   ]
