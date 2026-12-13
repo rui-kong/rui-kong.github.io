@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T16:08:16.739156Z",
+  "generated_at": "2026-12-13T19:53:51.559245Z",
   "window_hours": 24,
-  "total_items": 5,
+  "total_items": 7,
   "items": [
     {
       "story_id": "story_c2204d32305e",
@@ -48,15 +48,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8071,
-      "importance": 0.8071,
-      "importance_score": 0.8071,
+      "score": 0.7999,
+      "importance": 0.7999,
+      "importance_score": 0.7999,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7504,
+        "recency": 0.7107,
         "story_heat": 0.0
       },
       "category": "official",
@@ -83,7 +83,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T16:12:05.153510Z"
+        "scored_at": "2026-12-13T19:57:57.898114Z"
       }
     },
     {
@@ -131,15 +131,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7397,
-      "importance": 0.7397,
-      "importance_score": 0.7397,
+      "score": 0.7317,
+      "importance": 0.7317,
+      "importance_score": 0.7317,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8452,
+        "recency": 0.8006,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -164,146 +164,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T16:12:05.153510Z"
+        "scored_at": "2026-12-13T19:57:57.898114Z"
       }
     },
     {
-      "story_id": "story_60c27bfb5374",
-      "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "primary_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "source": "TechCrunch AI",
-      "source_name": "Curated Media",
+      "story_id": "story_47f5ee2621dd",
+      "title": "人工智能每 15 天就编写相当于公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "primary_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "a4fc422799e5527722b62f1c4a515e1e7b5e212f",
-          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-          "title_zh": "据报道 OpenAI 收入大幅放缓",
-          "title_en": "OpenAI reportedly sees major revenue slowdown",
-          "title_original": "OpenAI reportedly sees major revenue slowdown",
+          "id": "d2e8f04ce7f3cf5765d8e1911a43529554919d80",
+          "title": "人工智能每 15 天就编写相当于公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
+          "title_zh": "人工智能每 15 天就编写相当于公共互联网的内容",
+          "title_en": "AI is writing the equivalent of the public internet every 15 days",
+          "title_original": "AI is writing the equivalent of the public internet every 15 days",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-          "source": "TechCrunch AI",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-12T17:27:55Z"
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T19:06:06Z"
         },
         {
-          "id": "f8299996ed598e46369d9cac9ed697d86042049c",
-          "title": "据报道，OpenAI收入增长大幅放缓",
-          "title_zh": "据报道，OpenAI收入增长大幅放缓",
-          "title_en": null,
-          "title_original": "据报道，OpenAI收入增长大幅放缓",
+          "id": "249fe44c410315a7ef326ba43c30654b96e044e9",
+          "title": "人工智能每 15 天就编写相当于公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
+          "title_zh": "人工智能每 15 天就编写相当于公共互联网的内容",
+          "title_en": "AI is writing the equivalent of the public internet every 15 days",
+          "title_original": "AI is writing the equivalent of the public internet every 15 days",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-          "source": "www.wsj.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-13T00:55:30.108000Z"
-        },
-        {
-          "id": "de6504964da99e5332a254f9ff264c06730fb9ca",
-          "title": "据报道，OpenAI收入增长大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-          "title_zh": "据报道，OpenAI收入增长大幅放缓",
-          "title_en": "OpenAI reportedly sees major revenue slowdown",
-          "title_original": "OpenAI reportedly sees major revenue slowdown",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T21:00:02Z"
+          "url": "https://news.ycombinator.com/item?id=50879862",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T19:06:06Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "TechCrunch AI",
-        "www.wsj.com"
+        "Hacker News",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "a4fc422799e5527722b62f1c4a515e1e7b5e212f",
-          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-          "title_zh": "据报道 OpenAI 收入大幅放缓",
-          "title_en": "OpenAI reportedly sees major revenue slowdown",
-          "title_original": "OpenAI reportedly sees major revenue slowdown",
+          "id": "d2e8f04ce7f3cf5765d8e1911a43529554919d80",
+          "title": "人工智能每 15 天就编写相当于公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
+          "title_zh": "人工智能每 15 天就编写相当于公共互联网的内容",
+          "title_en": "AI is writing the equivalent of the public internet every 15 days",
+          "title_original": "AI is writing the equivalent of the public internet every 15 days",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-          "source": "TechCrunch AI",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-12T17:27:55Z"
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T19:06:06Z"
         },
         {
-          "id": "f8299996ed598e46369d9cac9ed697d86042049c",
-          "title": "据报道，OpenAI收入增长大幅放缓",
-          "title_zh": "据报道，OpenAI收入增长大幅放缓",
-          "title_en": null,
-          "title_original": "据报道，OpenAI收入增长大幅放缓",
+          "id": "249fe44c410315a7ef326ba43c30654b96e044e9",
+          "title": "人工智能每 15 天就编写相当于公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
+          "title_zh": "人工智能每 15 天就编写相当于公共互联网的内容",
+          "title_en": "AI is writing the equivalent of the public internet every 15 days",
+          "title_original": "AI is writing the equivalent of the public internet every 15 days",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-          "source": "www.wsj.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-13T00:55:30.108000Z"
-        },
-        {
-          "id": "de6504964da99e5332a254f9ff264c06730fb9ca",
-          "title": "据报道，OpenAI收入增长大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-          "title_zh": "据报道，OpenAI收入增长大幅放缓",
-          "title_en": "OpenAI reportedly sees major revenue slowdown",
-          "title_original": "OpenAI reportedly sees major revenue slowdown",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T21:00:02Z"
+          "url": "https://news.ycombinator.com/item?id=50879862",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T19:06:06Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.636,
-      "importance": 0.636,
-      "importance_score": 0.636,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5437,
+      "importance": 0.5437,
+      "importance_score": 0.5437,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.5688,
-        "source_tier": 0.58,
-        "ai_relevance": 0.79,
-        "recency": 0.7208,
-        "story_heat": 0.5
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9886,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-12T17:27:55Z",
-      "latest_at": "2026-12-13T00:55:30.108000Z",
+      "earliest_at": "2026-12-13T19:06:06Z",
+      "latest_at": "2026-12-13T19:06:06Z",
       "primary_item": {
-        "id": "a4fc422799e5527722b62f1c4a515e1e7b5e212f",
-        "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-        "title_zh": "据报道 OpenAI 收入大幅放缓",
-        "title_en": "OpenAI reportedly sees major revenue slowdown",
-        "title_original": "OpenAI reportedly sees major revenue slowdown",
+        "id": "d2e8f04ce7f3cf5765d8e1911a43529554919d80",
+        "title": "人工智能每 15 天就编写相当于公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
+        "title_zh": "人工智能每 15 天就编写相当于公共互联网的内容",
+        "title_en": "AI is writing the equivalent of the public internet every 15 days",
+        "title_original": "AI is writing the equivalent of the public internet every 15 days",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-        "source": "TechCrunch AI",
-        "source_name": "Curated Media"
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T16:12:05.153510Z"
+        "scored_at": "2026-12-13T19:57:57.898114Z"
       }
     },
     {
@@ -409,15 +380,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5353,
-      "importance": 0.5353,
-      "importance_score": 0.5353,
+      "score": 0.5277,
+      "importance": 0.5277,
+      "importance_score": 0.5277,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8028,
+        "recency": 0.7604,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -442,7 +413,227 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T16:12:05.153510Z"
+        "scored_at": "2026-12-13T19:57:57.898114Z"
+      }
+    },
+    {
+      "story_id": "story_a4ed3a5b396a",
+      "title": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "primary_url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "b121be21915f0210331c70da281e8ad397c686ac",
+          "title": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_zh": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延",
+          "title_en": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_original": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T18:47:49Z"
+        },
+        {
+          "id": "94bd554eec8a14b5b4678eb8d447247a83765773",
+          "title": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_zh": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延",
+          "title_en": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_original": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50879674",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T18:47:49Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "b121be21915f0210331c70da281e8ad397c686ac",
+          "title": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_zh": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延",
+          "title_en": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_original": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T18:47:49Z"
+        },
+        {
+          "id": "94bd554eec8a14b5b4678eb8d447247a83765773",
+          "title": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_zh": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延",
+          "title_en": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_original": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50879674",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T18:47:49Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.543,
+      "importance": 0.543,
+      "importance_score": 0.543,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9842,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T18:47:49Z",
+      "latest_at": "2026-12-13T18:47:49Z",
+      "primary_item": {
+        "id": "b121be21915f0210331c70da281e8ad397c686ac",
+        "title": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "title_zh": "AI Hulud：针对 AI 代理的实时恶意活动正在蔓延",
+        "title_en": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "title_original": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.air.security/blog-posts/ai-hulud",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-13T19:57:57.898114Z"
+      }
+    },
+    {
+      "story_id": "story_2da907eef4bb",
+      "title": "据报道，OpenAI收入增长大幅放缓",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "primary_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "www.wsj.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f8299996ed598e46369d9cac9ed697d86042049c",
+          "title": "据报道，OpenAI收入增长大幅放缓",
+          "title_zh": "据报道，OpenAI收入增长大幅放缓",
+          "title_en": null,
+          "title_original": "据报道，OpenAI收入增长大幅放缓",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "www.wsj.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T00:55:30.108000Z"
+        },
+        {
+          "id": "de6504964da99e5332a254f9ff264c06730fb9ca",
+          "title": "据报道，OpenAI收入增长大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "title_zh": "据报道，OpenAI收入增长大幅放缓",
+          "title_en": "OpenAI reportedly sees major revenue slowdown",
+          "title_original": "OpenAI reportedly sees major revenue slowdown",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T21:00:02Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "www.wsj.com"
+      ],
+      "items": [
+        {
+          "id": "f8299996ed598e46369d9cac9ed697d86042049c",
+          "title": "据报道，OpenAI收入增长大幅放缓",
+          "title_zh": "据报道，OpenAI收入增长大幅放缓",
+          "title_en": null,
+          "title_original": "据报道，OpenAI收入增长大幅放缓",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "www.wsj.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T00:55:30.108000Z"
+        },
+        {
+          "id": "de6504964da99e5332a254f9ff264c06730fb9ca",
+          "title": "据报道，OpenAI收入增长大幅放缓 / OpenAI reportedly sees major revenue slowdown",
+          "title_zh": "据报道，OpenAI收入增长大幅放缓",
+          "title_en": "OpenAI reportedly sees major revenue slowdown",
+          "title_original": "OpenAI reportedly sees major revenue slowdown",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T21:00:02Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5027,
+      "importance": 0.5027,
+      "importance_score": 0.5027,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7604,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T21:00:02Z",
+      "latest_at": "2026-12-13T00:55:30.108000Z",
+      "primary_item": {
+        "id": "f8299996ed598e46369d9cac9ed697d86042049c",
+        "title": "据报道，OpenAI收入增长大幅放缓",
+        "title_zh": "据报道，OpenAI收入增长大幅放缓",
+        "title_en": null,
+        "title_original": "据报道，OpenAI收入增长大幅放缓",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "source": "www.wsj.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-13T19:57:57.898114Z"
       }
     },
     {
@@ -519,15 +710,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5081,
-      "importance": 0.5081,
-      "importance_score": 0.5081,
+      "score": 0.5006,
+      "importance": 0.5006,
+      "importance_score": 0.5006,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7905,
+        "recency": 0.7487,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -552,7 +743,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T16:12:05.153510Z"
+        "scored_at": "2026-12-13T19:57:57.898114Z"
       }
     }
   ]
