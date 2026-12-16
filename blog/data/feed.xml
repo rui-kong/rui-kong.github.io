@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:04:58 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 12:26:47 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories</title>
+<link>https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 11:50:25 +0000</pubDate>
+</item>
 <item>
 <title>NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
 <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
@@ -16,20 +24,12 @@
 <pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
 </item>
 <item>
-<title>秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens</title>
-<link>https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 02:20:04 +0000</pubDate>
-</item>
-<item>
-<title>The judgement bubble</title>
-<link>https://openai.com/index/the-judgement-bubble</link>
-<guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+<title>德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection</title>
+<link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/deutsche-telekom-iaw</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research</title>
@@ -56,14 +56,6 @@
 <pubDate>Tue, 15 Dec 2026 18:01:30 +0000</pubDate>
 </item>
 <item>
-<title>按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat</title>
-<link>https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 02:12:13 +0000</pubDate>
-</item>
-<item>
 <title>Ash 通过 8 GB Jetson 驱动真正的机器人手臂，并通过模拟学习技能 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
 <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
 <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
@@ -72,9 +64,17 @@
 <pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
 </item>
 <item>
-<title>动态奇怪的机器编程 / Dynamic Weird Machine Programming</title>
-<link>https://openai.com/index/dynamic-weird-machine-programming</link>
-<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+<title>秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens</title>
+<link>https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 02:20:04 +0000</pubDate>
+</item>
+<item>
+<title>The judgement bubble</title>
+<link>https://openai.com/index/the-judgement-bubble</link>
+<guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
@@ -88,28 +88,20 @@
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Gemini 决策 2：前沿决策模型 / Gemini Decision 2: A frontier decision model</title>
-<link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</link>
-<guid isPermaLink="true">https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</guid>
-<description>Google DeepMind</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 09:55:26 +0000</pubDate>
-</item>
-<item>
-<title>GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026</title>
-<link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 21:59:30 +0000</pubDate>
-</item>
-<item>
-<title>20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力</title>
-<link>https://www.aibase.com/news/32933</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32933</guid>
+<title>国内首个!WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障</title>
+<link>https://www.aibase.com/news/32939</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32939</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Wed, 16 Dec 2026 08:04:58 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 12:26:47 +0000</pubDate>
+</item>
+<item>
+<title>按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat</title>
+<link>https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 02:12:13 +0000</pubDate>
 </item>
 <item>
 <title>构建稳健且适应领域的表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models</title>
@@ -120,6 +112,22 @@
 <pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
 </item>
 <item>
+<title>动态奇怪的机器编程 / Dynamic Weird Machine Programming</title>
+<link>https://openai.com/index/dynamic-weird-machine-programming</link>
+<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>明文密钥躺本地，AI 智能体跑出 40 美元账单</title>
+<link>https://www.aibase.com/news/32940</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32940</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 16 Dec 2026 12:26:47 +0000</pubDate>
+</item>
+<item>
 <title>根据新数据，科学家如何真正使用人工智能 / How scientists really use AI, according to new data</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</guid>
@@ -128,20 +136,20 @@
 <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%</title>
-<link>https://www.aibase.com/news/32934</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32934</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Wed, 16 Dec 2026 08:04:58 +0000</pubDate>
-</item>
-<item>
-<title>Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</guid>
+<title>GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026</title>
+<link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 21:31:11 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 21:59:30 +0000</pubDate>
+</item>
+<item>
+<title>索尼公开两项 AI 光追专利，画质与帧率有望双兼顾</title>
+<link>https://www.aibase.com/news/32941</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32941</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 16 Dec 2026 12:26:47 +0000</pubDate>
 </item>
 <item>
 <title>我们从 6000 万次 AI 交互中学到的 3 件事 / 3 things we learned from 60 million AI interactions</title>
@@ -152,20 +160,12 @@
 <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽</title>
-<link>https://www.aibase.com/news/32932</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32932</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Wed, 16 Dec 2026 08:04:58 +0000</pubDate>
-</item>
-<item>
-<title>数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available</title>
-<link>https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available</guid>
+<title>Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 15 Dec 2026 21:10:27 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 21:31:11 +0000</pubDate>
 </item>
 </channel>
 </rss>
