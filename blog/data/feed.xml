@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 21:09:55 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:33:23 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -24,6 +24,14 @@
 <pubDate>Fri, 18 Dec 2026 18:58:43 +0000</pubDate>
 </item>
 <item>
+<title>使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+</item>
+<item>
 <title>将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning</title>
 <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</link>
 <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</guid>
@@ -38,14 +46,6 @@
 <description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-</item>
-<item>
-<title>使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026</title>
@@ -64,14 +64,6 @@
 <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
 </item>
 <item>
-<title>最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
-<link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-<guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials</title>
 <link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials</guid>
@@ -80,28 +72,12 @@
 <pubDate>Fri, 18 Dec 2026 19:13:01 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
-<link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</link>
-<guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
-<description>GitHub AI &amp; ML</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
-</item>
-<item>
 <title>保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
 <link>https://openai.com/index/human-oversight-of-ai-research</link>
 <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-</item>
-<item>
-<title>微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证</title>
@@ -118,14 +94,6 @@
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 13:32:36 +0000</pubDate>
-</item>
-<item>
-<title>市场超出你的能力 / Market beyond your means</title>
-<link>https://openai.com/index/market-beyond-your-means</link>
-<guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证</title>
@@ -166,6 +134,38 @@
 <description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Fri, 18 Dec 2026 11:15:36 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API</title>
+<link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
+</item>
+<item>
+<title>《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选</title>
+<link>https://www.aibase.com/news/32986</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32986</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 11:15:36 +0000</pubDate>
+</item>
+<item>
+<title>整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进</title>
+<link>https://www.aibase.com/news/32985</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32985</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 18 Dec 2026 11:15:36 +0000</pubDate>
+</item>
+<item>
+<title>消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具</title>
+<link>https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</link>
+<guid isPermaLink="true">https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</guid>
+<description>apnews.com</description>
+<category>多源热议</category>
+<pubDate>Fri, 18 Dec 2026 23:59:38 +0000</pubDate>
 </item>
 </channel>
 </rss>

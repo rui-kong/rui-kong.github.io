@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:09:55.269781Z",
+  "generated_at": "2026-12-19T00:33:23.615394Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -106,15 +106,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8788,
-      "importance": 0.8788,
-      "importance_score": 0.8788,
+      "score": 0.8717,
+      "importance": 0.8717,
+      "importance_score": 0.8717,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8269,
+        "recency": 0.7873,
         "story_heat": 0.5
       },
       "category": "official",
@@ -142,7 +142,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -190,15 +190,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8544,
-      "importance": 0.8544,
-      "importance_score": 0.8544,
+      "score": 0.8461,
+      "importance": 0.8461,
+      "importance_score": 0.8461,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9689,
+        "recency": 0.9226,
         "story_heat": 0.0
       },
       "category": "official",
@@ -225,173 +225,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
-      }
-    },
-    {
-      "story_id": "story_6d479058974b",
-      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-          "title_en": "Adding custom CodeQL queries to Code Scanning",
-          "title_original": "Adding custom CodeQL queries to Code Scanning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-          "title_en": "Adding custom CodeQL queries to Code Scanning",
-          "title_original": "Adding custom CodeQL queries to Code Scanning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8311,
-      "importance": 0.8311,
-      "importance_score": 0.8311,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9281,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-        "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-        "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-        "title_en": "Adding custom CodeQL queries to Code Scanning",
-        "title_original": "Adding custom CodeQL queries to Code Scanning",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
-      }
-    },
-    {
-      "story_id": "story_46db83d6d02e",
-      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8311,
-      "importance": 0.8311,
-      "importance_score": 0.8311,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9281,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-        "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -439,15 +273,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8305,
-      "importance": 0.8305,
-      "importance_score": 0.8305,
+      "score": 0.8237,
+      "importance": 0.8237,
+      "importance_score": 0.8237,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.7918,
+        "recency": 0.754,
         "story_heat": 0.0
       },
       "category": "official",
@@ -474,7 +308,173 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
+      }
+    },
+    {
+      "story_id": "story_6d479058974b",
+      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+          "title_en": "Adding custom CodeQL queries to Code Scanning",
+          "title_original": "Adding custom CodeQL queries to Code Scanning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+          "title_en": "Adding custom CodeQL queries to Code Scanning",
+          "title_original": "Adding custom CodeQL queries to Code Scanning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8231,
+      "importance": 0.8231,
+      "importance_score": 0.8231,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8838,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T16:00:00Z",
+      "latest_at": "2026-12-18T16:00:00Z",
+      "primary_item": {
+        "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+        "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+        "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+        "title_en": "Adding custom CodeQL queries to Code Scanning",
+        "title_original": "Adding custom CodeQL queries to Code Scanning",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T00:37:13.607326Z"
+      }
+    },
+    {
+      "story_id": "story_46db83d6d02e",
+      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8231,
+      "importance": 0.8231,
+      "importance_score": 0.8231,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8838,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T16:00:00Z",
+      "latest_at": "2026-12-18T16:00:00Z",
+      "primary_item": {
+        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+        "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -522,15 +522,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8472,
-      "importance": 0.8472,
-      "importance_score": 0.8472,
+      "score": 0.8388,
+      "importance": 0.8388,
+      "importance_score": 0.8388,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9734,
+        "recency": 0.9269,
         "story_heat": 0.0
       },
       "category": "official",
@@ -557,7 +557,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -605,15 +605,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8288,
-      "importance": 0.8288,
-      "importance_score": 0.8288,
+      "score": 0.8217,
+      "importance": 0.8217,
+      "importance_score": 0.8217,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8269,
+        "recency": 0.7873,
         "story_heat": 0.0
       },
       "category": "official",
@@ -640,90 +640,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
-      }
-    },
-    {
-      "story_id": "story_12ef49769c18",
-      "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "primary_url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
-          "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "title_zh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码",
-          "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "title_original": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
-          "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "title_zh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码",
-          "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "title_original": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8126,
-      "importance": 0.8126,
-      "importance_score": 0.8126,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7367,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T00:00:00Z",
-      "latest_at": "2026-12-18T00:00:00Z",
-      "primary_item": {
-        "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
-        "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "title_zh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码",
-        "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "title_original": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -771,15 +688,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.839,
-      "importance": 0.839,
-      "importance_score": 0.839,
+      "score": 0.8306,
+      "importance": 0.8306,
+      "importance_score": 0.8306,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9723,
+        "recency": 0.9258,
         "story_heat": 0.0
       },
       "category": "official",
@@ -806,90 +723,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
-      }
-    },
-    {
-      "story_id": "story_649199d0a31d",
-      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "primary_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
-          "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "title_zh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题",
-          "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "title_original": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T23:34:10Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
-          "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "title_zh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题",
-          "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "title_original": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T23:34:10Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8038,
-      "importance": 0.8038,
-      "importance_score": 0.8038,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7321,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T23:34:10Z",
-      "latest_at": "2026-12-17T23:34:10Z",
-      "primary_item": {
-        "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
-        "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "title_zh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题",
-        "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "title_original": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -937,15 +771,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8286,
-      "importance": 0.8286,
-      "importance_score": 0.8286,
+      "score": 0.8211,
+      "importance": 0.8211,
+      "importance_score": 0.8211,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8697,
+        "recency": 0.8282,
         "story_heat": 0.0
       },
       "category": "official",
@@ -972,90 +806,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
-      }
-    },
-    {
-      "story_id": "story_397d1b11bc2b",
-      "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
-          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T22:51:03Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
-          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T22:51:03Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8104,
-      "importance": 0.8104,
-      "importance_score": 0.8104,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7245,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T22:51:03Z",
-      "latest_at": "2026-12-17T22:51:03Z",
-      "primary_item": {
-        "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-        "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
-        "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -1103,15 +854,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7436,
-      "importance": 0.7436,
-      "importance_score": 0.7436,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8667,
+        "recency": 0.8253,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1136,7 +887,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -1184,15 +935,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8332,
-      "importance": 0.8332,
-      "importance_score": 0.8332,
+      "score": 0.8255,
+      "importance": 0.8255,
+      "importance_score": 0.8255,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8958,
+        "recency": 0.853,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1219,90 +970,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
-      }
-    },
-    {
-      "story_id": "story_6337695e01f5",
-      "title": "市场超出你的能力 / Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "primary_url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-          "title": "市场超出你的能力 / Market beyond your means",
-          "title_zh": "市场超出你的能力",
-          "title_en": "Market beyond your means",
-          "title_original": "Market beyond your means",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/market-beyond-your-means",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-          "title": "市场超出你的能力 / Market beyond your means",
-          "title_zh": "市场超出你的能力",
-          "title_en": "Market beyond your means",
-          "title_original": "Market beyond your means",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/market-beyond-your-means",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8046,
-      "importance": 0.8046,
-      "importance_score": 0.8046,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7367,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T00:00:00Z",
-      "latest_at": "2026-12-18T00:00:00Z",
-      "primary_item": {
-        "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-        "title": "市场超出你的能力 / Market beyond your means",
-        "title_zh": "市场超出你的能力",
-        "title_en": "Market beyond your means",
-        "title_original": "Market beyond your means",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/market-beyond-your-means",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -1350,15 +1018,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7436,
-      "importance": 0.7436,
-      "importance_score": 0.7436,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8667,
+        "recency": 0.8253,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1383,7 +1051,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -1431,15 +1099,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8254,
-      "importance": 0.8254,
-      "importance_score": 0.8254,
+      "score": 0.8177,
+      "importance": 0.8177,
+      "importance_score": 0.8177,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8968,
+        "recency": 0.8539,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1466,7 +1134,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -1514,15 +1182,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7436,
-      "importance": 0.7436,
-      "importance_score": 0.7436,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8667,
+        "recency": 0.8253,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1547,7 +1215,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -1595,15 +1263,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8065,
-      "importance": 0.8065,
-      "importance_score": 0.8065,
+      "score": 0.8001,
+      "importance": 0.8001,
+      "importance_score": 0.8001,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7471,
+        "recency": 0.7114,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1630,7 +1298,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     },
     {
@@ -1678,15 +1346,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7436,
-      "importance": 0.7436,
-      "importance_score": 0.7436,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8667,
+        "recency": 0.8253,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1711,7 +1379,391 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T21:13:40.528333Z"
+        "scored_at": "2026-12-19T00:37:13.607326Z"
+      }
+    },
+    {
+      "story_id": "story_1bf3282ff6c9",
+      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+          "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+          "title_zh": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
+          "title_en": "GitHub Copilot app versions now available in the usage metrics API",
+          "title_original": "GitHub Copilot app versions now available in the usage metrics API",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:46:43Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+          "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+          "title_zh": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
+          "title_en": "GitHub Copilot app versions now available in the usage metrics API",
+          "title_original": "GitHub Copilot app versions now available in the usage metrics API",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:46:43Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7997,
+      "importance": 0.7997,
+      "importance_score": 0.7997,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7094,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T00:46:43Z",
+      "latest_at": "2026-12-18T00:46:43Z",
+      "primary_item": {
+        "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+        "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+        "title_zh": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
+        "title_en": "GitHub Copilot app versions now available in the usage metrics API",
+        "title_original": "GitHub Copilot app versions now available in the usage metrics API",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T00:37:13.607326Z"
+      }
+    },
+    {
+      "story_id": "story_b09e963ad6b6",
+      "title": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
+      "url": "https://www.aibase.com/news/32986",
+      "primary_url": "https://www.aibase.com/news/32986",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1c0a9b47138049c4f80db51f2b72bfe9e85c1028",
+          "title": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
+          "title_zh": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
+          "title_en": null,
+          "title_original": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32986",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T11:15:36.054099Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1c0a9b47138049c4f80db51f2b72bfe9e85c1028",
+          "title": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
+          "title_zh": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
+          "title_en": null,
+          "title_original": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32986",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T11:15:36.054099Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8253,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-18T11:15:36.054099Z",
+      "latest_at": "2026-12-18T11:15:36.054099Z",
+      "primary_item": {
+        "id": "1c0a9b47138049c4f80db51f2b72bfe9e85c1028",
+        "title": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
+        "title_zh": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
+        "title_en": null,
+        "title_original": "《科学》2026 十大突破：AI 变革数学居首，中国胶球与核时钟入选",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32986",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T00:37:13.607326Z"
+      }
+    },
+    {
+      "story_id": "story_139e9cd5e2e0",
+      "title": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+      "url": "https://www.aibase.com/news/32985",
+      "primary_url": "https://www.aibase.com/news/32985",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "b6189dc7c7efae95845f6d172903354ff745e946",
+          "title": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+          "title_zh": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+          "title_en": null,
+          "title_original": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32985",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T11:15:36.054099Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "b6189dc7c7efae95845f6d172903354ff745e946",
+          "title": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+          "title_zh": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+          "title_en": null,
+          "title_original": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32985",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T11:15:36.054099Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7362,
+      "importance": 0.7362,
+      "importance_score": 0.7362,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8253,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-18T11:15:36.054099Z",
+      "latest_at": "2026-12-18T11:15:36.054099Z",
+      "primary_item": {
+        "id": "b6189dc7c7efae95845f6d172903354ff745e946",
+        "title": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+        "title_zh": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+        "title_en": null,
+        "title_original": "整合 Gemini 的 Googlebook 补齐桌面短板，端侧生态向混合形态演进",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32985",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T00:37:13.607326Z"
+      }
+    },
+    {
+      "story_id": "story_e41b6b37f239",
+      "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "primary_url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "apnews.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_en": null,
+          "title_original": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "apnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T23:59:38.631000Z"
+        },
+        {
+          "id": "5cab1b2c4bdc5ac8b87fc8c680fcb0c892219ba9",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-18T18:16:57Z"
+        },
+        {
+          "id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
+          "title": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_zh": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具",
+          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50955160",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T18:16:57Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "apnews.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_en": null,
+          "title_original": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "apnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T23:59:38.631000Z"
+        },
+        {
+          "id": "5cab1b2c4bdc5ac8b87fc8c680fcb0c892219ba9",
+          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-18T18:16:57Z"
+        },
+        {
+          "id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
+          "title": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_zh": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具",
+          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50955160",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T18:16:57Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5693,
+      "importance": 0.5693,
+      "importance_score": 0.5693,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9919,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T18:16:57Z",
+      "latest_at": "2026-12-18T23:59:38.631000Z",
+      "primary_item": {
+        "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
+        "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+        "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+        "title_en": null,
+        "title_original": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+        "source": "apnews.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T00:37:13.607326Z"
       }
     }
   ]
