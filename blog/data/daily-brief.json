@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:17:07.625424Z",
+  "generated_at": "2026-12-23T12:15:50.165225Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -48,15 +48,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.848,
-      "importance": 0.848,
-      "importance_score": 0.848,
+      "score": 0.8368,
+      "importance": 0.8368,
+      "importance_score": 0.8368,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.9001,
+        "recency": 0.8377,
         "story_heat": 0.0
       },
       "category": "official",
@@ -83,369 +83,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
-      }
-    },
-    {
-      "story_id": "story_26c053e0fe47",
-      "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "primary_url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7573e0039aaed0bc95d5b770605d075eed2ef177",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-          "title_zh": "OpenAI 安全案例方法的更新",
-          "title_en": "An update on OpenAI’s approach to safety cases",
-          "title_original": "An update on OpenAI’s approach to safety cases",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "ab45d27ccbe766ddd7da5ffe0ac6abb7f8db84af",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-          "title_zh": "OpenAI 安全案例方法的更新",
-          "title_en": "An update on OpenAI's approach to safety cases",
-          "title_original": "An update on OpenAI's approach to safety cases",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T22:40:46Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "7573e0039aaed0bc95d5b770605d075eed2ef177",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-          "title_zh": "OpenAI 安全案例方法的更新",
-          "title_en": "An update on OpenAI’s approach to safety cases",
-          "title_original": "An update on OpenAI’s approach to safety cases",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "ab45d27ccbe766ddd7da5ffe0ac6abb7f8db84af",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-          "title_zh": "OpenAI 安全案例方法的更新",
-          "title_en": "An update on OpenAI's approach to safety cases",
-          "title_original": "An update on OpenAI's approach to safety cases",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T22:40:46Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8332,
-      "importance": 0.8332,
-      "importance_score": 0.8332,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7569,
-        "story_heat": 0.25
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T12:00:00Z",
-      "latest_at": "2026-12-22T22:40:46Z",
-      "primary_item": {
-        "id": "7573e0039aaed0bc95d5b770605d075eed2ef177",
-        "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-        "title_zh": "OpenAI 安全案例方法的更新",
-        "title_en": "An update on OpenAI’s approach to safety cases",
-        "title_original": "An update on OpenAI’s approach to safety cases",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/openai-safety-cases-update",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
-      }
-    },
-    {
-      "story_id": "story_2ba9ebd4ffac",
-      "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-      "primary_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-          "title_zh": "秘密扫描增加了 Confluence 检测器",
-          "title_en": "Secret scanning adds a detector for Confluent",
-          "title_original": "Secret scanning adds a detector for Confluent",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:07:53Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-          "title_zh": "秘密扫描增加了 Confluence 检测器",
-          "title_en": "Secret scanning adds a detector for Confluent",
-          "title_original": "Secret scanning adds a detector for Confluent",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:07:53Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8107,
-      "importance": 0.8107,
-      "importance_score": 0.8107,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8151,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T17:07:53Z",
-      "latest_at": "2026-12-22T17:07:53Z",
-      "primary_item": {
-        "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-        "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-        "title_zh": "秘密扫描增加了 Confluence 检测器",
-        "title_en": "Secret scanning adds a detector for Confluent",
-        "title_original": "Secret scanning adds a detector for Confluent",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
-      }
-    },
-    {
-      "story_id": "story_1e5478972e05",
-      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
-          "title_en": "What if your data analytics agent can learn in between requests?",
-          "title_original": "What if your data analytics agent can learn in between requests?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
-          "title_en": "What if your data analytics agent can learn in between requests?",
-          "title_original": "What if your data analytics agent can learn in between requests?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8083,
-      "importance": 0.8083,
-      "importance_score": 0.8083,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8019,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T16:00:00Z",
-      "latest_at": "2026-12-22T16:00:00Z",
-      "primary_item": {
-        "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-        "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-        "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
-        "title_en": "What if your data analytics agent can learn in between requests?",
-        "title_original": "What if your data analytics agent can learn in between requests?",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
-      }
-    },
-    {
-      "story_id": "story_e60377ad35f3",
-      "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "primary_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
-          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-          "title_zh": "为人工智能代理带来实时安全监督",
-          "title_en": "Bringing real-time security oversight to AI agents",
-          "title_original": "Bringing real-time security oversight to AI agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T14:02:46Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
-          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-          "title_zh": "为人工智能代理带来实时安全监督",
-          "title_en": "Bringing real-time security oversight to AI agents",
-          "title_original": "Bringing real-time security oversight to AI agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T14:02:46Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8043,
-      "importance": 0.8043,
-      "importance_score": 0.8043,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7796,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T14:02:46Z",
-      "latest_at": "2026-12-22T14:02:46Z",
-      "primary_item": {
-        "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
-        "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-        "title_zh": "为人工智能代理带来实时安全监督",
-        "title_en": "Bringing real-time security oversight to AI agents",
-        "title_original": "Bringing real-time security oversight to AI agents",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
@@ -493,15 +131,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8307,
-      "importance": 0.8307,
-      "importance_score": 0.8307,
+      "score": 0.8203,
+      "importance": 0.8203,
+      "importance_score": 0.8203,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8374,
+        "recency": 0.7793,
         "story_heat": 0.0
       },
       "category": "official",
@@ -528,7 +166,256 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
+      }
+    },
+    {
+      "story_id": "story_2ba9ebd4ffac",
+      "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "primary_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
+          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+          "title_zh": "秘密扫描增加了 Confluence 检测器",
+          "title_en": "Secret scanning adds a detector for Confluent",
+          "title_original": "Secret scanning adds a detector for Confluent",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-22T17:07:53Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
+          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+          "title_zh": "秘密扫描增加了 Confluence 检测器",
+          "title_en": "Secret scanning adds a detector for Confluent",
+          "title_original": "Secret scanning adds a detector for Confluent",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-22T17:07:53Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8005,
+      "importance": 0.8005,
+      "importance_score": 0.8005,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7586,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T17:07:53Z",
+      "latest_at": "2026-12-22T17:07:53Z",
+      "primary_item": {
+        "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
+        "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
+        "title_zh": "秘密扫描增加了 Confluence 检测器",
+        "title_en": "Secret scanning adds a detector for Confluent",
+        "title_original": "Secret scanning adds a detector for Confluent",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T12:19:43.193414Z"
+      }
+    },
+    {
+      "story_id": "story_1e5478972e05",
+      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
+          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+          "title_en": "What if your data analytics agent can learn in between requests?",
+          "title_original": "What if your data analytics agent can learn in between requests?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-22T16:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
+          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+          "title_en": "What if your data analytics agent can learn in between requests?",
+          "title_original": "What if your data analytics agent can learn in between requests?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-22T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7983,
+      "importance": 0.7983,
+      "importance_score": 0.7983,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7463,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T16:00:00Z",
+      "latest_at": "2026-12-22T16:00:00Z",
+      "primary_item": {
+        "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
+        "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+        "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
+        "title_en": "What if your data analytics agent can learn in between requests?",
+        "title_original": "What if your data analytics agent can learn in between requests?",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T12:19:43.193414Z"
+      }
+    },
+    {
+      "story_id": "story_e60377ad35f3",
+      "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "primary_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
+          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "title_zh": "为人工智能代理带来实时安全监督",
+          "title_en": "Bringing real-time security oversight to AI agents",
+          "title_original": "Bringing real-time security oversight to AI agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-22T14:02:46Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
+          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "title_zh": "为人工智能代理带来实时安全监督",
+          "title_en": "Bringing real-time security oversight to AI agents",
+          "title_original": "Bringing real-time security oversight to AI agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-22T14:02:46Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7946,
+      "importance": 0.7946,
+      "importance_score": 0.7946,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7255,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T14:02:46Z",
+      "latest_at": "2026-12-22T14:02:46Z",
+      "primary_item": {
+        "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
+        "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+        "title_zh": "为人工智能代理带来实时安全监督",
+        "title_en": "Bringing real-time security oversight to AI agents",
+        "title_original": "Bringing real-time security oversight to AI agents",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
@@ -576,15 +463,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8106,
-      "importance": 0.8106,
-      "importance_score": 0.8106,
+      "score": 0.8004,
+      "importance": 0.8004,
+      "importance_score": 0.8004,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8143,
+        "recency": 0.7578,
         "story_heat": 0.0
       },
       "category": "official",
@@ -611,30 +498,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
-      "story_id": "story_a503f5b95dc4",
-      "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
-      "url": "https://www.aibase.com/news/33062",
-      "primary_url": "https://www.aibase.com/news/33062",
+      "story_id": "story_a602c6cb24ab",
+      "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+      "url": "https://www.aibase.com/news/33071",
+      "primary_url": "https://www.aibase.com/news/33071",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "3566399a06a4be0156b9581c320505f08182902c",
-          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
-          "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
+          "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "title_zh": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
           "title_en": null,
-          "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_original": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33062",
+          "url": "https://www.aibase.com/news/33071",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T07:17:07.625424Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "source_count": 1,
@@ -643,18 +530,18 @@
       ],
       "items": [
         {
-          "id": "3566399a06a4be0156b9581c320505f08182902c",
-          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
-          "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
+          "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "title_zh": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
           "title_en": null,
-          "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_original": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33062",
+          "url": "https://www.aibase.com/news/33071",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T07:17:07.625424Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "item_count": 1,
@@ -675,17 +562,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T07:17:07.625424Z",
-      "latest_at": "2026-12-23T07:17:07.625424Z",
+      "earliest_at": "2026-12-23T12:15:50.165225Z",
+      "latest_at": "2026-12-23T12:15:50.165225Z",
       "primary_item": {
-        "id": "3566399a06a4be0156b9581c320505f08182902c",
-        "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
-        "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+        "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
+        "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+        "title_zh": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
         "title_en": null,
-        "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+        "title_original": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33062",
+        "url": "https://www.aibase.com/news/33071",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -693,30 +580,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
-      "story_id": "story_f4e9c5647393",
-      "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
-      "url": "https://www.aibase.com/news/33065",
-      "primary_url": "https://www.aibase.com/news/33065",
+      "story_id": "story_8620a2de732a",
+      "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+      "url": "https://www.aibase.com/news/33070",
+      "primary_url": "https://www.aibase.com/news/33070",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
-          "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
-          "title_zh": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
+          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+          "title_zh": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
           "title_en": null,
-          "title_original": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "title_original": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33065",
+          "url": "https://www.aibase.com/news/33070",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T07:17:07.625424Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "source_count": 1,
@@ -725,18 +612,18 @@
       ],
       "items": [
         {
-          "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
-          "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
-          "title_zh": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
+          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+          "title_zh": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
           "title_en": null,
-          "title_original": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "title_original": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33065",
+          "url": "https://www.aibase.com/news/33070",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T07:17:07.625424Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "item_count": 1,
@@ -757,17 +644,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T07:17:07.625424Z",
-      "latest_at": "2026-12-23T07:17:07.625424Z",
+      "earliest_at": "2026-12-23T12:15:50.165225Z",
+      "latest_at": "2026-12-23T12:15:50.165225Z",
       "primary_item": {
-        "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
-        "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
-        "title_zh": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+        "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
+        "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+        "title_zh": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
         "title_en": null,
-        "title_original": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+        "title_original": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33065",
+        "url": "https://www.aibase.com/news/33070",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -775,30 +662,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
-      "story_id": "story_80acdbfe06e4",
-      "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
-      "url": "https://www.aibase.com/news/33063",
-      "primary_url": "https://www.aibase.com/news/33063",
+      "story_id": "story_392b14bf645d",
+      "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+      "url": "https://www.aibase.com/news/33068",
+      "primary_url": "https://www.aibase.com/news/33068",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "fbe38d2488774b88a6041fbc4efd91039620e6cd",
-          "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
-          "title_zh": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
+          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+          "title_zh": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
           "title_en": null,
-          "title_original": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "title_original": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33063",
+          "url": "https://www.aibase.com/news/33068",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T07:17:07.625424Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "source_count": 1,
@@ -807,18 +694,18 @@
       ],
       "items": [
         {
-          "id": "fbe38d2488774b88a6041fbc4efd91039620e6cd",
-          "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
-          "title_zh": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
+          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+          "title_zh": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
           "title_en": null,
-          "title_original": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+          "title_original": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33063",
+          "url": "https://www.aibase.com/news/33068",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T07:17:07.625424Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "item_count": 1,
@@ -839,17 +726,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T07:17:07.625424Z",
-      "latest_at": "2026-12-23T07:17:07.625424Z",
+      "earliest_at": "2026-12-23T12:15:50.165225Z",
+      "latest_at": "2026-12-23T12:15:50.165225Z",
       "primary_item": {
-        "id": "fbe38d2488774b88a6041fbc4efd91039620e6cd",
-        "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
-        "title_zh": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+        "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
+        "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+        "title_zh": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
         "title_en": null,
-        "title_original": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+        "title_original": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33063",
+        "url": "https://www.aibase.com/news/33068",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -857,30 +744,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
-      "story_id": "story_610b4d703149",
-      "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-      "url": "https://www.aibase.com/news/33061",
-      "primary_url": "https://www.aibase.com/news/33061",
+      "story_id": "story_52e987aa9d86",
+      "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+      "url": "https://www.aibase.com/news/33073",
+      "primary_url": "https://www.aibase.com/news/33073",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "11ecd331b8a2181d9e346366b005e03dbf251883",
-          "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+          "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
+          "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+          "title_zh": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
           "title_en": null,
-          "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+          "title_original": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33061",
+          "url": "https://www.aibase.com/news/33073",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T07:17:07.625424Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "source_count": 1,
@@ -889,18 +776,18 @@
       ],
       "items": [
         {
-          "id": "11ecd331b8a2181d9e346366b005e03dbf251883",
-          "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-          "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+          "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
+          "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+          "title_zh": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
           "title_en": null,
-          "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+          "title_original": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33061",
+          "url": "https://www.aibase.com/news/33073",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T07:17:07.625424Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "item_count": 1,
@@ -921,17 +808,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T07:17:07.625424Z",
-      "latest_at": "2026-12-23T07:17:07.625424Z",
+      "earliest_at": "2026-12-23T12:15:50.165225Z",
+      "latest_at": "2026-12-23T12:15:50.165225Z",
       "primary_item": {
-        "id": "11ecd331b8a2181d9e346366b005e03dbf251883",
-        "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
-        "title_zh": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+        "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
+        "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+        "title_zh": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
         "title_en": null,
-        "title_original": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+        "title_original": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33061",
+        "url": "https://www.aibase.com/news/33073",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -939,30 +826,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
-      "story_id": "story_ef3a559b6587",
-      "title": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
-      "url": "https://www.aibase.com/news/33064",
-      "primary_url": "https://www.aibase.com/news/33064",
+      "story_id": "story_ed8a68f0e570",
+      "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+      "url": "https://www.aibase.com/news/33069",
+      "primary_url": "https://www.aibase.com/news/33069",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1238958ba75832552d4d69202321b0759ddad352",
-          "title": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
-          "title_zh": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+          "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
+          "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+          "title_zh": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
           "title_en": null,
-          "title_original": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+          "title_original": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33064",
+          "url": "https://www.aibase.com/news/33069",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T07:17:07.625424Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "source_count": 1,
@@ -971,18 +858,18 @@
       ],
       "items": [
         {
-          "id": "1238958ba75832552d4d69202321b0759ddad352",
-          "title": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
-          "title_zh": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+          "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
+          "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+          "title_zh": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
           "title_en": null,
-          "title_original": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+          "title_original": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33064",
+          "url": "https://www.aibase.com/news/33069",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T07:17:07.625424Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "item_count": 1,
@@ -1003,17 +890,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T07:17:07.625424Z",
-      "latest_at": "2026-12-23T07:17:07.625424Z",
+      "earliest_at": "2026-12-23T12:15:50.165225Z",
+      "latest_at": "2026-12-23T12:15:50.165225Z",
       "primary_item": {
-        "id": "1238958ba75832552d4d69202321b0759ddad352",
-        "title": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
-        "title_zh": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+        "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
+        "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+        "title_zh": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
         "title_en": null,
-        "title_original": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+        "title_original": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33064",
+        "url": "https://www.aibase.com/news/33069",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1021,30 +908,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
-      "story_id": "story_81bee497220e",
-      "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-      "url": "https://www.aibase.com/news/33060",
-      "primary_url": "https://www.aibase.com/news/33060",
+      "story_id": "story_647cf90b6c83",
+      "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+      "url": "https://www.aibase.com/news/33066",
+      "primary_url": "https://www.aibase.com/news/33066",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2d267593cd8848317e511907defc51709ae69b2a",
-          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
+          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+          "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
           "title_en": null,
-          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33060",
+          "url": "https://www.aibase.com/news/33066",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T03:18:28.971640Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "source_count": 1,
@@ -1053,31 +940,31 @@
       ],
       "items": [
         {
-          "id": "2d267593cd8848317e511907defc51709ae69b2a",
-          "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-          "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
+          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+          "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
           "title_en": null,
-          "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+          "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33060",
+          "url": "https://www.aibase.com/news/33066",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T03:18:28.971640Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7576,
-      "importance": 0.7576,
-      "importance_score": 0.7576,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9442,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1085,17 +972,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T03:18:28.971640Z",
-      "latest_at": "2026-12-23T03:18:28.971640Z",
+      "earliest_at": "2026-12-23T12:15:50.165225Z",
+      "latest_at": "2026-12-23T12:15:50.165225Z",
       "primary_item": {
-        "id": "2d267593cd8848317e511907defc51709ae69b2a",
-        "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
-        "title_zh": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+        "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
+        "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+        "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
         "title_en": null,
-        "title_original": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+        "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33060",
+        "url": "https://www.aibase.com/news/33066",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1103,30 +990,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
-      "story_id": "story_efcfb8e10af3",
-      "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-      "url": "https://www.aibase.com/news/33057",
-      "primary_url": "https://www.aibase.com/news/33057",
+      "story_id": "story_de2e2e9c603f",
+      "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
+      "url": "https://www.aibase.com/news/33067",
+      "primary_url": "https://www.aibase.com/news/33067",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
-          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-          "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "id": "4715a42f3803aca832db2d5155020096dff34b5e",
+          "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
+          "title_zh": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
           "title_en": null,
-          "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "title_original": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33057",
+          "url": "https://www.aibase.com/news/33067",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T03:18:28.971640Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "source_count": 1,
@@ -1135,31 +1022,31 @@
       ],
       "items": [
         {
-          "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
-          "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-          "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "id": "4715a42f3803aca832db2d5155020096dff34b5e",
+          "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
+          "title_zh": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
           "title_en": null,
-          "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+          "title_original": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33057",
+          "url": "https://www.aibase.com/news/33067",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-23T03:18:28.971640Z"
+          "published_at": "2026-12-23T12:15:50.165225Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7576,
-      "importance": 0.7576,
-      "importance_score": 0.7576,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9442,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1167,17 +1054,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-23T03:18:28.971640Z",
-      "latest_at": "2026-12-23T03:18:28.971640Z",
+      "earliest_at": "2026-12-23T12:15:50.165225Z",
+      "latest_at": "2026-12-23T12:15:50.165225Z",
       "primary_item": {
-        "id": "92098ef4a93c22bd75ee830741e4433bb5085242",
-        "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
-        "title_zh": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+        "id": "4715a42f3803aca832db2d5155020096dff34b5e",
+        "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
+        "title_zh": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
         "title_en": null,
-        "title_original": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+        "title_original": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33057",
+        "url": "https://www.aibase.com/news/33067",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1185,7 +1072,174 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
+      }
+    },
+    {
+      "story_id": "story_223aeb5ba7f3",
+      "title": "对 Anthropic 智能体控制与监控系统的独立评估",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "primary_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "source": "metr.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b4b803ae8e6d4ee7c975e8f8c2011342b2ac50d2",
+          "title": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "title_en": null,
+          "title_original": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "source": "metr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T08:47:40.276000Z"
+        },
+        {
+          "id": "1ad450abff04b30253b39653108d086d13505ad7",
+          "title": "对 Anthropic 智能体控制与监控系统的独立评估 / Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "title_en": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "title_original": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T06:40:37Z"
+        },
+        {
+          "id": "2c1ffe8686c1683ac42be4fbe6339fe8ca3c6a4c",
+          "title": "对 Anthropic 智能体控制与监控系统的独立评估 / METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "title_en": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "title_original": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-23T06:40:37Z"
+        },
+        {
+          "id": "866c0b16be7fce9258671116cea65a973820880a",
+          "title": "对 Anthropic 智能体控制与监控系统的独立评估 / Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "title_en": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "title_original": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-22T19:26:52Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "Hacker News",
+        "metr.org"
+      ],
+      "items": [
+        {
+          "id": "b4b803ae8e6d4ee7c975e8f8c2011342b2ac50d2",
+          "title": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "title_en": null,
+          "title_original": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "source": "metr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T08:47:40.276000Z"
+        },
+        {
+          "id": "1ad450abff04b30253b39653108d086d13505ad7",
+          "title": "对 Anthropic 智能体控制与监控系统的独立评估 / Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "title_en": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "title_original": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T06:40:37Z"
+        },
+        {
+          "id": "2c1ffe8686c1683ac42be4fbe6339fe8ca3c6a4c",
+          "title": "对 Anthropic 智能体控制与监控系统的独立评估 / METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "title_en": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "title_original": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-23T06:40:37Z"
+        },
+        {
+          "id": "866c0b16be7fce9258671116cea65a973820880a",
+          "title": "对 Anthropic 智能体控制与监控系统的独立评估 / Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
+          "title_en": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "title_original": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-22T19:26:52Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.587,
+      "importance": 0.587,
+      "importance_score": 0.587,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9511,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-22T19:26:52Z",
+      "latest_at": "2026-12-23T08:47:40.276000Z",
+      "primary_item": {
+        "id": "b4b803ae8e6d4ee7c975e8f8c2011342b2ac50d2",
+        "title": "对 Anthropic 智能体控制与监控系统的独立评估",
+        "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
+        "title_en": null,
+        "title_original": "对 Anthropic 智能体控制与监控系统的独立评估",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+        "source": "metr.org",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
@@ -1320,15 +1374,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5735,
-      "importance": 0.5735,
-      "importance_score": 0.5735,
+      "score": 0.5626,
+      "importance": 0.5626,
+      "importance_score": 0.5626,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8762,
+        "recency": 0.8154,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1353,7 +1407,199 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
+      }
+    },
+    {
+      "story_id": "story_a503f5b95dc4",
+      "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+      "url": "https://www.aibase.com/news/33062",
+      "primary_url": "https://www.aibase.com/news/33062",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3566399a06a4be0156b9581c320505f08182902c",
+          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_en": null,
+          "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33062",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T07:17:07.625424Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "3566399a06a4be0156b9581c320505f08182902c",
+          "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "title_en": null,
+          "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33062",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T07:17:07.625424Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7551,
+      "importance": 0.7551,
+      "importance_score": 0.7551,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9306,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T07:17:07.625424Z",
+      "latest_at": "2026-12-23T07:17:07.625424Z",
+      "primary_item": {
+        "id": "3566399a06a4be0156b9581c320505f08182902c",
+        "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+        "title_zh": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+        "title_en": null,
+        "title_original": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33062",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T12:19:43.193414Z"
+      }
+    },
+    {
+      "story_id": "story_bebbb656fc07",
+      "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "primary_url": "https://news.ycombinator.com/item?id=51020354",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a412c3e5c93506a7c6fe1fbff6c045270ca1ac09",
+          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "title_zh": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "title_en": null,
+          "title_original": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51020354",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T11:27:46.483000Z"
+        },
+        {
+          "id": "c47204d5cd21e7716f862afbaf7fc414b2938aa9",
+          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？ / Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "title_zh": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "title_en": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "title_original": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51020354",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T08:57:45Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "a412c3e5c93506a7c6fe1fbff6c045270ca1ac09",
+          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "title_zh": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "title_en": null,
+          "title_original": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51020354",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T11:27:46.483000Z"
+        },
+        {
+          "id": "c47204d5cd21e7716f862afbaf7fc414b2938aa9",
+          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？ / Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "title_zh": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "title_en": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "title_original": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51020354",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T08:57:45Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5437,
+      "importance": 0.5437,
+      "importance_score": 0.5437,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9885,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T08:57:45Z",
+      "latest_at": "2026-12-23T11:27:46.483000Z",
+      "primary_item": {
+        "id": "a412c3e5c93506a7c6fe1fbff6c045270ca1ac09",
+        "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+        "title_zh": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+        "title_en": null,
+        "title_original": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=51020354",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
@@ -1459,15 +1705,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5497,
-      "importance": 0.5497,
-      "importance_score": 0.5497,
+      "score": 0.5387,
+      "importance": 0.5387,
+      "importance_score": 0.5387,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8829,
+        "recency": 0.8216,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1492,7 +1738,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
@@ -1598,15 +1844,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5491,
-      "importance": 0.5491,
-      "importance_score": 0.5491,
+      "score": 0.5381,
+      "importance": 0.5381,
+      "importance_score": 0.5381,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8795,
+        "recency": 0.8185,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1631,337 +1877,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     },
     {
-      "story_id": "story_ff892fb51e9e",
-      "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-      "url": "https://www.aibase.com/news/33054",
-      "primary_url": "https://www.aibase.com/news/33054",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_21d107148d25",
+      "title": "惨痛的教训仍然摆在我们面前",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
+      "primary_url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
+      "source": "plicara.ai",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
-          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-          "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "id": "f9f0495fc85c3f96569dcdb91a1cdb987ec965f4",
+          "title": "惨痛的教训仍然摆在我们面前",
+          "title_zh": "惨痛的教训仍然摆在我们面前",
           "title_en": null,
-          "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+          "title_original": "惨痛的教训仍然摆在我们面前",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33054",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T03:18:28.971640Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
-          "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-          "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-          "title_en": null,
-          "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33054",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T03:18:28.971640Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7576,
-      "importance": 0.7576,
-      "importance_score": 0.7576,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9442,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-23T03:18:28.971640Z",
-      "latest_at": "2026-12-23T03:18:28.971640Z",
-      "primary_item": {
-        "id": "09b9880f0bff68f4c0ee83194032cfff9202b8a1",
-        "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-        "title_zh": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-        "title_en": null,
-        "title_original": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33054",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
-      }
-    },
-    {
-      "story_id": "story_223aeb5ba7f3",
-      "title": "METR 对 Anthropic 代理控制和监控系统的独立评估 / METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-      "primary_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-      "source": "HN Algolia · AI 24h",
-      "source_name": "Hacker News",
-      "sources": [
-        {
-          "id": "2c1ffe8686c1683ac42be4fbe6339fe8ca3c6a4c",
-          "title": "METR 对 Anthropic 代理控制和监控系统的独立评估 / METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_zh": "METR 对 Anthropic 代理控制和监控系统的独立评估",
-          "title_en": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_original": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-23T06:40:37Z"
+          "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
+          "source": "plicara.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T07:43:39.252000Z"
         },
         {
-          "id": "866c0b16be7fce9258671116cea65a973820880a",
-          "title": "Anthropic 代理控制和监控系统的独立评估 / Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_zh": "Anthropic 代理控制和监控系统的独立评估",
-          "title_en": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_original": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "id": "237b47b83453f60e8227b111db544d7f017dd5bc",
+          "title": "惨痛的教训仍然摆在我们面前 / The bitter lesson is still upon us",
+          "title_zh": "惨痛的教训仍然摆在我们面前",
+          "title_en": "The bitter lesson is still upon us",
+          "title_original": "The bitter lesson is still upon us",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-22T19:26:52Z"
+          "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T02:59:09Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "HN Algolia · AI 24h"
+        "Hacker News",
+        "plicara.ai"
       ],
       "items": [
         {
-          "id": "2c1ffe8686c1683ac42be4fbe6339fe8ca3c6a4c",
-          "title": "METR 对 Anthropic 代理控制和监控系统的独立评估 / METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_zh": "METR 对 Anthropic 代理控制和监控系统的独立评估",
-          "title_en": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_original": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "id": "f9f0495fc85c3f96569dcdb91a1cdb987ec965f4",
+          "title": "惨痛的教训仍然摆在我们面前",
+          "title_zh": "惨痛的教训仍然摆在我们面前",
+          "title_en": null,
+          "title_original": "惨痛的教训仍然摆在我们面前",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-23T06:40:37Z"
+          "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
+          "source": "plicara.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T07:43:39.252000Z"
         },
         {
-          "id": "866c0b16be7fce9258671116cea65a973820880a",
-          "title": "Anthropic 代理控制和监控系统的独立评估 / Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_zh": "Anthropic 代理控制和监控系统的独立评估",
-          "title_en": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-          "title_original": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+          "id": "237b47b83453f60e8227b111db544d7f017dd5bc",
+          "title": "惨痛的教训仍然摆在我们面前 / The bitter lesson is still upon us",
+          "title_zh": "惨痛的教训仍然摆在我们面前",
+          "title_en": "The bitter lesson is still upon us",
+          "title_original": "The bitter lesson is still upon us",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-22T19:26:52Z"
+          "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T02:59:09Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5442,
-      "importance": 0.5442,
-      "importance_score": 0.5442,
+      "score": 0.5344,
+      "importance": 0.5344,
+      "importance_score": 0.5344,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9913,
+        "recency": 0.9366,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-22T19:26:52Z",
-      "latest_at": "2026-12-23T06:40:37Z",
+      "earliest_at": "2026-12-23T02:59:09Z",
+      "latest_at": "2026-12-23T07:43:39.252000Z",
       "primary_item": {
-        "id": "2c1ffe8686c1683ac42be4fbe6339fe8ca3c6a4c",
-        "title": "METR 对 Anthropic 代理控制和监控系统的独立评估 / METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-        "title_zh": "METR 对 Anthropic 代理控制和监控系统的独立评估",
-        "title_en": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-        "title_original": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-        "source": "HN Algolia · AI 24h",
-        "source_name": "Hacker News"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
-      }
-    },
-    {
-      "story_id": "story_677923babe1c",
-      "title": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "primary_url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "source": "www.garygitton.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "982faf61dac0c84a71c9539fbf9b568be51e49fd",
-          "title": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-          "title_zh": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-          "title_en": null,
-          "title_original": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-          "source": "www.garygitton.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T18:55:44.448000Z"
-        },
-        {
-          "id": "1d8a5f9b1cf27115346bdacf9b8b507abd0aae0b",
-          "title": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？ / Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "title_zh": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-          "title_en": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "title_original": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T17:56:45Z"
-        },
-        {
-          "id": "c368f8a0c18634cc06dcfb47cf502794634d136b",
-          "title": "Rattle，Anthropic 的新语言：70% 来自开源，低于 6% 的净新代码？ / Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "title_zh": "Rattle，Anthropic 的新语言：70% 来自开源，低于 6% 的净新代码？",
-          "title_en": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "title_original": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51010508",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T17:56:45Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.garygitton.com"
-      ],
-      "items": [
-        {
-          "id": "982faf61dac0c84a71c9539fbf9b568be51e49fd",
-          "title": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-          "title_zh": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-          "title_en": null,
-          "title_original": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-          "source": "www.garygitton.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T18:55:44.448000Z"
-        },
-        {
-          "id": "1d8a5f9b1cf27115346bdacf9b8b507abd0aae0b",
-          "title": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？ / Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "title_zh": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-          "title_en": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "title_original": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T17:56:45Z"
-        },
-        {
-          "id": "c368f8a0c18634cc06dcfb47cf502794634d136b",
-          "title": "Rattle，Anthropic 的新语言：70% 来自开源，低于 6% 的净新代码？ / Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "title_zh": "Rattle，Anthropic 的新语言：70% 来自开源，低于 6% 的净新代码？",
-          "title_en": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "title_original": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51010508",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T17:56:45Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5414,
-      "importance": 0.5414,
-      "importance_score": 0.5414,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8366,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T17:56:45Z",
-      "latest_at": "2026-12-22T18:55:44.448000Z",
-      "primary_item": {
-        "id": "982faf61dac0c84a71c9539fbf9b568be51e49fd",
-        "title": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
-        "title_zh": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
+        "id": "f9f0495fc85c3f96569dcdb91a1cdb987ec965f4",
+        "title": "惨痛的教训仍然摆在我们面前",
+        "title_zh": "惨痛的教训仍然摆在我们面前",
         "title_en": null,
-        "title_original": "Rattle，Anthropic 的新语言：70% 来自开源，新增代码不到 6%？",
+        "title_original": "惨痛的教训仍然摆在我们面前",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-        "source": "www.garygitton.com",
+        "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us",
+        "source": "plicara.ai",
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T07:21:08.516058Z"
+        "scored_at": "2026-12-23T12:19:43.193414Z"
       }
     }
   ]
