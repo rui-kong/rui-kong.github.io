@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T21:27:51.698820Z",
+  "generated_at": "2026-12-28T02:50:50.108009Z",
   "window_hours": 24,
-  "total_items": 9,
+  "total_items": 19,
   "items": [
     {
       "story_id": "story_e829d3f7d9d4",
@@ -106,15 +106,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8856,
-      "importance": 0.8856,
-      "importance_score": 0.8856,
+      "score": 0.8733,
+      "importance": 0.8733,
+      "importance_score": 0.8733,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9088,
+        "recency": 0.8408,
         "story_heat": 0.5
       },
       "category": "official",
@@ -142,88 +142,912 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T21:38:25.838397Z"
+        "scored_at": "2026-12-28T02:54:40.638207Z"
       }
     },
     {
-      "story_id": "story_692eb2783766",
-      "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "source": "Daily Digest",
-      "source_name": "AI HubToday",
+      "story_id": "story_98caaf248b10",
+      "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+      "url": "https://www.aibase.com/news/43128",
+      "primary_url": "https://www.aibase.com/news/43128",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
           "title_en": null,
-          "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-          "source": "Daily Digest",
-          "source_name": "AI HubToday",
-          "site_id": "aihubtoday",
-          "published_at": "2026-12-27T03:33:35Z"
+          "url": "https://www.aibase.com/news/43128",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Daily Digest"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
           "title_en": null,
-          "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-          "source": "Daily Digest",
-          "source_name": "AI HubToday",
-          "site_id": "aihubtoday",
-          "published_at": "2026-12-27T03:33:35Z"
+          "url": "https://www.aibase.com/news/43128",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7266,
-      "importance": 0.7266,
-      "importance_score": 0.7266,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7722,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-27T03:33:35Z",
-      "latest_at": "2026-12-27T03:33:35Z",
+      "earliest_at": "2026-12-28T02:50:50.108009Z",
+      "latest_at": "2026-12-28T02:50:50.108009Z",
       "primary_item": {
-        "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-        "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-        "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+        "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+        "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
         "title_en": null,
-        "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-        "source": "Daily Digest",
-        "source_name": "AI HubToday"
+        "url": "https://www.aibase.com/news/43128",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T21:38:25.838397Z"
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_48e3a20692e9",
+      "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+      "url": "https://www.aibase.com/news/43127",
+      "primary_url": "https://www.aibase.com/news/43127",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
+          "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "title_zh": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "title_en": null,
+          "title_original": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43127",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
+          "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "title_zh": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "title_en": null,
+          "title_original": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43127",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:50:50.108009Z",
+      "latest_at": "2026-12-28T02:50:50.108009Z",
+      "primary_item": {
+        "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
+        "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+        "title_zh": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+        "title_en": null,
+        "title_original": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43127",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_a00d04f47c3b",
+      "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+      "url": "https://www.aibase.com/news/43123",
+      "primary_url": "https://www.aibase.com/news/43123",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "title_en": null,
+          "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43123",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "title_en": null,
+          "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43123",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:50:50.108009Z",
+      "latest_at": "2026-12-28T02:50:50.108009Z",
+      "primary_item": {
+        "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+        "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "title_zh": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "title_en": null,
+        "title_original": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43123",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_c2f1e52aef5f",
+      "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+      "url": "https://www.aibase.com/news/43124",
+      "primary_url": "https://www.aibase.com/news/43124",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "9202f741144636d53fe27b8604468159975b46e7",
+          "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "title_zh": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "title_en": null,
+          "title_original": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43124",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "9202f741144636d53fe27b8604468159975b46e7",
+          "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "title_zh": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "title_en": null,
+          "title_original": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43124",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:50:50.108009Z",
+      "latest_at": "2026-12-28T02:50:50.108009Z",
+      "primary_item": {
+        "id": "9202f741144636d53fe27b8604468159975b46e7",
+        "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+        "title_zh": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+        "title_en": null,
+        "title_original": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43124",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_7be6223c7a73",
+      "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+      "url": "https://www.aibase.com/news/43126",
+      "primary_url": "https://www.aibase.com/news/43126",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "title_en": null,
+          "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43126",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "title_en": null,
+          "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43126",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:50:50.108009Z",
+      "latest_at": "2026-12-28T02:50:50.108009Z",
+      "primary_item": {
+        "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+        "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+        "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+        "title_en": null,
+        "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43126",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_95a9af6797d9",
+      "title": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "primary_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source": "TechCrunch AI",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+          "title": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_zh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学",
+          "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-27T19:32:22Z"
+        },
+        {
+          "id": "bd09ce3cd5619801c44d455f83d6f724fc4e5a73",
+          "title": "谷歌表示正在添加护栏以防止 Gemini 削弱密码学 / Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_zh": "谷歌表示正在添加护栏以防止 Gemini 削弱密码学",
+          "title_en": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_original": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:57:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Slashdot",
+        "TechCrunch AI"
+      ],
+      "items": [
+        {
+          "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+          "title": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_zh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学",
+          "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-27T19:32:22Z"
+        },
+        {
+          "id": "bd09ce3cd5619801c44d455f83d6f724fc4e5a73",
+          "title": "谷歌表示正在添加护栏以防止 Gemini 削弱密码学 / Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_zh": "谷歌表示正在添加护栏以防止 Gemini 削弱密码学",
+          "title_en": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_original": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:57:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6432,
+      "importance": 0.6432,
+      "importance_score": 0.6432,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5688,
+        "source_tier": 0.58,
+        "ai_relevance": 0.79,
+        "recency": 0.8998,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:32:22Z",
+      "latest_at": "2026-12-28T00:57:00Z",
+      "primary_item": {
+        "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+        "title": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "title_zh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学",
+        "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "title_original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "source": "TechCrunch AI",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_6da9f9f51ff4",
+      "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+      "url": "https://www.aibase.com/news/43122",
+      "primary_url": "https://www.aibase.com/news/43122",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ebb5935fd08d224a63cc63e7813b61402c2aeea0",
+          "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "title_zh": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "title_en": null,
+          "title_original": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43122",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ebb5935fd08d224a63cc63e7813b61402c2aeea0",
+          "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "title_zh": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "title_en": null,
+          "title_original": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43122",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:50:50.108009Z",
+      "latest_at": "2026-12-28T02:50:50.108009Z",
+      "primary_item": {
+        "id": "ebb5935fd08d224a63cc63e7813b61402c2aeea0",
+        "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+        "title_zh": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+        "title_en": null,
+        "title_original": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43122",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_1a36ae429d31",
+      "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+      "url": "https://www.aibase.com/news/43125",
+      "primary_url": "https://www.aibase.com/news/43125",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1039079790cfbdecfee6ab5ea2f5b652dd0b60fa",
+          "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "title_zh": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "title_en": null,
+          "title_original": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43125",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1039079790cfbdecfee6ab5ea2f5b652dd0b60fa",
+          "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "title_zh": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "title_en": null,
+          "title_original": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43125",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:50:50.108009Z",
+      "latest_at": "2026-12-28T02:50:50.108009Z",
+      "primary_item": {
+        "id": "1039079790cfbdecfee6ab5ea2f5b652dd0b60fa",
+        "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+        "title_zh": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+        "title_en": null,
+        "title_original": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43125",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_e2ca9bfce766",
+      "title": "AI债务保险成本飙升至创纪录水平",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "www.ft.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+          "title": "AI债务保险成本飙升至创纪录水平",
+          "title_zh": "AI债务保险成本飙升至创纪录水平",
+          "title_en": null,
+          "title_original": "AI债务保险成本飙升至创纪录水平",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T22:23:42.031000Z"
+        },
+        {
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "title_zh": "AI债务保险成本飙升至创纪录水平",
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z"
+        },
+        {
+          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "title_zh": "AI债务保险成本飙升至创纪录水平",
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51077249",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T19:28:49Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.ft.com"
+      ],
+      "items": [
+        {
+          "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+          "title": "AI债务保险成本飙升至创纪录水平",
+          "title_zh": "AI债务保险成本飙升至创纪录水平",
+          "title_en": null,
+          "title_original": "AI债务保险成本飙升至创纪录水平",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T22:23:42.031000Z"
+        },
+        {
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "title_zh": "AI债务保险成本飙升至创纪录水平",
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z"
+        },
+        {
+          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "title_zh": "AI债务保险成本飙升至创纪录水平",
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51077249",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T19:28:49Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5596,
+      "importance": 0.5596,
+      "importance_score": 0.5596,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9377,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:28:49Z",
+      "latest_at": "2026-12-27T22:23:42.031000Z",
+      "primary_item": {
+        "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+        "title": "AI债务保险成本飙升至创纪录水平",
+        "title_zh": "AI债务保险成本飙升至创纪录水平",
+        "title_en": null,
+        "title_original": "AI债务保险成本飙升至创纪录水平",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "source": "www.ft.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_b11673d1eb3d",
+      "title": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+      "url": "https://www.aibase.com/news/43129",
+      "primary_url": "https://www.aibase.com/news/43129",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "64dc2e27abe7834fce0bff09f1bd73725ceaeced",
+          "title": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+          "title_zh": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+          "title_en": null,
+          "title_original": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43129",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "64dc2e27abe7834fce0bff09f1bd73725ceaeced",
+          "title": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+          "title_zh": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+          "title_en": null,
+          "title_original": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43129",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:50:50.108009Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:50:50.108009Z",
+      "latest_at": "2026-12-28T02:50:50.108009Z",
+      "primary_item": {
+        "id": "64dc2e27abe7834fce0bff09f1bd73725ceaeced",
+        "title": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+        "title_zh": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+        "title_en": null,
+        "title_original": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43129",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
       }
     },
     {
@@ -329,15 +1153,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5584,
-      "importance": 0.5584,
-      "importance_score": 0.5584,
+      "score": 0.5459,
+      "importance": 0.5459,
+      "importance_score": 0.5459,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9313,
+        "recency": 0.8617,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -362,7 +1186,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T21:38:25.838397Z"
+        "scored_at": "2026-12-28T02:54:40.638207Z"
       }
     },
     {
@@ -388,7 +1212,7 @@
           "published_at": "2026-12-27T16:32:12.588000Z"
         },
         {
-          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "id": "2b10398b9cc241783065bdaf302b5e49c7072680",
           "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
@@ -396,9 +1220,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T13:29:24Z"
         },
         {
@@ -418,7 +1242,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "epoch.ai",
         "hackernews"
       ],
@@ -438,7 +1262,7 @@
           "published_at": "2026-12-27T16:32:12.588000Z"
         },
         {
-          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "id": "2b10398b9cc241783065bdaf302b5e49c7072680",
           "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
@@ -446,9 +1270,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T13:29:24Z"
         },
         {
@@ -468,15 +1292,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5584,
-      "importance": 0.5584,
-      "importance_score": 0.5584,
+      "score": 0.5459,
+      "importance": 0.5459,
+      "importance_score": 0.5459,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9313,
+        "recency": 0.8617,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -501,7 +1325,337 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T21:38:25.838397Z"
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_6cf91f35383d",
+      "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+      "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "primary_url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ab63d3452e617fac104bf905eff191932749d745",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": null,
+          "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:35:35.643000Z"
+        },
+        {
+          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_original": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T16:54:40Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "ab63d3452e617fac104bf905eff191932749d745",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": null,
+          "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:35:35.643000Z"
+        },
+        {
+          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_original": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T16:54:40Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5426,
+      "importance": 0.5426,
+      "importance_score": 0.5426,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9821,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T16:54:40Z",
+      "latest_at": "2026-12-28T01:35:35.643000Z",
+      "primary_item": {
+        "id": "ab63d3452e617fac104bf905eff191932749d745",
+        "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+        "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+        "title_en": null,
+        "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_5989ffc22b22",
+      "title": "AI 在 2027 年不会做的事",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "primary_url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "source": "arnoldkling.substack.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+          "title": "AI 在 2027 年不会做的事",
+          "title_zh": "AI 在 2027 年不会做的事",
+          "title_en": null,
+          "title_original": "AI 在 2027 年不会做的事",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "arnoldkling.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:19:44.442000Z"
+        },
+        {
+          "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+          "title": "AI 在 2027 年不会做的事 / Things AI won't do in 2027",
+          "title_zh": "AI 在 2027 年不会做的事",
+          "title_en": "Things AI won't do in 2027",
+          "title_original": "Things AI won't do in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:18:59Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "arnoldkling.substack.com"
+      ],
+      "items": [
+        {
+          "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+          "title": "AI 在 2027 年不会做的事",
+          "title_zh": "AI 在 2027 年不会做的事",
+          "title_en": null,
+          "title_original": "AI 在 2027 年不会做的事",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "arnoldkling.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:19:44.442000Z"
+        },
+        {
+          "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+          "title": "AI 在 2027 年不会做的事 / Things AI won't do in 2027",
+          "title_zh": "AI 在 2027 年不会做的事",
+          "title_en": "Things AI won't do in 2027",
+          "title_original": "Things AI won't do in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:18:59Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5419,
+      "importance": 0.5419,
+      "importance_score": 0.5419,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9783,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:18:59Z",
+      "latest_at": "2026-12-28T01:19:44.442000Z",
+      "primary_item": {
+        "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+        "title": "AI 在 2027 年不会做的事",
+        "title_zh": "AI 在 2027 年不会做的事",
+        "title_en": null,
+        "title_original": "AI 在 2027 年不会做的事",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+        "source": "arnoldkling.substack.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
+      }
+    },
+    {
+      "story_id": "story_11300e5ee784",
+      "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "primary_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "eacebaffbf026f05d70337c7c93f35cbaf233ed3",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:19:36Z"
+        },
+        {
+          "id": "21980076477ef220209db36a814eb93a73a5d40e",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51079804",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T00:19:36Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "eacebaffbf026f05d70337c7c93f35cbaf233ed3",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:19:36Z"
+        },
+        {
+          "id": "21980076477ef220209db36a814eb93a73a5d40e",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51079804",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T00:19:36Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5394,
+      "importance": 0.5394,
+      "importance_score": 0.5394,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9643,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T00:19:36Z",
+      "latest_at": "2026-12-28T00:19:36Z",
+      "primary_item": {
+        "id": "eacebaffbf026f05d70337c7c93f35cbaf233ed3",
+        "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+        "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+        "title_en": "AI in 2050: Three obsessions and a utopia",
+        "title_original": "AI in 2050: Three obsessions and a utopia",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:54:40.638207Z"
       }
     },
     {
@@ -607,15 +1761,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5466,
-      "importance": 0.5466,
-      "importance_score": 0.5466,
+      "score": 0.5349,
+      "importance": 0.5349,
+      "importance_score": 0.5349,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8655,
+        "recency": 0.8008,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -640,44 +1794,44 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T21:38:25.838397Z"
+        "scored_at": "2026-12-28T02:54:40.638207Z"
       }
     },
     {
-      "story_id": "story_e2ca9bfce766",
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "story_id": "story_e488479dd57b",
+      "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+      "primary_url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
       "source": "Hacker News",
       "source_name": "TechURLs",
       "sources": [
         {
-          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-          "title": "AI debt insurance cost surges to record level",
-          "title_zh": null,
-          "title_en": "AI debt insurance cost surges to record level",
-          "title_original": "AI debt insurance cost surges to record level",
+          "id": "c531388d2088558fcc50fc14c28fd630fcc555fa",
+          "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_zh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+          "title_en": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_original": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-27T19:28:49Z"
+          "published_at": "2026-12-27T22:55:25Z"
         },
         {
-          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
-          "title": "AI debt insurance cost surges to record level",
-          "title_zh": null,
-          "title_en": "AI debt insurance cost surges to record level",
-          "title_original": "AI debt insurance cost surges to record level",
+          "id": "6f8819ce4a2265ed076c939dae9fdbef18e6fbae",
+          "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_zh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+          "title_en": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_original": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51077249",
+          "url": "https://news.ycombinator.com/item?id=51079145",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-27T19:28:49Z"
+          "published_at": "2026-12-27T22:55:25Z"
         }
       ],
       "source_count": 2,
@@ -687,62 +1841,62 @@
       ],
       "items": [
         {
-          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-          "title": "AI debt insurance cost surges to record level",
-          "title_zh": null,
-          "title_en": "AI debt insurance cost surges to record level",
-          "title_original": "AI debt insurance cost surges to record level",
+          "id": "c531388d2088558fcc50fc14c28fd630fcc555fa",
+          "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_zh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+          "title_en": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_original": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-27T19:28:49Z"
+          "published_at": "2026-12-27T22:55:25Z"
         },
         {
-          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
-          "title": "AI debt insurance cost surges to record level",
-          "title_zh": null,
-          "title_en": "AI debt insurance cost surges to record level",
-          "title_original": "AI debt insurance cost surges to record level",
+          "id": "6f8819ce4a2265ed076c939dae9fdbef18e6fbae",
+          "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_zh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+          "title_en": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_original": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51077249",
+          "url": "https://news.ycombinator.com/item?id=51079145",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-27T19:28:49Z"
+          "published_at": "2026-12-27T22:55:25Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5407,
-      "importance": 0.5407,
-      "importance_score": 0.5407,
+      "score": 0.5359,
+      "importance": 0.5359,
+      "importance_score": 0.5359,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9718,
+        "recency": 0.9449,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T19:28:49Z",
-      "latest_at": "2026-12-27T19:28:49Z",
+      "earliest_at": "2026-12-27T22:55:25Z",
+      "latest_at": "2026-12-27T22:55:25Z",
       "primary_item": {
-        "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-        "title": "AI debt insurance cost surges to record level",
-        "title_zh": null,
-        "title_en": "AI debt insurance cost surges to record level",
-        "title_original": "AI debt insurance cost surges to record level",
+        "id": "c531388d2088558fcc50fc14c28fd630fcc555fa",
+        "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+        "title_zh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+        "title_en": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+        "title_original": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
         "source": "Hacker News",
         "source_name": "TechURLs"
       },
@@ -750,146 +1904,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T21:38:25.838397Z"
-      }
-    },
-    {
-      "story_id": "story_375f5e3f9318",
-      "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "source": "www.biometricupdate.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": null,
-          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "www.biometricupdate.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T02:55:38.352000Z"
-        },
-        {
-          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T23:38:35Z"
-        },
-        {
-          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T23:38:35Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.biometricupdate.com"
-      ],
-      "items": [
-        {
-          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": null,
-          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "www.biometricupdate.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T02:55:38.352000Z"
-        },
-        {
-          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T23:38:35Z"
-        },
-        {
-          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T23:38:35Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5285,
-      "importance": 0.5285,
-      "importance_score": 0.5285,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7651,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T23:38:35Z",
-      "latest_at": "2026-12-27T02:55:38.352000Z",
-      "primary_item": {
-        "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-        "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-        "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-        "title_en": null,
-        "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-        "source": "www.biometricupdate.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T21:38:25.838397Z"
+        "scored_at": "2026-12-28T02:54:40.638207Z"
       }
     },
     {
@@ -966,15 +1981,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5134,
-      "importance": 0.5134,
-      "importance_score": 0.5134,
+      "score": 0.5024,
+      "importance": 0.5024,
+      "importance_score": 0.5024,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.82,
+        "recency": 0.7587,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -999,117 +2014,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T21:38:25.838397Z"
-      }
-    },
-    {
-      "story_id": "story_141c9db1ab51",
-      "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "primary_url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "title_zh": "人工智能可以帮你报税吗？还没有完全",
-          "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-          "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T22:49:13Z"
-        },
-        {
-          "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "title_zh": "人工智能可以帮你报税吗？还没有完全",
-          "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-          "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51067754",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T22:49:13Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "title_zh": "人工智能可以帮你报税吗？还没有完全",
-          "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-          "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T22:49:13Z"
-        },
-        {
-          "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
-          "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-          "title_zh": "人工智能可以帮你报税吗？还没有完全",
-          "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-          "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51067754",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T22:49:13Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4956,
-      "importance": 0.4956,
-      "importance_score": 0.4956,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7211,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T22:49:13Z",
-      "latest_at": "2026-12-26T22:49:13Z",
-      "primary_item": {
-        "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-        "title": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet",
-        "title_zh": "人工智能可以帮你报税吗？还没有完全",
-        "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-        "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 0,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T21:38:25.838397Z"
+        "scored_at": "2026-12-28T02:54:40.638207Z"
       }
     }
   ]
