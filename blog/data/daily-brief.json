@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T12:09:33.550247Z",
+  "generated_at": "2027-01-02T19:24:34.243769Z",
   "window_hours": 24,
-  "total_items": 12,
+  "total_items": 6,
   "items": [
     {
       "story_id": "story_e0fccc8b634f",
@@ -106,15 +106,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6063,
-      "importance": 0.6063,
-      "importance_score": 0.6063,
+      "score": 0.5913,
+      "importance": 0.5913,
+      "importance_score": 0.5913,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.8386,
+        "recency": 0.7553,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -139,117 +139,285 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
+        "scored_at": "2027-01-02T19:28:25.261529Z"
       }
     },
     {
-      "story_id": "story_8448081cced3",
-      "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "source": "The Verge",
-      "source_name": "Curated Media",
+      "story_id": "story_0af84050f724",
+      "title": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "primary_url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "94047912b29744b8aed0059b6adbf649ffba200a",
-          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-          "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "title_original": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "id": "aa51c3d82313c9d66aeaab32bade83be7b09f9c1",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
+          "title_zh": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
+          "title_en": null,
+          "title_original": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2027-01-01T16:56:47Z"
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T19:07:35.372000Z"
         },
         {
-          "id": "fb31874d5f3a99cc31346e3b250a161e9f8ad88f",
-          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-          "title_en": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "title_original": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+          "id": "522d57abf127c8e16470ada2356a844a70d624b1",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据致歉 / Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_zh": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
+          "title_en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_original": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T17:20:37Z"
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T15:07:19Z"
+        },
+        {
+          "id": "5c568e22297f075629e348313df5e2686b166ce6",
+          "title": "Anthropic 为分享Claude聊天和位置数据而道歉 / Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_zh": "Anthropic 为分享Claude聊天和位置数据而道歉",
+          "title_en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_original": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51160796",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T15:07:19Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
-        "Hacker News · 24h最热",
-        "The Verge"
+        "Hacker News",
+        "hackernews",
+        "www.bloomberg.com"
       ],
       "items": [
         {
-          "id": "94047912b29744b8aed0059b6adbf649ffba200a",
-          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-          "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "title_original": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "id": "aa51c3d82313c9d66aeaab32bade83be7b09f9c1",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
+          "title_zh": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
+          "title_en": null,
+          "title_original": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2027-01-01T16:56:47Z"
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T19:07:35.372000Z"
         },
         {
-          "id": "fb31874d5f3a99cc31346e3b250a161e9f8ad88f",
-          "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-          "title_en": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "title_original": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+          "id": "522d57abf127c8e16470ada2356a844a70d624b1",
+          "title": "Anthropic 就分享 Claude 聊天记录和位置数据致歉 / Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_zh": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
+          "title_en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_original": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T17:20:37Z"
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T15:07:19Z"
+        },
+        {
+          "id": "5c568e22297f075629e348313df5e2686b166ce6",
+          "title": "Anthropic 为分享Claude聊天和位置数据而道歉 / Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_zh": "Anthropic 为分享Claude聊天和位置数据而道歉",
+          "title_en": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "title_original": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51160796",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T15:07:19Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5843,
-      "importance": 0.5843,
-      "importance_score": 0.5843,
-      "importance_label": "值得关注",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5701,
+      "importance": 0.5701,
+      "importance_score": 0.5701,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.5112,
-        "source_tier": 0.58,
-        "ai_relevance": 0.71,
-        "recency": 0.7577,
-        "story_heat": 0.25
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9959,
+        "story_heat": 0.5
       },
-      "category": "watch",
+      "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T16:56:47Z",
-      "latest_at": "2027-01-01T17:20:37Z",
+      "earliest_at": "2027-01-02T15:07:19Z",
+      "latest_at": "2027-01-02T19:07:35.372000Z",
       "primary_item": {
-        "id": "94047912b29744b8aed0059b6adbf649ffba200a",
-        "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-        "title_zh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
-        "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-        "title_original": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "id": "aa51c3d82313c9d66aeaab32bade83be7b09f9c1",
+        "title": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
+        "title_zh": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
+        "title_en": null,
+        "title_original": "Anthropic 就分享 Claude 聊天记录和位置数据致歉",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-        "source": "The Verge",
-        "source_name": "Curated Media"
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+        "source": "www.bloomberg.com",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
+        "scored_at": "2027-01-02T19:28:25.261529Z"
+      }
+    },
+    {
+      "story_id": "story_8b162a381015",
+      "title": "AI似乎并未提升生产力",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "primary_url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "source": "www.economist.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e8c08c5e23d8b92313048ef1fe766098e4b07f03",
+          "title": "AI似乎并未提升生产力",
+          "title_zh": "AI似乎并未提升生产力",
+          "title_en": null,
+          "title_original": "AI似乎并未提升生产力",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+          "source": "www.economist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T17:32:09.288000Z"
+        },
+        {
+          "id": "eca1017c1b063e3dde1d840c45ed657fee442582",
+          "title": "AI似乎并未提升生产力 / AI doesn't seem to have lifted productivity",
+          "title_zh": "AI似乎并未提升生产力",
+          "title_en": "AI doesn't seem to have lifted productivity",
+          "title_original": "AI doesn't seem to have lifted productivity",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T16:32:42Z"
+        },
+        {
+          "id": "7b30b8c9fc6242f321fcf5a1309cc80d10bf11eb",
+          "title": "人工智能似乎并没有提高生产力 / AI doesn't seem to have lifted productivity",
+          "title_zh": "人工智能似乎并没有提高生产力",
+          "title_en": "AI doesn't seem to have lifted productivity",
+          "title_original": "AI doesn't seem to have lifted productivity",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51161766",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T16:32:42Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.economist.com"
+      ],
+      "items": [
+        {
+          "id": "e8c08c5e23d8b92313048ef1fe766098e4b07f03",
+          "title": "AI似乎并未提升生产力",
+          "title_zh": "AI似乎并未提升生产力",
+          "title_en": null,
+          "title_original": "AI似乎并未提升生产力",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+          "source": "www.economist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T17:32:09.288000Z"
+        },
+        {
+          "id": "eca1017c1b063e3dde1d840c45ed657fee442582",
+          "title": "AI似乎并未提升生产力 / AI doesn't seem to have lifted productivity",
+          "title_zh": "AI似乎并未提升生产力",
+          "title_en": "AI doesn't seem to have lifted productivity",
+          "title_original": "AI doesn't seem to have lifted productivity",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T16:32:42Z"
+        },
+        {
+          "id": "7b30b8c9fc6242f321fcf5a1309cc80d10bf11eb",
+          "title": "人工智能似乎并没有提高生产力 / AI doesn't seem to have lifted productivity",
+          "title_zh": "人工智能似乎并没有提高生产力",
+          "title_en": "AI doesn't seem to have lifted productivity",
+          "title_original": "AI doesn't seem to have lifted productivity",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51161766",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T16:32:42Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.566,
+      "importance": 0.566,
+      "importance_score": 0.566,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9733,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-02T16:32:42Z",
+      "latest_at": "2027-01-02T17:32:09.288000Z",
+      "primary_item": {
+        "id": "e8c08c5e23d8b92313048ef1fe766098e4b07f03",
+        "title": "AI似乎并未提升生产力",
+        "title_zh": "AI似乎并未提升生产力",
+        "title_en": null,
+        "title_original": "AI似乎并未提升生产力",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+        "source": "www.economist.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T19:28:25.261529Z"
       }
     },
     {
@@ -355,15 +523,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5648,
-      "importance": 0.5648,
-      "importance_score": 0.5648,
+      "score": 0.5475,
+      "importance": 0.5475,
+      "importance_score": 0.5475,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9664,
+        "recency": 0.8703,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -388,146 +556,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
-      }
-    },
-    {
-      "story_id": "story_e9dedc76881f",
-      "title": "《Crusader Kings III》与 AI 的使用",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "source": "forum.paradoxplaza.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
-          "title": "《Crusader Kings III》与 AI 的使用",
-          "title_zh": "《Crusader Kings III》与 AI 的使用",
-          "title_en": null,
-          "title_original": "《Crusader Kings III》与 AI 的使用",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "forum.paradoxplaza.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-02T01:01:40.298000Z"
-        },
-        {
-          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
-          "title": "《Crusader Kings III》与 AI 的使用 / Crusader Kings III and AI Use",
-          "title_zh": "《Crusader Kings III》与 AI 的使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:24:32Z"
-        },
-        {
-          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "title_zh": "十字军之王 III 和 AI 使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51148392",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:24:32Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "forum.paradoxplaza.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
-          "title": "《Crusader Kings III》与 AI 的使用",
-          "title_zh": "《Crusader Kings III》与 AI 的使用",
-          "title_en": null,
-          "title_original": "《Crusader Kings III》与 AI 的使用",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "forum.paradoxplaza.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-02T01:01:40.298000Z"
-        },
-        {
-          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
-          "title": "《Crusader Kings III》与 AI 的使用 / Crusader Kings III and AI Use",
-          "title_zh": "《Crusader Kings III》与 AI 的使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:24:32Z"
-        },
-        {
-          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "title_zh": "十字军之王 III 和 AI 使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51148392",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:24:32Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5441,
-      "importance": 0.5441,
-      "importance_score": 0.5441,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8515,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T16:24:32Z",
-      "latest_at": "2027-01-02T01:01:40.298000Z",
-      "primary_item": {
-        "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
-        "title": "《Crusader Kings III》与 AI 的使用",
-        "title_zh": "《Crusader Kings III》与 AI 的使用",
-        "title_en": null,
-        "title_original": "《Crusader Kings III》与 AI 的使用",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-        "source": "forum.paradoxplaza.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
+        "scored_at": "2027-01-02T19:28:25.261529Z"
       }
     },
     {
@@ -633,15 +662,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5423,
-      "importance": 0.5423,
-      "importance_score": 0.5423,
+      "score": 0.5272,
+      "importance": 0.5272,
+      "importance_score": 0.5272,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8415,
+        "recency": 0.7578,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -666,424 +695,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
-      }
-    },
-    {
-      "story_id": "story_36b1f4c253f2",
-      "title": "SpaceX取得所有输入Grok内容的版权",
-      "url": "https://twitter.com/Senerman/status/2138786177440219534",
-      "primary_url": "https://twitter.com/Senerman/status/2138786177440219534",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "582d0d0f101be397b1d77c854db9249af748fc6c",
-          "title": "SpaceX取得所有输入Grok内容的版权",
-          "title_zh": "SpaceX取得所有输入Grok内容的版权",
-          "title_en": null,
-          "title_original": "SpaceX取得所有输入Grok内容的版权",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/Senerman/status/2138786177440219534",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T19:56:26.639000Z"
-        },
-        {
-          "id": "abd6f7de1389a98f32893e0136aa7c3956c407fb",
-          "title": "SpaceX取得所有输入Grok内容的版权 / SpaceX takes ownership of all inputs to Grok",
-          "title_zh": "SpaceX取得所有输入Grok内容的版权",
-          "title_en": "SpaceX takes ownership of all inputs to Grok",
-          "title_original": "SpaceX takes ownership of all inputs to Grok",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/Senerman/status/2138786177440219534",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T17:37:41Z"
-        },
-        {
-          "id": "4b92f5577f6d7393b98690bfea679401b3d82126",
-          "title": "SpaceX 拥有 Grok 的所有输入的所有权 / SpaceX takes ownership of all inputs to Grok",
-          "title_zh": "SpaceX 拥有 Grok 的所有输入的所有权",
-          "title_en": "SpaceX takes ownership of all inputs to Grok",
-          "title_original": "SpaceX takes ownership of all inputs to Grok",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51149357",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T17:37:41Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "582d0d0f101be397b1d77c854db9249af748fc6c",
-          "title": "SpaceX取得所有输入Grok内容的版权",
-          "title_zh": "SpaceX取得所有输入Grok内容的版权",
-          "title_en": null,
-          "title_original": "SpaceX取得所有输入Grok内容的版权",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/Senerman/status/2138786177440219534",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T19:56:26.639000Z"
-        },
-        {
-          "id": "abd6f7de1389a98f32893e0136aa7c3956c407fb",
-          "title": "SpaceX取得所有输入Grok内容的版权 / SpaceX takes ownership of all inputs to Grok",
-          "title_zh": "SpaceX取得所有输入Grok内容的版权",
-          "title_en": "SpaceX takes ownership of all inputs to Grok",
-          "title_original": "SpaceX takes ownership of all inputs to Grok",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/Senerman/status/2138786177440219534",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T17:37:41Z"
-        },
-        {
-          "id": "4b92f5577f6d7393b98690bfea679401b3d82126",
-          "title": "SpaceX 拥有 Grok 的所有输入的所有权 / SpaceX takes ownership of all inputs to Grok",
-          "title_zh": "SpaceX 拥有 Grok 的所有输入的所有权",
-          "title_en": "SpaceX takes ownership of all inputs to Grok",
-          "title_original": "SpaceX takes ownership of all inputs to Grok",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51149357",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T17:37:41Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5332,
-      "importance": 0.5332,
-      "importance_score": 0.5332,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7912,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T17:37:41Z",
-      "latest_at": "2027-01-01T19:56:26.639000Z",
-      "primary_item": {
-        "id": "582d0d0f101be397b1d77c854db9249af748fc6c",
-        "title": "SpaceX取得所有输入Grok内容的版权",
-        "title_zh": "SpaceX取得所有输入Grok内容的版权",
-        "title_en": null,
-        "title_original": "SpaceX取得所有输入Grok内容的版权",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/Senerman/status/2138786177440219534",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
-      }
-    },
-    {
-      "story_id": "story_ced34cb36605",
-      "title": "新版 Claude 似乎更愿意实现用户追踪",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "primary_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "source": "www.lesswrong.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
-          "title": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_en": null,
-          "title_original": "新版 Claude 似乎更愿意实现用户追踪",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "www.lesswrong.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T19:08:28.627000Z"
-        },
-        {
-          "id": "8e2091716b0dfd201d32262bd13bcf58d98d6839",
-          "title": "新版 Claude 似乎更愿意实现用户追踪 / Newer Claude seems more willing to implement user tracking",
-          "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_en": "Newer Claude seems more willing to implement user tracking",
-          "title_original": "Newer Claude seems more willing to implement user tracking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:38:30Z"
-        },
-        {
-          "id": "0d963577bb398d4aec5616d2e0016ae4aa897271",
-          "title": "新的Claude似乎更愿意实施用户跟踪 / Newer Claude seems more willing to implement user tracking",
-          "title_zh": "新的Claude似乎更愿意实施用户跟踪",
-          "title_en": "Newer Claude seems more willing to implement user tracking",
-          "title_original": "Newer Claude seems more willing to implement user tracking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51148557",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:38:30Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.lesswrong.com"
-      ],
-      "items": [
-        {
-          "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
-          "title": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_en": null,
-          "title_original": "新版 Claude 似乎更愿意实现用户追踪",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "www.lesswrong.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T19:08:28.627000Z"
-        },
-        {
-          "id": "8e2091716b0dfd201d32262bd13bcf58d98d6839",
-          "title": "新版 Claude 似乎更愿意实现用户追踪 / Newer Claude seems more willing to implement user tracking",
-          "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
-          "title_en": "Newer Claude seems more willing to implement user tracking",
-          "title_original": "Newer Claude seems more willing to implement user tracking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:38:30Z"
-        },
-        {
-          "id": "0d963577bb398d4aec5616d2e0016ae4aa897271",
-          "title": "新的Claude似乎更愿意实施用户跟踪 / Newer Claude seems more willing to implement user tracking",
-          "title_zh": "新的Claude似乎更愿意实施用户跟踪",
-          "title_en": "Newer Claude seems more willing to implement user tracking",
-          "title_original": "Newer Claude seems more willing to implement user tracking",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51148557",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:38:30Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5316,
-      "importance": 0.5316,
-      "importance_score": 0.5316,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7821,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T16:38:30Z",
-      "latest_at": "2027-01-01T19:08:28.627000Z",
-      "primary_item": {
-        "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
-        "title": "新版 Claude 似乎更愿意实现用户追踪",
-        "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
-        "title_en": null,
-        "title_original": "新版 Claude 似乎更愿意实现用户追踪",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-        "source": "www.lesswrong.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
-      }
-    },
-    {
-      "story_id": "story_696b31cc8f8d",
-      "title": "AI时代 Show HN 的烦恼",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "primary_url": "https://timjansen.id/p/feed/post/21",
-      "source": "timjansen.id",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
-          "title": "AI时代 Show HN 的烦恼",
-          "title_zh": "AI时代 Show HN 的烦恼",
-          "title_en": null,
-          "title_original": "AI时代 Show HN 的烦恼",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://timjansen.id/p/feed/post/21",
-          "source": "timjansen.id",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.374000Z"
-        },
-        {
-          "id": "e455dbb0a3d2ca83a7a85dbd764f3f84d47a57c5",
-          "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
-          "title_zh": "AI时代 Show HN 的烦恼",
-          "title_en": "The frustrations of Show HN in the AI age",
-          "title_original": "The frustrations of Show HN in the AI age",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://timjansen.id/p/feed/post/21",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T15:42:20Z"
-        },
-        {
-          "id": "9d8d736619cb9675670dfad388a02f6bbc8b574e",
-          "title": "Show HN在AI时代的挫败感 / The frustrations of Show HN in the AI age",
-          "title_zh": "Show HN在AI时代的挫败感",
-          "title_en": "The frustrations of Show HN in the AI age",
-          "title_original": "The frustrations of Show HN in the AI age",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147905",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:42:20Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "timjansen.id"
-      ],
-      "items": [
-        {
-          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
-          "title": "AI时代 Show HN 的烦恼",
-          "title_zh": "AI时代 Show HN 的烦恼",
-          "title_en": null,
-          "title_original": "AI时代 Show HN 的烦恼",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://timjansen.id/p/feed/post/21",
-          "source": "timjansen.id",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.374000Z"
-        },
-        {
-          "id": "e455dbb0a3d2ca83a7a85dbd764f3f84d47a57c5",
-          "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
-          "title_zh": "AI时代 Show HN 的烦恼",
-          "title_en": "The frustrations of Show HN in the AI age",
-          "title_original": "The frustrations of Show HN in the AI age",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://timjansen.id/p/feed/post/21",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T15:42:20Z"
-        },
-        {
-          "id": "9d8d736619cb9675670dfad388a02f6bbc8b574e",
-          "title": "Show HN在AI时代的挫败感 / The frustrations of Show HN in the AI age",
-          "title_zh": "Show HN在AI时代的挫败感",
-          "title_en": "The frustrations of Show HN in the AI age",
-          "title_original": "The frustrations of Show HN in the AI age",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147905",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:42:20Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5278,
-      "importance": 0.5278,
-      "importance_score": 0.5278,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7613,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T15:42:20Z",
-      "latest_at": "2027-01-01T17:16:36.374000Z",
-      "primary_item": {
-        "id": "8efff127116ad9de643bb9876d083e4ae10311af",
-        "title": "AI时代 Show HN 的烦恼",
-        "title_zh": "AI时代 Show HN 的烦恼",
-        "title_en": null,
-        "title_original": "AI时代 Show HN 的烦恼",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://timjansen.id/p/feed/post/21",
-        "source": "timjansen.id",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
+        "scored_at": "2027-01-02T19:28:25.261529Z"
       }
     },
     {
@@ -1160,15 +772,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5268,
-      "importance": 0.5268,
-      "importance_score": 0.5268,
+      "score": 0.5108,
+      "importance": 0.5108,
+      "importance_score": 0.5108,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8943,
+        "recency": 0.8054,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1193,366 +805,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
-      }
-    },
-    {
-      "story_id": "story_aaa5b7292c17",
-      "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-      "primary_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-      "source": "thereader.mitpress.mit.edu",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_en": null,
-          "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "thereader.mitpress.mit.edu",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T16:28:24.210000Z"
-        },
-        {
-          "id": "710fafdc589c0555f1053cd642f64165dc0da90a",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T15:04:49Z"
-        },
-        {
-          "id": "159e0e442cedd54746653974a2d18061435fc22d",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_en": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "title_original": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147543",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:04:49Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "thereader.mitpress.mit.edu"
-      ],
-      "items": [
-        {
-          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_en": null,
-          "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "thereader.mitpress.mit.edu",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T16:28:24.210000Z"
-        },
-        {
-          "id": "710fafdc589c0555f1053cd642f64165dc0da90a",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_en": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "title_original": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T15:04:49Z"
-        },
-        {
-          "id": "159e0e442cedd54746653974a2d18061435fc22d",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024） / Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "title_en": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "title_original": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147543",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:04:49Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5263,
-      "importance": 0.5263,
-      "importance_score": 0.5263,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7526,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T15:04:49Z",
-      "latest_at": "2027-01-01T16:28:24.210000Z",
-      "primary_item": {
-        "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
-        "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-        "title_zh": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-        "title_en": null,
-        "title_original": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-        "source": "thereader.mitpress.mit.edu",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
-      }
-    },
-    {
-      "story_id": "story_9d858c9e1d77",
-      "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "primary_url": "https://news.ycombinator.com/item?id=51147014",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "title_zh": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "title_en": null,
-          "title_original": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T23:56:24.117000Z"
-        },
-        {
-          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？ / Ask HN: What tools are you using to avoid AI lock in?",
-          "title_zh": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "title_en": "Ask HN: What tools are you using to avoid AI lock in?",
-          "title_original": "Ask HN: What tools are you using to avoid AI lock in?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T14:12:19Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "title_zh": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "title_en": null,
-          "title_original": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T23:56:24.117000Z"
-        },
-        {
-          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？ / Ask HN: What tools are you using to avoid AI lock in?",
-          "title_zh": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "title_en": "Ask HN: What tools are you using to avoid AI lock in?",
-          "title_original": "Ask HN: What tools are you using to avoid AI lock in?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T14:12:19Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5167,
-      "importance": 0.5167,
-      "importance_score": 0.5167,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8382,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T14:12:19Z",
-      "latest_at": "2027-01-01T23:56:24.117000Z",
-      "primary_item": {
-        "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
-        "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-        "title_zh": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-        "title_en": null,
-        "title_original": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51147014",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
-      }
-    },
-    {
-      "story_id": "story_c3a724fb75bc",
-      "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "primary_url": "https://news.ycombinator.com/item?id=51146328",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": null,
-          "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T18:36:52.749000Z"
-        },
-        {
-          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": "Ask HN: What career will you switch to when AI replaces developers?",
-          "title_original": "Ask HN: What career will you switch to when AI replaces developers?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:04:49Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": null,
-          "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T18:36:52.749000Z"
-        },
-        {
-          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": "Ask HN: What career will you switch to when AI replaces developers?",
-          "title_original": "Ask HN: What career will you switch to when AI replaces developers?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:04:49Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5055,
-      "importance": 0.5055,
-      "importance_score": 0.5055,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7762,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T13:04:49Z",
-      "latest_at": "2027-01-01T18:36:52.749000Z",
-      "primary_item": {
-        "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-        "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-        "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-        "title_en": null,
-        "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51146328",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T12:13:33.917711Z"
+        "scored_at": "2027-01-02T19:28:25.261529Z"
       }
     }
   ]
