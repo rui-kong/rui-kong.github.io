@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T22:46:19.256639Z",
+  "generated_at": "2027-01-02T03:25:42.546848Z",
   "window_hours": 24,
-  "total_items": 18,
+  "total_items": 13,
   "items": [
     {
       "story_id": "story_8448081cced3",
@@ -77,15 +77,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6134,
-      "importance": 0.6134,
-      "importance_score": 0.6134,
+      "score": 0.6027,
+      "importance": 0.6027,
+      "importance_score": 0.6027,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.58,
         "ai_relevance": 0.71,
-        "recency": 0.9193,
+        "recency": 0.8595,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -110,7 +110,395 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
+        "scored_at": "2027-01-02T03:29:34.627391Z"
+      }
+    },
+    {
+      "story_id": "story_e0fccc8b634f",
+      "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source": "Simon Willison",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 2026 年：循环工具年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2027-01-01T23:58:18Z"
+        },
+        {
+          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
+          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 2026 年：循环工具年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T01:14:47Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Simon Willison",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 2026 年：循环工具年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2027-01-01T23:58:18Z"
+        },
+        {
+          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
+          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 2026 年：循环工具年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T01:14:47Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6016,
+      "importance": 0.6016,
+      "importance_score": 0.6016,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5112,
+        "source_tier": 0.5,
+        "ai_relevance": 0.71,
+        "recency": 0.9513,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T23:58:18Z",
+      "latest_at": "2027-01-02T01:14:47Z",
+      "primary_item": {
+        "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+        "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+        "title_zh": "LLM 2026 年：循环工具年",
+        "title_en": "2026 in LLMs: The year of tools in a loop",
+        "title_original": "2026 in LLMs: The year of tools in a loop",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+        "source": "Simon Willison",
+        "source_name": "OPML RSS"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T03:29:34.627391Z"
+      }
+    },
+    {
+      "story_id": "story_e9dedc76881f",
+      "title": "《Crusader Kings III》与 AI 的使用",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "source": "forum.paradoxplaza.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
+          "title": "《Crusader Kings III》与 AI 的使用",
+          "title_zh": "《Crusader Kings III》与 AI 的使用",
+          "title_en": null,
+          "title_original": "《Crusader Kings III》与 AI 的使用",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "forum.paradoxplaza.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T01:01:40.298000Z"
+        },
+        {
+          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
+          "title": "《Crusader Kings III》与 AI 的使用 / Crusader Kings III and AI Use",
+          "title_zh": "《Crusader Kings III》与 AI 的使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T16:24:32Z"
+        },
+        {
+          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "title_zh": "十字军之王 III 和 AI 使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51148392",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T16:24:32Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "forum.paradoxplaza.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
+          "title": "《Crusader Kings III》与 AI 的使用",
+          "title_zh": "《Crusader Kings III》与 AI 的使用",
+          "title_en": null,
+          "title_original": "《Crusader Kings III》与 AI 的使用",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "forum.paradoxplaza.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T01:01:40.298000Z"
+        },
+        {
+          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
+          "title": "《Crusader Kings III》与 AI 的使用 / Crusader Kings III and AI Use",
+          "title_zh": "《Crusader Kings III》与 AI 的使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T16:24:32Z"
+        },
+        {
+          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "title_zh": "十字军之王 III 和 AI 使用",
+          "title_en": "Crusader Kings III and AI Use",
+          "title_original": "Crusader Kings III and AI Use",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51148392",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T16:24:32Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5647,
+      "importance": 0.5647,
+      "importance_score": 0.5647,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9659,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T16:24:32Z",
+      "latest_at": "2027-01-02T01:01:40.298000Z",
+      "primary_item": {
+        "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
+        "title": "《Crusader Kings III》与 AI 的使用",
+        "title_zh": "《Crusader Kings III》与 AI 的使用",
+        "title_en": null,
+        "title_original": "《Crusader Kings III》与 AI 的使用",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+        "source": "forum.paradoxplaza.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T03:29:34.627391Z"
+      }
+    },
+    {
+      "story_id": "story_a849c4d9a5c1",
+      "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "primary_url": "https://arxiv.org/abs/2612.49265",
+      "source": "arxiv.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "dd249efeee2b81921fb8d3513679cf501f1961d6",
+          "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+          "title_zh": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+          "title_en": null,
+          "title_original": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2612.49265",
+          "source": "arxiv.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T00:12:30.046000Z"
+        },
+        {
+          "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
+          "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测 / Detecting speech without AI in just 18 KiB of C",
+          "title_zh": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+          "title_en": "Detecting speech without AI in just 18 KiB of C",
+          "title_original": "Detecting speech without AI in just 18 KiB of C",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2612.49265",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T20:54:03Z"
+        },
+        {
+          "id": "69dd7461054e3bdc4928f921b9251a39466ab4d1",
+          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
+          "title_zh": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音",
+          "title_en": "Detecting speech without AI in just 18 KiB of C",
+          "title_original": "Detecting speech without AI in just 18 KiB of C",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51152038",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T20:54:03Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "arxiv.org",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "dd249efeee2b81921fb8d3513679cf501f1961d6",
+          "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+          "title_zh": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+          "title_en": null,
+          "title_original": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2612.49265",
+          "source": "arxiv.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T00:12:30.046000Z"
+        },
+        {
+          "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
+          "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测 / Detecting speech without AI in just 18 KiB of C",
+          "title_zh": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+          "title_en": "Detecting speech without AI in just 18 KiB of C",
+          "title_original": "Detecting speech without AI in just 18 KiB of C",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2612.49265",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T20:54:03Z"
+        },
+        {
+          "id": "69dd7461054e3bdc4928f921b9251a39466ab4d1",
+          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
+          "title_zh": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音",
+          "title_en": "Detecting speech without AI in just 18 KiB of C",
+          "title_original": "Detecting speech without AI in just 18 KiB of C",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51152038",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T20:54:03Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5626,
+      "importance": 0.5626,
+      "importance_score": 0.5626,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9546,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T20:54:03Z",
+      "latest_at": "2027-01-02T00:12:30.046000Z",
+      "primary_item": {
+        "id": "dd249efeee2b81921fb8d3513679cf501f1961d6",
+        "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+        "title_zh": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+        "title_en": null,
+        "title_original": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://arxiv.org/abs/2612.49265",
+        "source": "arxiv.org",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T03:29:34.627391Z"
       }
     },
     {
@@ -216,15 +604,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5636,
-      "importance": 0.5636,
-      "importance_score": 0.5636,
+      "score": 0.5524,
+      "importance": 0.5524,
+      "importance_score": 0.5524,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9599,
+        "recency": 0.8975,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -249,7 +637,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
+        "scored_at": "2027-01-02T03:29:34.627391Z"
       }
     },
     {
@@ -275,7 +663,7 @@
           "published_at": "2027-01-01T19:08:28.627000Z"
         },
         {
-          "id": "c11b85bd83541946365d25428847ff63c8e93c11",
+          "id": "8e2091716b0dfd201d32262bd13bcf58d98d6839",
           "title": "新版 Claude 似乎更愿意实现用户追踪 / Newer Claude seems more willing to implement user tracking",
           "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
           "title_en": "Newer Claude seems more willing to implement user tracking",
@@ -283,9 +671,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2027-01-01T16:38:30Z"
         },
         {
@@ -305,7 +693,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.lesswrong.com"
       ],
@@ -325,7 +713,7 @@
           "published_at": "2027-01-01T19:08:28.627000Z"
         },
         {
-          "id": "c11b85bd83541946365d25428847ff63c8e93c11",
+          "id": "8e2091716b0dfd201d32262bd13bcf58d98d6839",
           "title": "新版 Claude 似乎更愿意实现用户追踪 / Newer Claude seems more willing to implement user tracking",
           "title_zh": "新版 Claude 似乎更愿意实现用户追踪",
           "title_en": "Newer Claude seems more willing to implement user tracking",
@@ -333,9 +721,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2027-01-01T16:38:30Z"
         },
         {
@@ -355,15 +743,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5616,
-      "importance": 0.5616,
-      "importance_score": 0.5616,
+      "score": 0.5505,
+      "importance": 0.5505,
+      "importance_score": 0.5505,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9489,
+        "recency": 0.8872,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -388,117 +776,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
-      }
-    },
-    {
-      "story_id": "story_f0590bf89efe",
-      "title": "Grok 5 和 River-1-Base / Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-      "primary_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-      "source": "Simon Willison",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "c996b05e14139243059f5291f9967f548fed4bfd",
-          "title": "Grok 5 和 River-1-Base / Grok 5 and River-1-Base",
-          "title_zh": "Grok 5 和 River-1-Base",
-          "title_en": "Grok 5 and River-1-Base",
-          "title_original": "Grok 5 and River-1-Base",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-          "source": "Simon Willison",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-31T23:33:36Z"
-        },
-        {
-          "id": "c19a1bb6d8e579e0ef37c028ddc72c914ab95654",
-          "title": "Grok 5 和 River-1-Base",
-          "title_zh": "Grok 5 和 River-1-Base",
-          "title_en": null,
-          "title_original": "Grok 5 和 River-1-Base",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-          "source": "simonwillison.net",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.100000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Simon Willison",
-        "simonwillison.net"
-      ],
-      "items": [
-        {
-          "id": "c996b05e14139243059f5291f9967f548fed4bfd",
-          "title": "Grok 5 和 River-1-Base / Grok 5 and River-1-Base",
-          "title_zh": "Grok 5 和 River-1-Base",
-          "title_en": "Grok 5 and River-1-Base",
-          "title_original": "Grok 5 and River-1-Base",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-          "source": "Simon Willison",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-31T23:33:36Z"
-        },
-        {
-          "id": "c19a1bb6d8e579e0ef37c028ddc72c914ab95654",
-          "title": "Grok 5 和 River-1-Base",
-          "title_zh": "Grok 5 和 River-1-Base",
-          "title_en": null,
-          "title_original": "Grok 5 和 River-1-Base",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-          "source": "simonwillison.net",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.100000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5591,
-      "importance": 0.5591,
-      "importance_score": 0.5591,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5112,
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.7152,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T23:33:36Z",
-      "latest_at": "2027-01-01T03:56:35.100000Z",
-      "primary_item": {
-        "id": "c996b05e14139243059f5291f9967f548fed4bfd",
-        "title": "Grok 5 和 River-1-Base / Grok 5 and River-1-Base",
-        "title_zh": "Grok 5 和 River-1-Base",
-        "title_en": "Grok 5 and River-1-Base",
-        "title_original": "Grok 5 and River-1-Base",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-        "source": "Simon Willison",
-        "source_name": "OPML RSS"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
+        "scored_at": "2027-01-02T03:29:34.627391Z"
       }
     },
     {
@@ -604,15 +882,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5571,
-      "importance": 0.5571,
-      "importance_score": 0.5571,
+      "score": 0.5463,
+      "importance": 0.5463,
+      "importance_score": 0.5463,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9237,
+        "recency": 0.8636,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -637,7 +915,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
+        "scored_at": "2027-01-02T03:29:34.627391Z"
       }
     },
     {
@@ -743,15 +1021,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5552,
-      "importance": 0.5552,
-      "importance_score": 0.5552,
+      "score": 0.5445,
+      "importance": 0.5445,
+      "importance_score": 0.5445,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9131,
+        "recency": 0.8537,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -776,283 +1054,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
+        "scored_at": "2027-01-02T03:29:34.627391Z"
       }
     },
     {
-      "story_id": "story_1bc792bd3303",
-      "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
-      "url": "https://opengamemaster.com",
-      "primary_url": "https://opengamemaster.com",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_9d858c9e1d77",
+      "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "primary_url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "bf2bb2909854e5379b9297ec5a754c6b07342c92",
-          "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
-          "title_zh": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
-          "title_en": "Open Game Master – Self Hosted D&D Server with AI DM",
-          "title_original": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
+          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+          "title_zh": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+          "title_en": null,
+          "title_original": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://opengamemaster.com",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T01:22:38Z"
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T23:56:24.117000Z"
         },
         {
-          "id": "4857440bf694d7350496a3852bcc268176fa32a1",
-          "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
-          "title_zh": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
-          "title_en": "Open Game Master – Self Hosted D&D Server with AI DM",
-          "title_original": "Open Game Master – Self Hosted D&D Server with AI DM",
+          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
+          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？ / Ask HN: What tools are you using to avoid AI lock in?",
+          "title_zh": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+          "title_en": "Ask HN: What tools are you using to avoid AI lock in?",
+          "title_original": "Ask HN: What tools are you using to avoid AI lock in?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141341",
+          "url": "https://news.ycombinator.com/item?id=51147014",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-01T01:22:38Z"
-        },
-        {
-          "id": "b888e9b65624f2ea3a1454415a078c4a298c937b",
-          "title": "Open Game Master – 自托管 D&D 服务器，带有 AI 地下城主 / Open Game Master – Self hosted D&D server with AI dungeon master",
-          "title_zh": "Open Game Master – 自托管 D&D 服务器，带有 AI 地下城主",
-          "title_en": "Open Game Master – Self hosted D&D server with AI dungeon master",
-          "title_original": "Open Game Master – Self hosted D&D server with AI dungeon master",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://opengamemaster.com",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T01:22:38Z"
-        },
-        {
-          "id": "941e16f3dfb3effdb399887dcd059233ebceca36",
-          "title": "Open Game Master – 自托管 D&D 服务器，带有 AI 地下城主 / Open Game Master – Self hosted D&D server with AI dungeon master",
-          "title_zh": "Open Game Master – 自托管 D&D 服务器，带有 AI 地下城主",
-          "title_en": "Open Game Master – Self hosted D&D server with AI dungeon master",
-          "title_original": "Open Game Master – Self hosted D&D server with AI dungeon master",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141341",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T01:22:38Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "bf2bb2909854e5379b9297ec5a754c6b07342c92",
-          "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
-          "title_zh": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
-          "title_en": "Open Game Master – Self Hosted D&D Server with AI DM",
-          "title_original": "Open Game Master – Self Hosted D&D Server with AI DM",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://opengamemaster.com",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T01:22:38Z"
-        },
-        {
-          "id": "4857440bf694d7350496a3852bcc268176fa32a1",
-          "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
-          "title_zh": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
-          "title_en": "Open Game Master – Self Hosted D&D Server with AI DM",
-          "title_original": "Open Game Master – Self Hosted D&D Server with AI DM",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141341",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T01:22:38Z"
-        },
-        {
-          "id": "b888e9b65624f2ea3a1454415a078c4a298c937b",
-          "title": "Open Game Master – 自托管 D&D 服务器，带有 AI 地下城主 / Open Game Master – Self hosted D&D server with AI dungeon master",
-          "title_zh": "Open Game Master – 自托管 D&D 服务器，带有 AI 地下城主",
-          "title_en": "Open Game Master – Self hosted D&D server with AI dungeon master",
-          "title_original": "Open Game Master – Self hosted D&D server with AI dungeon master",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://opengamemaster.com",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T01:22:38Z"
-        },
-        {
-          "id": "941e16f3dfb3effdb399887dcd059233ebceca36",
-          "title": "Open Game Master – 自托管 D&D 服务器，带有 AI 地下城主 / Open Game Master – Self hosted D&D server with AI dungeon master",
-          "title_zh": "Open Game Master – 自托管 D&D 服务器，带有 AI 地下城主",
-          "title_en": "Open Game Master – Self hosted D&D server with AI dungeon master",
-          "title_original": "Open Game Master – Self hosted D&D server with AI dungeon master",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141341",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T01:22:38Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.548,
-      "importance": 0.548,
-      "importance_score": 0.548,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7342,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T01:22:38Z",
-      "latest_at": "2027-01-01T01:22:38Z",
-      "primary_item": {
-        "id": "bf2bb2909854e5379b9297ec5a754c6b07342c92",
-        "title": "Open Game Master – 带 AI DM 的自托管 D&D 服务器 / Open Game Master – Self Hosted D&D Server with AI DM",
-        "title_zh": "Open Game Master – 带 AI DM 的自托管 D&D 服务器",
-        "title_en": "Open Game Master – Self Hosted D&D Server with AI DM",
-        "title_original": "Open Game Master – Self Hosted D&D Server with AI DM",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://opengamemaster.com",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
-      }
-    },
-    {
-      "story_id": "story_a849c4d9a5c1",
-      "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "primary_url": "https://arxiv.org/abs/2612.49265",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
-          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-          "title_zh": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音",
-          "title_en": "Detecting speech without AI in just 18 KiB of C",
-          "title_original": "Detecting speech without AI in just 18 KiB of C",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2612.49265",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T20:54:03Z"
-        },
-        {
-          "id": "69dd7461054e3bdc4928f921b9251a39466ab4d1",
-          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-          "title_zh": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音",
-          "title_en": "Detecting speech without AI in just 18 KiB of C",
-          "title_original": "Detecting speech without AI in just 18 KiB of C",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51152038",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T20:54:03Z"
+          "published_at": "2027-01-01T14:12:19Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
-        "hackernews"
+        "hackernews",
+        "news.ycombinator.com"
       ],
       "items": [
         {
-          "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
-          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-          "title_zh": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音",
-          "title_en": "Detecting speech without AI in just 18 KiB of C",
-          "title_original": "Detecting speech without AI in just 18 KiB of C",
+          "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
+          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+          "title_zh": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+          "title_en": null,
+          "title_original": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2612.49265",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T20:54:03Z"
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T23:56:24.117000Z"
         },
         {
-          "id": "69dd7461054e3bdc4928f921b9251a39466ab4d1",
-          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-          "title_zh": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音",
-          "title_en": "Detecting speech without AI in just 18 KiB of C",
-          "title_original": "Detecting speech without AI in just 18 KiB of C",
+          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
+          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？ / Ask HN: What tools are you using to avoid AI lock in?",
+          "title_zh": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+          "title_en": "Ask HN: What tools are you using to avoid AI lock in?",
+          "title_original": "Ask HN: What tools are you using to avoid AI lock in?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51152038",
+          "url": "https://news.ycombinator.com/item?id=51147014",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-01T20:54:03Z"
+          "published_at": "2027-01-01T14:12:19Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.541,
-      "importance": 0.541,
-      "importance_score": 0.541,
+      "score": 0.537,
+      "importance": 0.537,
+      "importance_score": 0.537,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9733,
+        "recency": 0.9509,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T20:54:03Z",
-      "latest_at": "2027-01-01T20:54:03Z",
+      "earliest_at": "2027-01-01T14:12:19Z",
+      "latest_at": "2027-01-01T23:56:24.117000Z",
       "primary_item": {
-        "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
-        "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-        "title_zh": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音",
-        "title_en": "Detecting speech without AI in just 18 KiB of C",
-        "title_original": "Detecting speech without AI in just 18 KiB of C",
+        "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
+        "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+        "title_zh": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+        "title_en": null,
+        "title_original": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://arxiv.org/abs/2612.49265",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
+        "scored_at": "2027-01-02T03:29:34.627391Z"
       }
     },
     {
@@ -1158,15 +1270,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5384,
-      "importance": 0.5384,
-      "importance_score": 0.5384,
+      "score": 0.5288,
+      "importance": 0.5288,
+      "importance_score": 0.5288,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8198,
+        "recency": 0.7665,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1191,696 +1303,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
-      }
-    },
-    {
-      "story_id": "story_c3a724fb75bc",
-      "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "primary_url": "https://news.ycombinator.com/item?id=51146328",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": null,
-          "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T18:36:52.749000Z"
-        },
-        {
-          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": "Ask HN: What career will you switch to when AI replaces developers?",
-          "title_original": "Ask HN: What career will you switch to when AI replaces developers?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:04:49Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": null,
-          "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T18:36:52.749000Z"
-        },
-        {
-          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
-          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
-          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-          "title_en": "Ask HN: What career will you switch to when AI replaces developers?",
-          "title_original": "Ask HN: What career will you switch to when AI replaces developers?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:04:49Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5353,
-      "importance": 0.5353,
-      "importance_score": 0.5353,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9417,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T13:04:49Z",
-      "latest_at": "2027-01-01T18:36:52.749000Z",
-      "primary_item": {
-        "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
-        "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-        "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-        "title_en": null,
-        "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51146328",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
-      }
-    },
-    {
-      "story_id": "story_31d842c5e5cf",
-      "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "source": "support.claude.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": null,
-          "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z"
-        },
-        {
-          "id": "36f6c619f7d4d59a76c65e08a262ed1e2291c117",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_original": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:25:31Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "support.claude.com"
-      ],
-      "items": [
-        {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": null,
-          "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z"
-        },
-        {
-          "id": "36f6c619f7d4d59a76c65e08a262ed1e2291c117",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_original": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:25:31Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5321,
-      "importance": 0.5321,
-      "importance_score": 0.5321,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9237,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T02:25:31Z",
-      "latest_at": "2027-01-01T17:16:36.370000Z",
-      "primary_item": {
-        "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-        "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "title_en": null,
-        "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-        "source": "support.claude.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
-      }
-    },
-    {
-      "story_id": "story_28b306b83a49",
-      "title": "失控的不是 AI，而是它的 CEO 们",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "primary_url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "source": "broligarchy.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-          "title": "失控的不是 AI，而是它的 CEO 们",
-          "title_zh": "失控的不是 AI，而是它的 CEO 们",
-          "title_en": null,
-          "title_original": "失控的不是 AI，而是它的 CEO 们",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "broligarchy.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:40:37.175000Z"
-        },
-        {
-          "id": "086c23dd0b33057c72d5b563b45b3266ea3936c0",
-          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
-          "title_zh": "失控的不是 AI，而是它的 CEO 们",
-          "title_en": "AI isn't out of control. Its CEOs are",
-          "title_original": "AI isn't out of control. Its CEOs are",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T01:20:18Z"
-        },
-        {
-          "id": "dffced382a54623945a016cb6b34cd341375d14c",
-          "title": "人工智能并没有失控。其首席执行官是 / AI isn't out of control. Its CEOs are",
-          "title_zh": "人工智能并没有失控。其首席执行官是",
-          "title_en": "AI isn't out of control. Its CEOs are",
-          "title_original": "AI isn't out of control. Its CEOs are",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141318",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T01:20:18Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "broligarchy.substack.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-          "title": "失控的不是 AI，而是它的 CEO 们",
-          "title_zh": "失控的不是 AI，而是它的 CEO 们",
-          "title_en": null,
-          "title_original": "失控的不是 AI，而是它的 CEO 们",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "broligarchy.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:40:37.175000Z"
-        },
-        {
-          "id": "086c23dd0b33057c72d5b563b45b3266ea3936c0",
-          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
-          "title_zh": "失控的不是 AI，而是它的 CEO 们",
-          "title_en": "AI isn't out of control. Its CEOs are",
-          "title_original": "AI isn't out of control. Its CEOs are",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T01:20:18Z"
-        },
-        {
-          "id": "dffced382a54623945a016cb6b34cd341375d14c",
-          "title": "人工智能并没有失控。其首席执行官是 / AI isn't out of control. Its CEOs are",
-          "title_zh": "人工智能并没有失控。其首席执行官是",
-          "title_en": "AI isn't out of control. Its CEOs are",
-          "title_original": "AI isn't out of control. Its CEOs are",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141318",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T01:20:18Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5274,
-      "importance": 0.5274,
-      "importance_score": 0.5274,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.759,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T01:20:18Z",
-      "latest_at": "2027-01-01T03:40:37.175000Z",
-      "primary_item": {
-        "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-        "title": "失控的不是 AI，而是它的 CEO 们",
-        "title_zh": "失控的不是 AI，而是它的 CEO 们",
-        "title_en": null,
-        "title_original": "失控的不是 AI，而是它的 CEO 们",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-        "source": "broligarchy.substack.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
-      }
-    },
-    {
-      "story_id": "story_e9dedc76881f",
-      "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "title_zh": "十字军之王 III 和 AI 使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:24:32Z"
-        },
-        {
-          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "title_zh": "十字军之王 III 和 AI 使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51148392",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:24:32Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "title_zh": "十字军之王 III 和 AI 使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:24:32Z"
-        },
-        {
-          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "title_zh": "十字军之王 III 和 AI 使用",
-          "title_en": "Crusader Kings III and AI Use",
-          "title_original": "Crusader Kings III and AI Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51148392",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:24:32Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.53,
-      "importance": 0.53,
-      "importance_score": 0.53,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9122,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T16:24:32Z",
-      "latest_at": "2027-01-01T16:24:32Z",
-      "primary_item": {
-        "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
-        "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-        "title_zh": "十字军之王 III 和 AI 使用",
-        "title_en": "Crusader Kings III and AI Use",
-        "title_original": "Crusader Kings III and AI Use",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
-      }
-    },
-    {
-      "story_id": "story_41ccb4a64b9c",
-      "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "primary_url": "https://news.ycombinator.com/item?id=51145835",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
-          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_en": null,
-          "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:04:48.818000Z"
-        },
-        {
-          "id": "87cbd37f61640cb2241e41d397a74f91ffd431c7",
-          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email",
-          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_en": "Tell HN: You can't ever change your Anthropic email",
-          "title_original": "Tell HN: You can't ever change your Anthropic email",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T12:02:37Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
-          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_en": null,
-          "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:04:48.818000Z"
-        },
-        {
-          "id": "87cbd37f61640cb2241e41d397a74f91ffd431c7",
-          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email",
-          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "title_en": "Tell HN: You can't ever change your Anthropic email",
-          "title_original": "Tell HN: You can't ever change your Anthropic email",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T12:02:37Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5246,
-      "importance": 0.5246,
-      "importance_score": 0.5246,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.882,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T12:02:37Z",
-      "latest_at": "2027-01-01T14:04:48.818000Z",
-      "primary_item": {
-        "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
-        "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-        "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-        "title_en": null,
-        "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51145835",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
-      }
-    },
-    {
-      "story_id": "story_41866bbd10fb",
-      "title": "从请求到程序：vLLM-Router 中的代理感知调度 / From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-      "primary_url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "11755e9bf2a19a58922674e855a7856857812d76",
-          "title": "从请求到程序：vLLM-Router 中的代理感知调度 / From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "title_zh": "从请求到程序：vLLM-Router 中的代理感知调度",
-          "title_en": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "title_original": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T01:24:45Z"
-        },
-        {
-          "id": "b70eed8628d17cd5e4069cd3dde10eab2000e85c",
-          "title": "从请求到程序：vLLM-Router 中的代理感知调度 / From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "title_zh": "从请求到程序：vLLM-Router 中的代理感知调度",
-          "title_en": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "title_original": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141363",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T01:24:45Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "11755e9bf2a19a58922674e855a7856857812d76",
-          "title": "从请求到程序：vLLM-Router 中的代理感知调度 / From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "title_zh": "从请求到程序：vLLM-Router 中的代理感知调度",
-          "title_en": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "title_original": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T01:24:45Z"
-        },
-        {
-          "id": "b70eed8628d17cd5e4069cd3dde10eab2000e85c",
-          "title": "从请求到程序：vLLM-Router 中的代理感知调度 / From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "title_zh": "从请求到程序：vLLM-Router 中的代理感知调度",
-          "title_en": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "title_original": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141363",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T01:24:45Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.498,
-      "importance": 0.498,
-      "importance_score": 0.498,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7346,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T01:24:45Z",
-      "latest_at": "2027-01-01T01:24:45Z",
-      "primary_item": {
-        "id": "11755e9bf2a19a58922674e855a7856857812d76",
-        "title": "从请求到程序：vLLM-Router 中的代理感知调度 / From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-        "title_zh": "从请求到程序：vLLM-Router 中的代理感知调度",
-        "title_en": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-        "title_original": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 0,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
+        "scored_at": "2027-01-02T03:29:34.627391Z"
       }
     },
     {
@@ -1957,15 +1380,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5089,
-      "importance": 0.5089,
-      "importance_score": 0.5089,
+      "score": 0.4996,
+      "importance": 0.4996,
+      "importance_score": 0.4996,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7948,
+        "recency": 0.7431,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1987,112 +1410,112 @@
         "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
+        "scored_at": "2027-01-02T03:29:34.627391Z"
       }
     },
     {
-      "story_id": "story_c660791e40f8",
-      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "primary_url": "https://news.ycombinator.com/item?id=51140488",
+      "story_id": "story_c3a724fb75bc",
+      "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "primary_url": "https://news.ycombinator.com/item?id=51146328",
       "source": "news.ycombinator.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
           "title_en": null,
-          "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
+          "url": "https://news.ycombinator.com/item?id=51146328",
           "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.351000Z"
+          "published_at": "2027-01-01T18:36:52.749000Z"
         },
         {
-          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_original": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
+          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+          "title_en": "Ask HN: What career will you switch to when AI replaces developers?",
+          "title_original": "Ask HN: What career will you switch to when AI replaces developers?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T23:58:38Z"
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T13:04:49Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "hackernews",
         "news.ycombinator.com"
       ],
       "items": [
         {
-          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
           "title_en": null,
-          "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
+          "url": "https://news.ycombinator.com/item?id=51146328",
           "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.351000Z"
+          "published_at": "2027-01-01T18:36:52.749000Z"
         },
         {
-          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "title_en": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "title_original": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
+          "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+          "title_en": "Ask HN: What career will you switch to when AI replaces developers?",
+          "title_original": "Ask HN: What career will you switch to when AI replaces developers?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T23:58:38Z"
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T13:04:49Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5029,
-      "importance": 0.5029,
-      "importance_score": 0.5029,
+      "score": 0.5243,
+      "importance": 0.5243,
+      "importance_score": 0.5243,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7619,
+        "recency": 0.8805,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-31T23:58:38Z",
-      "latest_at": "2027-01-01T03:56:35.351000Z",
+      "earliest_at": "2027-01-01T13:04:49Z",
+      "latest_at": "2027-01-01T18:36:52.749000Z",
       "primary_item": {
-        "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-        "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-        "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
+        "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+        "title_zh": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
         "title_en": null,
-        "title_original": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "title_original": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51140488",
+        "url": "https://news.ycombinator.com/item?id=51146328",
         "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       },
@@ -2100,117 +1523,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
+        "scored_at": "2027-01-02T03:29:34.627391Z"
       }
     },
     {
-      "story_id": "story_8da27245cd55",
-      "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "url": "https://pathguided.com/reports/workhorses",
-      "primary_url": "https://pathguided.com/reports/workhorses",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_41ccb4a64b9c",
+      "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "primary_url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "e507f1ff58cc6f73d3bafbab727ffdc85b96702e",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
-          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": null,
+          "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://pathguided.com/reports/workhorses",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:27:19Z"
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T14:04:48.818000Z"
         },
         {
-          "id": "747cb1238fd6f13747c48b773146eda07b81633c",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
-          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "id": "87cbd37f61640cb2241e41d397a74f91ffd431c7",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": "Tell HN: You can't ever change your Anthropic email",
+          "title_original": "Tell HN: You can't ever change your Anthropic email",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141956",
+          "url": "https://news.ycombinator.com/item?id=51145835",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-01T02:27:19Z"
+          "published_at": "2027-01-01T12:02:37Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
+        "hackernews",
+        "news.ycombinator.com"
       ],
       "items": [
         {
-          "id": "e507f1ff58cc6f73d3bafbab727ffdc85b96702e",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
-          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": null,
+          "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://pathguided.com/reports/workhorses",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:27:19Z"
+          "url": "https://news.ycombinator.com/item?id=51145835",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T14:04:48.818000Z"
         },
         {
-          "id": "747cb1238fd6f13747c48b773146eda07b81633c",
-          "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
-          "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-          "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "id": "87cbd37f61640cb2241e41d397a74f91ffd431c7",
+          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email",
+          "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+          "title_en": "Tell HN: You can't ever change your Anthropic email",
+          "title_original": "Tell HN: You can't ever change your Anthropic email",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51141956",
+          "url": "https://news.ycombinator.com/item?id=51145835",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-01T02:27:19Z"
+          "published_at": "2027-01-01T12:02:37Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5,
-      "importance": 0.5,
-      "importance_score": 0.5,
+      "score": 0.5142,
+      "importance": 0.5142,
+      "importance_score": 0.5142,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7457,
+        "recency": 0.8247,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T02:27:19Z",
-      "latest_at": "2027-01-01T02:27:19Z",
+      "earliest_at": "2027-01-01T12:02:37Z",
+      "latest_at": "2027-01-01T14:04:48.818000Z",
       "primary_item": {
-        "id": "e507f1ff58cc6f73d3bafbab727ffdc85b96702e",
-        "title": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-        "title_zh": "三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5",
-        "title_en": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-        "title_original": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
+        "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+        "title_zh": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
+        "title_en": null,
+        "title_original": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://pathguided.com/reports/workhorses",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
+        "url": "https://news.ycombinator.com/item?id=51145835",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
-      "persona_score": 0,
+      "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-01T22:56:48.408983Z"
+        "scored_at": "2027-01-02T03:29:34.627391Z"
       }
     }
   ]
